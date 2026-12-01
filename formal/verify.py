@@ -49,9 +49,11 @@ def main():
         assert used <= {"propext", "Classical.choice", "Quot.sound"} and "sorryAx" not in output, "Unexpected axiom dependency"
         assert hashlib.sha256(source.read_bytes()).hexdigest() == report["source_sha256"], "Proof source changed during verification"
         report["passed"] = True
-        report["scope"] = ("Analytic game threshold and equilibria; control and projection identities; "
-                           "Lyapunov closure from the stated one-round hypotheses; finite-round and "
-                           "tolerance bounds; correction coverage and single-sample gradient-ratio estimator identities.")
+        report["scope"] = ("Pairwise suffix thresholds, uniform surrogate-error deviation bound, and "
+                           "unique finite-horizon surrogate equilibrium under action-independent continuations. "
+                           "Common-mask control identities, convex and nonconvex finite-round bounds from "
+                           "the stated one-round estimates, trajectory residual bound, and exact recovery "
+                           "condition for the single-sample gradient ratio.")
     except (AssertionError, OSError, subprocess.SubprocessError) as error:
         report["error"] = str(error)
         output += "\nVerification error: " + str(error) + "\n"

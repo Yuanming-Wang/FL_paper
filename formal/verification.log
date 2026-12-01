@@ -1,24 +1,24 @@
-AdapCTA_Formal.lean:55:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:56:97: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:56:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:57:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:56:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:57:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:139:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:140:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:139:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:140:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:435:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:694:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:447:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:706:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:464:40: warning: unused variable `hs`
+AdapCTA_Formal.lean:723:40: warning: unused variable `hs`
 note: this linter can be disabled with `set_option linter.unusedVariables false`
-AdapCTA_Formal.lean:597:38: warning: unused variable `hF`
+AdapCTA_Formal.lean:856:38: warning: unused variable `hF`
 note: this linter can be disabled with `set_option linter.unusedVariables false`
-AdapCTA_Formal.lean:630:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+AdapCTA_Formal.lean:889:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-AdapCTA_Formal.lean:764:38: warning: unused variable `hW`
+AdapCTA_Formal.lean:1042:38: warning: unused variable `hW`
 note: this linter can be disabled with `set_option linter.unusedVariables false`
 'AdapCTAFormal.h_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AdapCTAFormal.q_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -63,3 +63,14 @@ note: this linter can be disabled with `set_option linter.unusedVariables false`
 'AdapCTAFormal.convex_tolerance_exact_initialization' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AdapCTAFormal.reconstruction_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AdapCTAFormal.reconstruction_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.common_mask_controls_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.realized_gain_at_surrogate_NE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.unique_surrogate_SPNE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.pair_cost_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.pair_threshold_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.best_response_iff_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.unique_NE_of_pair_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.nonconvex_bound_along_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.exact_reconstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.unilateral_improvement_path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdapCTAFormal.sequential_best_response_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]

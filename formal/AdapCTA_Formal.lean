@@ -23,10 +23,11 @@ identities, coefficient bounds, Lyapunov closure, and finite-round telescoping.
 The convergence section formalizes the implication from the analytic one-round
 estimates derived in Appendix D to both rates; those estimates are explicit
 hypotheses of the corresponding declarations.
-The endpoint derivative argument and the exact threshold B(M,delta) from
-Appendix B are proved in `manuscript_threshold`; strict dominance then gives
-the unique Nash equilibrium. The multi-stage declaration checks the additive
-tail-cost inequality under the action-independent continuation model.
+The pairwise threshold condition gives unique equilibria on finite suffix grids.
+The older endpoint derivative condition is retained as a full-coverage special case.
+The finite-horizon game uses a policy at every history and action-independent
+equilibrium continuation costs. The nonconvex estimate uses a residual bound
+along the whole training trajectory.
 
 Normalized variables in Appendix D:
   t = beta * eta, s = rho_g^(-2), A = sigma^2/(K*N), V = sigma^2/K;
@@ -254,6 +255,16 @@ theorem centered_controls_cancel {n : ℕ} (g u : Fin (n + 1) → ℝ) :
   rw [mean_sub, mean_add, mean_const]
   ring
 
+/-- At one coordinate of a common projector, the same multiplier applies
+    to every client in the full-population mean. -/
+theorem common_mask_controls_cancel {n : ℕ} (g c : Fin (n+1) → ℝ) (p : ℝ) :
+    mean (fun i => g i + p * (mean c - c i)) = mean g := by
+  have scale (v : Fin (n+1) → ℝ) : mean (fun i => p * v i) = p * mean v := by
+    simp only [mean, ← Finset.mul_sum]
+    ring
+  rw [mean_add, scale, mean_sub, mean_const]
+  ring
+
 theorem full_correction_mean {n : ℕ} (g c : Fin (n + 1) → ℝ) (s : ℝ) :
     mean (fun i => g i + s - c i) = mean g + (s - mean c) := by
   rw [mean_sub, mean_add, mean_const]
@@ -338,6 +349,56 @@ theorem strict_path_length_bound {X : Type*} [Fintype X] (length : ℕ)
   have hcard := Fintype.card_le_of_injective path hinj
   simpa using Nat.lt_of_succ_le (by simpa using hcard)
 
+/-- A path of actual unilateral strict improvements cannot visit a profile twice. -/
+theorem unilateral_improvement_path_bound [∀ i, Fintype (α i)]
+    (d : (i : ι) → α i → ℝ) (common : ((i : ι) → α i) → ℝ) (κ : ι → ℝ)
+    (k : ℕ) (path : Fin (k+1) → (i : ι) → α i)
+    (move : ∀ t : Fin k, ∃ i a,
+      path t.succ = Function.update (path t.castSucc) i a ∧
+      stageCost d common κ i (path t.succ) < stageCost d common κ i (path t.castSucc)) :
+    k < Fintype.card ((i : ι) → α i) := by
+  apply strict_path_length_bound k path (potential d common)
+  apply Fin.strictAnti_iff_succ_lt.mpr
+  intro t
+  obtain ⟨i, a, hupdate, hlt⟩ := move t
+  have hsame (j : ι) (hj : j ≠ i) : path t.succ j = path t.castSucc j := by
+    rw [hupdate, Function.update_of_ne hj]
+  have hdelta := exact_potential d common κ i (path t.castSucc) (path t.succ) hsame
+  change potential d common (path t.succ) < potential d common (path t.castSucc)
+  linarith
+
+omit [Fintype ι] in
+/-- Every schedule that visits all clients reaches their dominant profile
+    after one sweep, for any implementation returning a best response. -/
+theorem sequential_best_response_sweep (cost : ι → ((i : ι) → α i) → ℝ)
+    (best initial : (i : ι) → α i) (reply : (i : ι) → ((j : ι) → α j) → α i)
+    (dominant : ∀ (x : (i : ι) → α i) i, x i ≠ best i →
+      cost i (Function.update x i (best i)) < cost i x)
+    (optimal : ∀ i x a,
+      cost i (Function.update x i (reply i x)) ≤ cost i (Function.update x i a))
+    (order : List ι) (complete : ∀ i, i ∈ order) :
+    order.foldl (fun x i => Function.update x i (reply i x)) initial = best := by
+  have pick (i : ι) (x : (j : ι) → α j) : reply i x = best i := by
+    by_contra h
+    have hd := dominant (Function.update x i (reply i x)) i (by simpa using h)
+    simp only [Function.update_idem] at hd
+    exact (not_lt_of_ge (optimal i x (best i))) hd
+  simp_rw [pick]
+  have atClient (q : List ι) (x : (i : ι) → α i) (j : ι) :
+      (q.foldl (fun z i => Function.update z i (best i)) x) j =
+        if j ∈ q then best j else x j := by
+    induction q generalizing x with
+    | nil => simp
+    | cons i q ih =>
+      rw [List.foldl_cons, ih]
+      by_cases seen : j ∈ q
+      · simp [seen]
+      · by_cases hx : j = i
+        · subst j; simp [seen]
+        · simp [seen, hx, Function.update_of_ne hx]
+  funext j
+  simpa [complete j] using atClient order initial j
+
 /-- Nested layer selections decrease the actual uncorrected energy. -/
 theorem nested_masks_reduce_residual (v : ι → ℝ) (selected larger : Finset ι)
     (hsub : selected ⊆ larger) :
@@ -362,6 +423,86 @@ theorem stage_equilibria_give_tail_equilibria {R : ℕ}
   exact Finset.sum_le_sum (fun r _ => heq r i (deviation r))
 
 end PotentialGame
+
+/-- A surrogate equilibrium bounds each realized unilateral gain by twice
+    the uniform error at the fixed round state. -/
+theorem realized_gain_at_surrogate_NE {ι : Type*} {α : ι → Type*} [DecidableEq ι]
+    (realized proxy : ι → ((i : ι) → α i) → ℝ) (x : (i : ι) → α i) (ε : ℝ)
+    (hNE : IsNE proxy x) (herr : ∀ i z, |realized i z - proxy i z| ≤ ε)
+    (i : ι) (a : α i) :
+    realized i x - realized i (Function.update x i a) ≤ 2 * ε := by
+  have hx := (abs_le.mp (herr i x)).2
+  have hy := (abs_le.mp (herr i (Function.update x i a))).1
+  linarith [hNE i a]
+
+section FiniteHorizon
+variable {ι : Type} {α : ι → Type} [DecidableEq ι]
+abbrev JointAction (α : ι → Type) := (i : ι) → α i
+local notation "Profile" => JointAction α
+
+/-- A pure policy specifies play after every possible action profile. -/
+def Policy (X : Type) : ℕ → Type
+  | 0 => Unit
+  | k + 1 => X × (X → Policy X k)
+
+def stagePolicy {X : Type} (best : List X → X) : (k : ℕ) → List X → Policy X k
+  | 0, _ => ()
+  | k + 1, h => (best h, fun a => stagePolicy best k (a :: h))
+
+def remainingCost (cost : List Profile → ι → Profile → ℝ) :
+    (k : ℕ) → List Profile → Policy Profile k → ι → ℝ
+  | 0, _, _, _ => 0
+  | k + 1, h, p, i => cost h i p.1 + remainingCost cost k (p.1 :: h) (p.2 p.1) i
+
+/-- Backward definition: all child policies are sequentially rational and the
+    current profile minimizes each player's stage plus continuation cost. -/
+def IsSPNE (cost : List Profile → ι → Profile → ℝ) :
+    (k : ℕ) → List Profile → Policy Profile k → Prop
+  | 0, _, _ => True
+  | k + 1, h, p =>
+    (∀ a, IsSPNE cost k (a :: h) (p.2 a)) ∧
+    IsNE (fun i a => cost h i a + remainingCost cost k (a :: h) (p.2 a) i) p.1
+
+/-- Unique stage play at every history and action-independent equilibrium
+    continuations determine a unique policy on the entire finite game tree. -/
+theorem unique_surrogate_SPNE (cost : List Profile → ι → Profile → ℝ)
+    (best : List Profile → Profile) (R : ℕ)
+    (uniqueStage : ∀ h x, IsNE (cost h) x ↔ x = best h)
+    (independent : ∀ k < R, ∀ h i a b,
+      remainingCost cost k (a :: h) (stagePolicy best k (a :: h)) i =
+      remainingCost cost k (b :: h) (stagePolicy best k (b :: h)) i)
+    (h : List Profile) (p : Policy Profile R) :
+    IsSPNE cost R h p ↔ p = stagePolicy best R h := by
+  induction R generalizing h with
+  | zero => cases p; simp [IsSPNE, stagePolicy]
+  | succ k ih =>
+    have child := ih (fun j hj => independent j (Nat.lt_trans hj (Nat.lt_succ_self k)))
+    let next := fun a => stagePolicy best k (a :: h)
+    have current (x : Profile) :
+        IsNE (fun i a => cost h i a + remainingCost cost k (a :: h) (next a) i) x ↔
+          x = best h := by
+      rw [← uniqueStage h x]
+      constructor <;> intro he i a
+      · have hc := he i a
+        have eqv := independent k (Nat.lt_succ_self k) h i x (Function.update x i a)
+        change cost h i x + _ ≤ cost h i (Function.update x i a) + _ at hc
+        dsimp [next] at hc
+        linarith
+      · have hc := he i a
+        change cost h i x + _ ≤ cost h i (Function.update x i a) + _
+        dsimp [next]
+        linarith [independent k (Nat.lt_succ_self k) h i x (Function.update x i a)]
+    obtain ⟨x, children⟩ := p
+    constructor
+    · rintro ⟨hc, hx⟩
+      have eqChildren : children = next := funext fun a => (child (a :: h) (children a)).mp (hc a)
+      subst children
+      exact Prod.ext ((current x).mp hx) rfl
+    · intro heq
+      rw [heq]
+      exact ⟨fun a => (child (a :: h) _).mpr rfl, (current (best h)).mpr rfl⟩
+
+end FiniteHorizon
 /-- The parameter-free stage cost, on each client's own feasible strategy type. -/
 def surrogateCost {n : ℕ} {α : Fin (n+1) → Type*}
     (value : (i : Fin (n+1)) → α i → ℝ) (A : ℝ) (κ : Fin (n+1) → ℝ)
@@ -369,7 +510,125 @@ def surrogateCost {n : ℕ} {α : Fin (n+1) → Type*}
   Real.exp (-(value i (x i)))+A*(1+value i (x i))+
     Real.sqrt (∑ j, value j (x j))/Real.sqrt (n+1:ℝ)+κ i
 
-/-- The manuscript threshold gives the unique all-corrected Nash equilibrium.
+/-- Threshold for comparing two feasible fractions at a fixed opponents' total. -/
+def pairThreshold (M s u v : ℝ) :=
+  (Real.exp (-u) - Real.exp (-v)) / (v - u) -
+    1 / (Real.sqrt M * (Real.sqrt (s + v) + Real.sqrt (s + u)))
+
+theorem pair_cost_difference (A M s u v : ℝ) (hM : 0 < M)
+    (hu : 0 ≤ s + u) (huv : u < v) :
+    sectionCost A M s v - sectionCost A M s u = (v-u) * (A-pairThreshold M s u v) := by
+  have hv : 0 < s+v := by linarith
+  have hroot := add_pos_of_pos_of_nonneg (Real.sqrt_pos.mpr hv) (Real.sqrt_nonneg (s+u))
+  have hr : Real.sqrt (s+v) - Real.sqrt (s+u) =
+      (v-u) / (Real.sqrt (s+v) + Real.sqrt (s+u)) := by
+    apply (eq_div_iff hroot.ne').mpr
+    nlinarith [Real.sq_sqrt hv.le, Real.sq_sqrt hu]
+  unfold sectionCost pairThreshold
+  rw [add_comm v s, add_comm u s]
+  calc
+    _ = Real.exp (-v) - Real.exp (-u) + A*(v-u) +
+        (Real.sqrt (s+v)-Real.sqrt (s+u))/Real.sqrt M := by ring
+    _ = _ := by
+      rw [hr]
+      field_simp [(sub_pos.mpr huv).ne', hroot.ne', (Real.sqrt_pos.mpr hM).ne']
+      ring
+
+theorem pair_threshold_monotone (M s s' u v : ℝ) (hM : 0 < M)
+    (hu : 0 ≤ s+u) (huv : u < v) (hs : s ≤ s') :
+    pairThreshold M s u v ≤ pairThreshold M s' u v := by
+  apply sub_le_sub_left
+  apply one_div_le_one_div_of_le
+  · exact mul_pos (Real.sqrt_pos.mpr hM)
+      (add_pos_of_pos_of_nonneg (Real.sqrt_pos.mpr (by linarith)) (Real.sqrt_nonneg _))
+  · exact mul_le_mul_of_nonneg_left (add_le_add
+      (Real.sqrt_le_sqrt (by linarith)) (Real.sqrt_le_sqrt (by linarith))) (Real.sqrt_nonneg _)
+
+/-- The weak threshold tests include ties on either side of a feasible action. -/
+theorem best_response_iff_thresholds (X : Set ℝ) (A M s x : ℝ) (hM : 0 < M)
+    (hx : x ∈ X) (hn : ∀ z ∈ X, 0 ≤ s+z) :
+    (∀ z ∈ X, sectionCost A M s x ≤ sectionCost A M s z) ↔
+    (∀ v ∈ X, x < v → pairThreshold M s x v ≤ A) ∧
+    (∀ u ∈ X, u < x → A ≤ pairThreshold M s u x) := by
+  have cmp (u v : ℝ) (hu : u ∈ X) (hlt : u < v) :=
+    pair_cost_difference A M s u v hM (hn u hu) hlt
+  constructor
+  · intro best
+    constructor
+    · intro v hv hlt
+      have h := sub_nonneg.mpr (best v hv)
+      rw [cmp x v hx hlt] at h
+      exact sub_nonneg.mp ((mul_nonneg_iff_of_pos_left (sub_pos.mpr hlt)).mp h)
+    · intro u hu hlt
+      have h := sub_nonpos.mpr (best u hu)
+      rw [cmp u x hu hlt] at h
+      by_contra! hltA
+      exact (not_lt_of_ge h) (mul_pos (sub_pos.mpr hlt) (sub_pos.mpr hltA))
+  · rintro ⟨up, down⟩ z hz
+    rcases lt_trichotomy x z with h | h | h
+    · apply sub_nonneg.mp
+      rw [cmp x z hx h]
+      exact mul_nonneg (sub_pos.mpr h).le (sub_nonneg.mpr (up z hz h))
+    · rw [h]
+    · apply sub_nonpos.mp
+      rw [cmp z x hz h]
+      exact mul_nonpos_of_nonneg_of_nonpos (sub_pos.mpr h).le (sub_nonpos.mpr (down z hz h))
+
+def otherCoverage {n : ℕ} (v : Fin (n+1) → ℝ) (i : Fin (n+1)) :=
+  ∑ j ∈ Finset.univ.erase i, v j
+
+private theorem unilateral_cost_eq_slice {n : ℕ} {α : Fin (n+1) → Type*}
+    (v : (i : Fin (n+1)) → α i → ℝ) (A : ℝ) (κ : Fin (n+1) → ℝ)
+    (x : (i : Fin (n+1)) → α i) (i : Fin (n+1)) (a : α i) :
+    surrogateCost v A κ i (Function.update x i a) - surrogateCost v A κ i x =
+      sectionCost A (n+1) (otherCoverage (fun j => v j (x j)) i) (v i a) -
+      sectionCost A (n+1) (otherCoverage (fun j => v j (x j)) i) (v i (x i)) := by
+  have split (z : (i : Fin (n+1)) → α i) :
+      (∑ j, v j (z j)) = v i (z i) + otherCoverage (fun j => v j (z j)) i := by
+    rw [add_comm (v i (z i)) (otherCoverage _ i)]
+    exact (Finset.sum_erase_add _ _ (Finset.mem_univ i)).symm
+  have same : otherCoverage (fun j => v j (Function.update x i a j)) i =
+      otherCoverage (fun j => v j (x j)) i := by
+    apply Finset.sum_congr rfl
+    intro j hj
+    simp only [Function.update_of_ne (Finset.mem_erase.mp hj).1]
+  simp only [surrogateCost, sectionCost, split, same, Function.update_self]
+  ring
+
+/-- Set lo and hi to each client's least and greatest feasible fractions.
+    The candidate best may be a partial suffix and may differ across clients. -/
+theorem unique_NE_of_pair_thresholds {n : ℕ} {α : Fin (n+1) → Type*}
+    (v : (i : Fin (n+1)) → α i → ℝ) (A : ℝ) (κ lo hi : Fin (n+1) → ℝ)
+    (best x : (i : Fin (n+1)) → α i) (injective : ∀ i, Function.Injective (v i))
+    (hn : ∀ i, 0 ≤ lo i) (bounds : ∀ i a, lo i ≤ v i a ∧ v i a ≤ hi i)
+    (up : ∀ i a, v i (best i) < v i a →
+      pairThreshold (n+1) (otherCoverage hi i) (v i (best i)) (v i a) < A)
+    (down : ∀ i a, v i a < v i (best i) →
+      A < pairThreshold (n+1) (otherCoverage lo i) (v i a) (v i (best i))) :
+    IsNE (surrogateCost v A κ) x ↔ x = best := by
+  apply unique_NE_of_strict_dominance
+  intro z i hne
+  let s := otherCoverage (fun j => v j (z j)) i
+  have low : otherCoverage lo i ≤ s := Finset.sum_le_sum fun j _ => (bounds j (z j)).1
+  have high : s ≤ otherCoverage hi i := Finset.sum_le_sum fun j _ => (bounds j (z j)).2
+  have low0 : 0 ≤ otherCoverage lo i := Finset.sum_nonneg fun j _ => hn j
+  have nonneg (a : α i) := (hn i).trans (bounds i a).1
+  have hM : 0 < (n+1 : ℝ) := by positivity
+  apply sub_neg.mp
+  rw [unilateral_cost_eq_slice]
+  rcases lt_or_gt_of_ne (fun he => hne (injective i he)) with h | h
+  · have ht := (down i (z i) h).trans_le
+      (pair_threshold_monotone _ _ _ _ _ hM (add_nonneg low0 (nonneg _)) h low)
+    rw [pair_cost_difference A _ s _ _ hM (add_nonneg (low0.trans low) (nonneg _)) h]
+    exact mul_neg_of_pos_of_neg (sub_pos.mpr h) (sub_neg.mpr ht)
+  · have ht := (pair_threshold_monotone _ _ _ _ _ hM
+      (add_nonneg (low0.trans low) (nonneg _)) h high).trans_lt (up i (z i) h)
+    have hd := pair_cost_difference A _ s _ _ hM (add_nonneg (low0.trans low) (nonneg _)) h
+    have hp := mul_pos (sub_pos.mpr h) (sub_pos.mpr ht)
+    change sectionCost A _ s _ - sectionCost A _ s _ < 0
+    linarith
+
+/-- The endpoint special case gives the unique all-corrected Nash equilibrium.
     `value` is injective for suffix selections because all block sizes are positive. -/
 theorem manuscript_unique_NE {n : ℕ} {α : Fin (n+1) → Type*}
     (value : (i : Fin (n+1)) → α i → ℝ) (A δ : ℝ) (κ : Fin (n+1) → ℝ)
@@ -759,6 +1018,25 @@ theorem nonconvex_finite_round_bound
   rw [heq]
   exact hsum
 
+/-- Appendix D takes a uniform bound on Z_r along the analyzed rounds.
+    The local drift hypothesis below retains its actual round-dependent residual. -/
+theorem nonconvex_bound_along_trajectory
+    (t s A V Zmax floor : ℝ) (f H G e Z : ℕ → ℝ) (R : ℕ)
+    (ht : 0 < t) (htmax : t ≤ 1/100) (hs : 0 ≤ s) (hsmax : s ≤ 1)
+    (hV : 0 ≤ V) (hZ : ∀ r < R, 0 ≤ Z r ∧ Z r ≤ Zmax) (hR : 0 < R)
+    (hH : ∀ r, 0 ≤ H r) (hG : ∀ r < R, 0 ≤ G r)
+    (hinit : H 0 = 0) (hlower : floor ≤ f R)
+    (hdrift : ∀ r < R, e r ≤ 6*t^2*s*(G r+H r+Z r+V))
+    (hcontrol : ∀ r < R, H (r+1) ≤ 16*e r+12*t^2*G r+14*V)
+    (hsmooth : ∀ r < R, f (r+1) ≤ f r-t/2*G r+3/2*t*e r+3/2*t^2*A) :
+    (∑ r ∈ Finset.range R, G r)/(R:ℝ) ≤
+      4*(f 0-floor)/(t*(R:ℝ))+t*(6*A+12*s*V+2/5*s*Zmax) := by
+  apply nonconvex_finite_round_bound t s A V Zmax floor f H G e R ht htmax hs hsmax
+    hV ((hZ 0 hR).1.trans (hZ 0 hR).2) hR hH hG hinit hlower _ hcontrol hsmooth
+  intro r hr
+  apply (hdrift r hr).trans
+  exact mul_le_mul_of_nonneg_left (by linarith [(hZ r hr).2]) (by positivity)
+
 /-- Explicit step size for the sharper convex rate in the revised appendix. -/
 theorem convex_tolerance_exact_initialization
     (β W C ε R η Q : ℝ) (hβ : 0 < β) (hW : 0 ≤ W)
@@ -810,6 +1088,14 @@ example (z gw gb db : ℝ) (hchain : gw = gb*z) (hden : gb+db ≠ 0) :
     (gw+z*db)/(gb+db)-z = 0 := by
   simpa using reconstruction_error z gw gb (z*db) db hchain hden
 
+theorem exact_reconstruction_iff {ι : Type*} (z gw dw : ι → ℝ) (gb db : ℝ)
+    (hchain : ∀ j, gw j = gb*z j) (hden : gb+db ≠ 0) :
+    (∀ j, (gw j+dw j)/(gb+db) = z j) ↔ ∀ j, dw j = z j*db := by
+  have coord (j : ι) : (gw j+dw j)/(gb+db) = z j ↔ dw j = z j*db := by
+    rw [← sub_eq_zero, reconstruction_error _ _ _ _ _ (hchain j) hden]
+    simp [div_eq_zero_iff, hden, sub_eq_zero]
+  exact ⟨fun h j => (coord j).mp (h j), fun h j => (coord j).mpr (h j)⟩
+
 /-- Squared Euclidean error of the same ratio estimator over finitely many coordinates. -/
 theorem reconstruction_energy {ι : Type*} [Fintype ι]
     (z gw dw : ι → ℝ) (gb db : ℝ)
@@ -820,6 +1106,7 @@ theorem reconstruction_energy {ι : Type*} [Fintype ι]
   rw [Finset.sum_div]
 
 end AdapCTAFormal
+
 
 #print axioms AdapCTAFormal.h_deriv
 #print axioms AdapCTAFormal.q_deriv
@@ -864,3 +1151,14 @@ end AdapCTAFormal
 #print axioms AdapCTAFormal.convex_tolerance_exact_initialization
 #print axioms AdapCTAFormal.reconstruction_error
 #print axioms AdapCTAFormal.reconstruction_energy
+#print axioms AdapCTAFormal.common_mask_controls_cancel
+#print axioms AdapCTAFormal.realized_gain_at_surrogate_NE
+#print axioms AdapCTAFormal.unique_surrogate_SPNE
+#print axioms AdapCTAFormal.pair_cost_difference
+#print axioms AdapCTAFormal.pair_threshold_monotone
+#print axioms AdapCTAFormal.best_response_iff_thresholds
+#print axioms AdapCTAFormal.unique_NE_of_pair_thresholds
+#print axioms AdapCTAFormal.nonconvex_bound_along_trajectory
+#print axioms AdapCTAFormal.exact_reconstruction_iff
+#print axioms AdapCTAFormal.unilateral_improvement_path_bound
+#print axioms AdapCTAFormal.sequential_best_response_sweep

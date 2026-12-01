@@ -9,7 +9,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 [![Lean](https://img.shields.io/badge/Lean-4.19.0-1f425f)](formal/lean-toolchain)
-[![Proof audit](https://img.shields.io/badge/Proof_audit-43_theorems-2ea44f)](formal/verification.json)
+[![Proof audit](https://img.shields.io/badge/Proof_audit-54_theorems-2ea44f)](formal/verification.json)
 [![Artifacts](https://img.shields.io/badge/Artifacts-Git_LFS-F05032?logo=git&logoColor=white)](results)
 
 [Highlights](#highlights) · [Method](#method-overview) · [Results](#experimental-results) · [Quick start](#quick-start) · [Reproduce](#reproduce-the-experiments) · [Lean proofs](#lean-formal-verification)
@@ -35,7 +35,7 @@
 - **Strong accuracy across data heterogeneity.** Adap-CTA achieves the highest final global-model accuracy in every evaluated Non-IID image configuration and 15 of the 16 image configurations overall, against eight baselines.
 - **Better accuracy–cost trade-off.** On CIFAR-10 / ResNet-18 with `d = 0.2`, the modeled 800-round total cost is **9,911.97**, compared with **15,546.08** for FedAvg. Adap-CTA reaches 60% accuracy at **round 515**, compared with **round 791** for SCAFFOLD.
 - **Reduced pixel reconstruction fidelity.** In the common observed-upload benchmark, Adap-CTA yields higher reconstruction MSE and lower PSNR and SSIM than FedAvg under **Geiping, GI-NAS, and HF-GradInv**.
-- **Theory accompanied by executable proofs.** The repository includes **43 Lean-checked theorems**, a pinned dependency lockfile, an axiom auditor, and the verification transcript.
+- **Theory accompanied by executable proofs.** The repository includes **54 Lean-checked theorems**, a pinned dependency lockfile, an axiom auditor, and the verification transcript.
 
 Accuracy figures refer to the recorded final round, with 800 communication rounds and seed 0. Cost is the recorded sum of model-loss, privacy, and energy proxies. The cost and communication-round percentages above refer to the stated CIFAR-10 / ResNet-18 setting. Complete results, including Shakespeare, are in [the training summary](results/training/summary.csv).
 
@@ -201,16 +201,17 @@ To package newly trained round-800 server checkpoints, use [`prepare_attack_inpu
 
 ## Lean formal verification
 
-The formal companion is a standalone Lake project in [`formal/`](formal). Its **43 theorem declarations** cover:
+The formal companion is a standalone Lake project in [`formal/`](formal). Its **54 theorem declarations** cover:
 
 | Component | Formalized results |
 |---|---|
-| Cost-game analysis | Endpoint derivatives, analytical threshold, potential structure, equilibrium existence and uniqueness, strict improvement paths, and additive tail-cost equilibria |
-| Control mechanism | Control-offset invariants, projected correction identities, local-trace expansion, and control refresh |
-| Convergence analysis | Drift absorption, coefficient bounds, convex/nonconvex Lyapunov closure, finite-round telescoping, and tolerance choices |
-| Correction coverage and reconstruction | Nested-mask residual energy, full-correction residual cancellation, and gradient-ratio reconstruction identities |
+| Cost-game analysis | Pairwise suffix thresholds, unique stage equilibrium, strict improvement paths, one best-response sweep under strict dominance, and the realized deviation bound from uniform surrogate error |
+| Multistage equilibrium | Backward induction over the entire finite history tree under unique stage play and action-independent equilibrium continuation costs |
+| Control mechanism | Control-offset invariants, full-participation cancellation for a shared mask, local-trace expansion, and projected control refresh |
+| Convergence analysis | Drift absorption, coefficient bounds, convex/nonconvex Lyapunov closure, finite-round telescoping, a uniform residual bound along nonconvex trajectories, and tolerance choices |
+| Correction coverage and reconstruction | Nested-mask residual energy, full-correction residual cancellation, and the necessary and sufficient condition for exact gradient-ratio reconstruction |
 
-The convergence declarations encode their one-round estimates as explicit theorem hypotheses. All 43 declarations pass the Lean checker and printed axiom audit; the recorded dependencies are the standard `propext`, `Classical.choice`, and `Quot.sound` axioms.
+The convergence declarations encode their one-round estimates as explicit theorem hypotheses. All 54 declarations pass the Lean checker and printed axiom audit; the recorded dependencies are the standard `propext`, `Classical.choice`, and `Quot.sound` axioms.
 
 | Reproducibility item | Pinned value / file |
 |---|---|

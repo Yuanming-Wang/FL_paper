@@ -1,8 +1,8 @@
 {
   "passed": true,
-  "checked_at": "2026-11-18T11:05:16.222750+00:00",
+  "checked_at": "2026-12-01T15:25:33.027014+00:00",
   "source": "AdapCTA_Formal.lean",
-  "source_sha256": "802f75ef00da9ac69347c87a311861b063cfb20c0a44fb638513108b6c004dbb",
+  "source_sha256": "d109b44788aa16dafffac0b1458a0f2a9936ed90acf699c32b84b6892ed84fe1",
   "dependency_revisions": {
     "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
     "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
@@ -16,8 +16,8 @@
   },
   "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
   "return_code": 0,
-  "theorem_count": 43,
-  "audited_theorem_count": 43,
+  "theorem_count": 54,
+  "audited_theorem_count": 54,
   "all_theorems_audited": true,
   "axioms": [
     "Classical.choice",
@@ -25,8 +25,8 @@
     "propext"
   ],
   "warning_count": 11,
-  "scope": "Analytic game threshold and equilibria; control and projection identities; Lyapunov closure from the stated one-round hypotheses; finite-round and tolerance bounds; correction coverage and single-sample gradient-ratio estimator identities.",
-  "log_sha256": "376660bad61773a1932d235bdd00490037a0d6d0fc49477378a1908e4f6bb10c",
+  "scope": "Pairwise suffix thresholds, uniform surrogate-error deviation bound, and unique finite-horizon surrogate equilibrium under action-independent continuations. Common-mask control identities, convex and nonconvex finite-round bounds from the stated one-round estimates, trajectory residual bound, and exact recovery condition for the single-sample gradient ratio.",
+  "log_sha256": "05553fecb0fe1cb15c6c119707bc030c8964bc2ba282ae9510d776ee02072d21",
   "project_sha256": {
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
     "lakefile.toml": "65d079b718b330831db893ffd7ae3bc1832ecfa4a1a9fc97c509c2b4530e29b0",
