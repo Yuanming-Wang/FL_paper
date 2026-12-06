@@ -415,6 +415,10 @@ if __name__ == "__main__":
                         help='FedMut control-rate coefficient')
     parser.add_argument('--fixed-decision-l', type=int, default=None,
                         help='Keep Adap-CTA correction depth fixed for sweeps')
+    parser.add_argument('--adapcta-comm-coefficient', type=float, default=0.09,
+                        help='Normalized communication coefficient A (0.42 in Table IV)')
+    parser.add_argument('--adapcta-zero-server-control', action='store_true',
+                        help='Use the archived fixed-selection LSTM diagnostic initialization')
     parser.add_argument('--allow-short-decision', action='store_true',
                         help='Diagnostic only: permit a correction depth below the formal minimum')
     parser.add_argument('--adapcta-control-warmup', type=int, default=0,

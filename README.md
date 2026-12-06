@@ -16,28 +16,20 @@
 
 </div>
 
-<p align="center">
-  <img src="assets/adapcta_promo.png" alt="Adap-CTA research spotlight with client-specific correction coverage and four verified headline results." width="100%">
-</p>
-
-<p align="center">
-  <a href="assets/adapcta_promo.png">Download promotional graphic (PNG)</a>
-</p>
-
 **Adap-CTA** is an adaptive correction term addition strategy for federated learning. It makes correction coverage a client decision and optimizes the cumulative trade-off among model accuracy loss, privacy risk, and energy cost. This repository provides the method implementation, training artifacts, gradient inversion experiments, and a reproducible Lean formalization.
 
 ## Highlights
 
 | Heterogeneous image learning | Overall image accuracy | Largest accuracy gain | Lower modeled total cost | Fewer rounds to target |
 |:---:|:---:|:---:|:---:|:---:|
-| **12 / 12** Non-IID settings | **15 / 16** settings | **+7.8 pp** | **36.2%** | **34.9%** |
+| **12 / 12** Non-IID settings | **14 / 16** settings | **+7.5 pp** | **36.2%** | **34.9%** |
 
-- **Strong accuracy across data heterogeneity.** Adap-CTA achieves the highest final global-model accuracy in every evaluated Non-IID image configuration and 15 of the 16 image configurations overall, against eight baselines.
-- **Better accuracy–cost trade-off.** On CIFAR-10 / ResNet-18 with `d = 0.2`, the modeled 800-round total cost is **9,911.97**, compared with **15,546.08** for FedAvg. Adap-CTA reaches 60% accuracy at **round 515**, compared with **round 791** for SCAFFOLD.
-- **Reduced pixel reconstruction fidelity.** In the common observed-upload benchmark, Adap-CTA yields higher reconstruction MSE and lower PSNR and SSIM than FedAvg under **Geiping, GI-NAS, and HF-GradInv**.
+- **Image accuracy.** At round 800, Adap-CTA ranks first in the 12 non-IID image settings and in two of the four IID settings against the eight archived baselines. The margin on CIFAR-100 / ResNet-18 at `d = 0.8` is 0.013 percentage points in this seed.
+- **Modeled cost.** On CIFAR-10 / ResNet-18 with `d = 0.2`, the 800-round cost is **9,915.75**, compared with **15,546.08** for FedAvg. Adap-CTA first reaches 60% accuracy at **round 515**, compared with **round 791** for SCAFFOLD. Across the four image settings at `d = 0.2`, Adap-CTA has the lowest cost in three. On CIFAR-10 / VGG, SCAFFOLD records 9,653.90 and Adap-CTA records 9,671.55.
+- **Archived privacy evaluation.** For the original observed-upload benchmark, Adap-CTA yields higher reconstruction MSE and lower PSNR and SSIM than FedAvg under **Geiping, GI-NAS, and HF-GradInv**. The published reconstructions use the original round-800 checkpoints.
 - **Theory accompanied by executable proofs.** The repository includes **54 Lean-checked theorems**, a pinned dependency lockfile, an axiom auditor, and the verification transcript.
 
-Accuracy figures refer to the recorded final round, with 800 communication rounds and seed 0. Cost is the recorded sum of model-loss, privacy, and energy proxies. The cost and communication-round percentages above refer to the stated CIFAR-10 / ResNet-18 setting. Complete results, including Shakespeare, are in [the training summary](results/training/summary.csv).
+The December 2026 rerun covers 18 main-table settings and three correction-coverage ablations. All 21 runs use seed 0 and 800 rounds. Cost sums the accuracy-shortfall, privacy and energy terms. The percentage reductions above refer to the CIFAR-10 / ResNet-18 example. [21-run results](results/training/adapcta_20261206/training_results.tsv) · [Run settings, artifact directories and model checksums](results/training/adapcta_20261206/experiments.tsv) · [Round-800 global models](https://github.com/Yuanming-Wang/FL_paper/releases/tag/adapcta-20261206)
 
 ## Method overview
 
@@ -73,18 +65,28 @@ The image benchmark covers **CIFAR-10 and CIFAR-100**, **ResNet-18 and VGG-11**,
 
 | Dataset | Model | Setting | Adap-CTA | Strongest baseline | Gain (pp) |
 |---|---|---|---:|---:|---:|
-| CIFAR-10 | ResNet-18 | d = 0.2 | **65.82** | 59.93 (SCAFFOLD) | **+5.89** |
-| CIFAR-10 | VGG-11 | d = 0.2 | **86.74** | 79.94 (SCAFFOLD) | **+6.79** |
-| CIFAR-10 | VGG-11 | d = 0.5 | **83.01** | 75.19 (SCAFFOLD) | **+7.83** |
-| CIFAR-100 | VGG-11 | d = 0.2 | **44.60** | 39.87 (SCAFFOLD) | **+4.73** |
+| CIFAR-10 | ResNet-18 | d = 0.2 | **67.40** | 59.93 (SCAFFOLD) | **+7.47** |
+| CIFAR-10 | VGG-11 | d = 0.2 | **86.94** | 79.94 (SCAFFOLD) | **+7.00** |
+| CIFAR-10 | VGG-11 | d = 0.5 | **82.69** | 75.19 (SCAFFOLD) | **+7.50** |
+| CIFAR-100 | VGG-11 | d = 0.2 | **44.11** | 39.87 (SCAFFOLD) | **+4.24** |
 
 The eight comparison methods are **FedAvg, DPFedAvg, HEFedAvg, LDP-FL, AdapLDP-FL, SCAFFOLD, FedMut, and FedPVR**. The artifact collection contains **180 complete training curves and logs across 18 dataset/model/distribution configurations**, with additional historical FedCEO runs included alongside the eight-baseline benchmark. Each H5 file records its implementation and protocol metadata; the reported results refer to those recorded implementations and settings.
 
-**Explore:** [Training summary](results/training/summary.csv) · [Curves and logs](results/training/main_table) · [Training provenance](results/training/provenance)
+On Shakespeare, the Transformer reaches **39.79%**. The fixed six-block LSTM diagnostic reaches **27.14%** with zero initial server control, a 100-round warmup and balanced correction. All reruns use a local learning rate of 0.01, 100 clients, 10 clients per round, five local epochs and batch size 64. At the main-table communication coefficient `A = 0.09`, all 17 automatic configurations selected full correction throughout. [Training summary](results/training/summary.csv) · [Curves, logs and per-round selections](results/training/main_table)
+
+### Correction-coverage ablation
+
+The three CIFAR-10 / ResNet-18 runs use `d = 0.2`, `A = 0.42` and the same participating clients in every round. Upload is expressed in model-size units per participating client. The automatic selector chose 17 blocks throughout this run. [Ablation curves and round records](results/training/adapcta_20261206/ablations)
+
+| Correction suffix | Parameter coverage | Modeled upload | Round-800 accuracy | Cumulative modeled cost |
+|---|---:|---:|---:|---:|
+| Fixed 7 blocks | 21.16% | 1.212 | 45.35% | 17,091.37 |
+| Fixed 13 blocks | 43.45% | 1.435 | 45.98% | 16,497.65 |
+| Automatic, 17 blocks | 75.11% | 1.751 | 48.34% | 15,919.94 |
 
 ### Gradient inversion evaluation
 
-Eight methods are evaluated under three attacks, giving **24 complete attack cases**. The benchmark uses the same 64 reference images and labels, round-800 model states, seed 0, batch-mode BatchNorm, and matching settings across methods within each attack. Saved reports and tensors support independent metric replay.
+These **24 archived cases** use the original checkpoints for eight methods, three attacks and 64 matched reference images per case. They predate the December training rerun. The original training curves, code and provenance remain available in the [previous snapshot](https://github.com/Yuanming-Wang/FL_paper/tree/3777c86fc8f0b979aa433dff9bcc56e7b5fe67e3).
 
 The following comparison uses **higher MSE** and **lower PSNR / SSIM** to indicate lower pixel reconstruction fidelity:
 
@@ -133,6 +135,7 @@ Run these commands from the repository root:
 
 ```bash
 python safe_FL/scripts/summarize_training.py --check
+python results/training/adapcta_20261206/verify_results.py
 python safe_FL/scripts/plot_training_results.py --all --check
 python safe_FL/scripts/plot_paper_figures.py --check
 python scripts/verify_attack_results.py
@@ -250,7 +253,8 @@ FL_paper/
 ├── scripts/                      # Attack metric replay and figure generation
 └── results/
     ├── training/
-    │   ├── main_table/           # Dataset/model/distribution/method curves and logs
+    │   ├── main_table/           # Main comparison curves and logs
+    │   ├── adapcta_20261206/     # 21-run summary, ablations, model checksums and verifier
     │   ├── summary.csv
     │   └── provenance/
     └── attacks/

@@ -16,12 +16,12 @@ Backbone: lstm
 Using device: cuda
 Auto break: False
 Global rounds: 800
-Cuda device id: 0
+Cuda device id: 1
 DLG attack: False
 Total number of new clients: 0
 Fine tuning epoches on new clients: 0
 ==================================================
-RUNTIME_PROVENANCE source_sha256=1c6032e703767cd50c24f190b09541295cff7b31ff0b22dea0fa502c97003777 data_sha256=30ae304ac6f216d577a5d9eea2e7826d62b0502d2a7bd3a7809c1f2f40a36714
+RUNTIME_PROVENANCE source_sha256=205a6290a7896c82ad79d3d6a4682d76818b9acee0f0d0a8942e903cdcee771b data_sha256=30ae304ac6f216d577a5d9eea2e7826d62b0502d2a7bd3a7809c1f2f40a36714
 lstm
 
 ============= Running time: 0th =============
@@ -29,894 +29,894 @@ Creating server and clients ...
 0.1265869140625 MB
 
 Join ratio / total clients: 0.1 / 100
-Finished creating server and clients.
-ROUND 1/800 accuracy=0.088516 test_loss=4.069423 cost=19.699867
-ROUND 2/800 accuracy=0.088516 test_loss=3.675829 cost=20.564236
-ROUND 3/800 accuracy=0.189885 test_loss=3.445982 cost=22.079625
-ROUND 4/800 accuracy=0.088516 test_loss=3.374510 cost=19.467768
-ROUND 5/800 accuracy=0.088516 test_loss=3.395376 cost=19.867939
-ROUND 6/800 accuracy=0.189885 test_loss=3.258651 cost=19.310443
-ROUND 7/800 accuracy=0.189885 test_loss=3.258122 cost=19.278430
-ROUND 8/800 accuracy=0.058487 test_loss=3.378342 cost=19.583985
-ROUND 9/800 accuracy=0.189885 test_loss=3.206971 cost=20.470939
-ROUND 10/800 accuracy=0.045907 test_loss=3.337693 cost=19.533703
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 11/800 accuracy=0.051086 test_loss=3.260565 cost=18.217376
-ROUND 12/800 accuracy=0.076450 test_loss=3.307407 cost=18.772085
-ROUND 13/800 accuracy=0.063050 test_loss=3.301816 cost=21.002976
-ROUND 14/800 accuracy=0.047446 test_loss=3.316703 cost=19.630368
-ROUND 15/800 accuracy=0.068759 test_loss=3.316113 cost=21.714219
-ROUND 16/800 accuracy=0.063050 test_loss=3.304752 cost=20.522771
-ROUND 17/800 accuracy=0.059563 test_loss=3.341356 cost=20.685692
-ROUND 18/800 accuracy=0.060128 test_loss=3.269881 cost=19.975752
-ROUND 19/800 accuracy=0.058487 test_loss=3.229706 cost=19.752057
-ROUND 20/800 accuracy=0.189885 test_loss=3.221178 cost=17.613719
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 21/800 accuracy=0.058487 test_loss=3.333939 cost=18.095350
-ROUND 22/800 accuracy=0.184091 test_loss=3.290529 cost=19.880602
-ROUND 23/800 accuracy=0.189885 test_loss=3.260036 cost=19.526536
-ROUND 24/800 accuracy=0.116939 test_loss=3.264455 cost=18.087070
-ROUND 25/800 accuracy=0.058487 test_loss=3.237612 cost=20.840522
-ROUND 26/800 accuracy=0.189954 test_loss=3.177551 cost=17.965186
-ROUND 27/800 accuracy=0.201166 test_loss=3.182120 cost=21.334552
-ROUND 28/800 accuracy=0.088516 test_loss=3.235499 cost=18.635413
-ROUND 29/800 accuracy=0.189902 test_loss=3.148533 cost=18.806057
-ROUND 30/800 accuracy=0.198192 test_loss=3.172313 cost=21.884513
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 31/800 accuracy=0.189885 test_loss=3.139723 cost=20.679028
-ROUND 32/800 accuracy=0.060589 test_loss=3.286167 cost=18.674584
-ROUND 33/800 accuracy=0.101232 test_loss=3.219733 cost=19.372622
-ROUND 34/800 accuracy=0.190381 test_loss=3.193902 cost=17.712807
-ROUND 35/800 accuracy=0.110051 test_loss=3.250039 cost=19.124362
-ROUND 36/800 accuracy=0.044523 test_loss=3.293576 cost=20.483946
-ROUND 37/800 accuracy=0.088516 test_loss=3.192248 cost=20.956403
-ROUND 38/800 accuracy=0.212138 test_loss=3.165573 cost=17.631292
-ROUND 39/800 accuracy=0.211044 test_loss=3.136456 cost=18.098425
-ROUND 40/800 accuracy=0.182109 test_loss=3.203736 cost=19.244148
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 41/800 accuracy=0.212925 test_loss=3.150411 cost=19.784352
-ROUND 42/800 accuracy=0.094994 test_loss=3.200540 cost=18.314527
-ROUND 43/800 accuracy=0.223931 test_loss=3.097699 cost=21.290974
-ROUND 44/800 accuracy=0.213865 test_loss=3.122886 cost=17.862135
-ROUND 45/800 accuracy=0.213950 test_loss=3.072253 cost=19.325906
-ROUND 46/800 accuracy=0.145841 test_loss=3.248067 cost=17.485922
-ROUND 47/800 accuracy=0.224888 test_loss=3.118092 cost=19.320565
-ROUND 48/800 accuracy=0.207934 test_loss=3.099437 cost=21.546990
-ROUND 49/800 accuracy=0.222410 test_loss=3.124025 cost=18.633044
-ROUND 50/800 accuracy=0.219710 test_loss=3.063947 cost=18.259878
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 51/800 accuracy=0.196893 test_loss=3.188710 cost=19.272382
-ROUND 52/800 accuracy=0.232716 test_loss=3.089495 cost=18.730068
-ROUND 53/800 accuracy=0.217454 test_loss=3.126389 cost=17.778223
-ROUND 54/800 accuracy=0.070177 test_loss=3.152705 cost=18.546687
-ROUND 55/800 accuracy=0.240801 test_loss=3.114630 cost=16.960505
-ROUND 56/800 accuracy=0.230443 test_loss=3.054742 cost=21.970173
-ROUND 57/800 accuracy=0.215933 test_loss=3.098749 cost=19.258059
-ROUND 58/800 accuracy=0.221265 test_loss=3.089718 cost=17.091832
-ROUND 59/800 accuracy=0.092293 test_loss=3.170520 cost=18.965798
-ROUND 60/800 accuracy=0.231229 test_loss=3.054761 cost=18.184699
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 61/800 accuracy=0.241433 test_loss=3.064005 cost=16.666058
-ROUND 62/800 accuracy=0.213659 test_loss=3.142419 cost=17.752139
-ROUND 63/800 accuracy=0.206515 test_loss=3.168440 cost=18.447847
-ROUND 64/800 accuracy=0.245313 test_loss=3.044950 cost=20.036716
-ROUND 65/800 accuracy=0.227435 test_loss=3.042625 cost=20.151465
-ROUND 66/800 accuracy=0.198687 test_loss=3.095743 cost=20.887133
-ROUND 67/800 accuracy=0.088516 test_loss=3.237966 cost=19.507785
-ROUND 68/800 accuracy=0.214189 test_loss=3.102056 cost=20.756125
-ROUND 69/800 accuracy=0.207182 test_loss=3.129348 cost=17.920959
-ROUND 70/800 accuracy=0.193013 test_loss=3.111688 cost=21.256010
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 71/800 accuracy=0.232460 test_loss=3.034254 cost=17.700191
-ROUND 72/800 accuracy=0.238220 test_loss=3.076388 cost=17.338464
-ROUND 73/800 accuracy=0.224478 test_loss=3.162698 cost=15.787158
-ROUND 74/800 accuracy=0.096635 test_loss=3.177070 cost=17.785901
-ROUND 75/800 accuracy=0.088516 test_loss=3.193744 cost=18.891522
-ROUND 76/800 accuracy=0.238408 test_loss=3.042974 cost=19.297420
-ROUND 77/800 accuracy=0.088516 test_loss=3.150435 cost=20.892376
-ROUND 78/800 accuracy=0.229845 test_loss=3.100770 cost=18.190539
-ROUND 79/800 accuracy=0.239382 test_loss=3.024282 cost=19.335699
-ROUND 80/800 accuracy=0.238613 test_loss=3.036597 cost=17.038406
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 81/800 accuracy=0.091302 test_loss=3.171350 cost=20.560387
-ROUND 82/800 accuracy=0.238391 test_loss=3.061177 cost=18.697335
-ROUND 83/800 accuracy=0.239587 test_loss=2.986799 cost=17.468852
-ROUND 84/800 accuracy=0.198534 test_loss=3.042487 cost=20.376453
-ROUND 85/800 accuracy=0.138902 test_loss=3.109435 cost=19.540160
-ROUND 86/800 accuracy=0.088516 test_loss=3.223021 cost=19.795908
-ROUND 87/800 accuracy=0.236613 test_loss=2.996663 cost=18.843165
-ROUND 88/800 accuracy=0.250594 test_loss=3.031560 cost=18.631327
-ROUND 89/800 accuracy=0.241279 test_loss=2.995759 cost=17.684031
-ROUND 90/800 accuracy=0.233537 test_loss=3.041835 cost=19.186063
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 91/800 accuracy=0.089832 test_loss=3.072755 cost=19.462611
-ROUND 92/800 accuracy=0.210686 test_loss=3.088227 cost=17.885922
-ROUND 93/800 accuracy=0.088585 test_loss=3.109761 cost=18.098500
-ROUND 94/800 accuracy=0.235007 test_loss=2.994322 cost=18.379026
-ROUND 95/800 accuracy=0.230443 test_loss=3.041099 cost=17.984472
-ROUND 96/800 accuracy=0.224393 test_loss=3.078433 cost=17.676818
-ROUND 97/800 accuracy=0.212617 test_loss=3.043431 cost=19.219186
-ROUND 98/800 accuracy=0.241262 test_loss=3.012617 cost=16.675771
-ROUND 99/800 accuracy=0.222632 test_loss=3.030355 cost=21.071864
-ROUND 100/800 accuracy=0.204481 test_loss=3.030130 cost=17.027571
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 101/800 accuracy=0.240254 test_loss=2.949105 cost=18.134473
-ROUND 102/800 accuracy=0.213147 test_loss=3.028211 cost=16.524740
-ROUND 103/800 accuracy=0.242527 test_loss=2.959254 cost=15.974830
-ROUND 104/800 accuracy=0.246167 test_loss=3.004309 cost=17.835235
-ROUND 105/800 accuracy=0.201918 test_loss=3.066712 cost=18.069642
-ROUND 106/800 accuracy=0.210019 test_loss=3.007742 cost=19.341206
-ROUND 107/800 accuracy=0.240578 test_loss=2.981896 cost=17.867113
-ROUND 108/800 accuracy=0.227743 test_loss=3.006082 cost=18.875845
-ROUND 109/800 accuracy=0.093114 test_loss=3.044826 cost=20.766366
-ROUND 110/800 accuracy=0.258200 test_loss=2.973634 cost=19.051482
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 111/800 accuracy=0.249705 test_loss=3.021064 cost=18.272057
-ROUND 112/800 accuracy=0.243467 test_loss=2.903768 cost=20.943554
-ROUND 113/800 accuracy=0.251107 test_loss=2.914730 cost=18.562172
-ROUND 114/800 accuracy=0.256473 test_loss=2.922288 cost=18.764614
-ROUND 115/800 accuracy=0.257328 test_loss=2.927592 cost=17.707621
-ROUND 116/800 accuracy=0.242800 test_loss=2.931981 cost=17.460730
-ROUND 117/800 accuracy=0.258388 test_loss=2.869235 cost=18.177229
-ROUND 118/800 accuracy=0.238596 test_loss=2.967279 cost=18.295113
-ROUND 119/800 accuracy=0.244783 test_loss=2.932013 cost=17.849079
-ROUND 120/800 accuracy=0.255243 test_loss=2.854644 cost=17.808507
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 121/800 accuracy=0.255311 test_loss=2.859251 cost=19.664615
-ROUND 122/800 accuracy=0.261874 test_loss=2.854245 cost=19.871101
-ROUND 123/800 accuracy=0.248902 test_loss=2.882656 cost=17.871916
-ROUND 124/800 accuracy=0.253260 test_loss=2.850562 cost=20.397429
-ROUND 125/800 accuracy=0.248389 test_loss=2.840036 cost=19.757846
-ROUND 126/800 accuracy=0.261310 test_loss=2.842154 cost=18.652218
-ROUND 127/800 accuracy=0.249107 test_loss=2.878258 cost=16.669352
-ROUND 128/800 accuracy=0.253072 test_loss=2.905098 cost=18.830640
-ROUND 129/800 accuracy=0.268728 test_loss=2.893966 cost=16.633211
-ROUND 130/800 accuracy=0.247859 test_loss=2.856410 cost=18.122444
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 131/800 accuracy=0.254986 test_loss=2.834732 cost=20.388170
-ROUND 132/800 accuracy=0.261173 test_loss=2.830325 cost=18.493517
-ROUND 133/800 accuracy=0.258063 test_loss=2.922476 cost=17.132029
-ROUND 134/800 accuracy=0.258678 test_loss=2.819368 cost=20.007106
-ROUND 135/800 accuracy=0.265412 test_loss=2.849058 cost=19.771694
-ROUND 136/800 accuracy=0.272796 test_loss=2.852828 cost=18.513354
-ROUND 137/800 accuracy=0.274744 test_loss=2.855576 cost=17.861600
-ROUND 138/800 accuracy=0.264694 test_loss=2.807148 cost=18.594367
-ROUND 139/800 accuracy=0.265617 test_loss=2.804986 cost=19.153380
-ROUND 140/800 accuracy=0.257140 test_loss=2.794619 cost=17.733511
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 141/800 accuracy=0.261857 test_loss=2.795454 cost=16.974035
-ROUND 142/800 accuracy=0.246851 test_loss=2.813110 cost=20.013331
-ROUND 143/800 accuracy=0.264472 test_loss=2.787297 cost=17.388073
-ROUND 144/800 accuracy=0.265669 test_loss=2.792947 cost=18.792714
-ROUND 145/800 accuracy=0.268933 test_loss=2.798873 cost=17.543550
-ROUND 146/800 accuracy=0.271343 test_loss=2.782651 cost=18.023666
-ROUND 147/800 accuracy=0.242971 test_loss=2.811166 cost=19.299807
-ROUND 148/800 accuracy=0.271052 test_loss=2.781468 cost=22.484475
-ROUND 149/800 accuracy=0.265583 test_loss=2.774847 cost=20.274200
-ROUND 150/800 accuracy=0.277633 test_loss=2.789669 cost=18.000787
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 151/800 accuracy=0.277872 test_loss=2.768285 cost=15.477318
-ROUND 152/800 accuracy=0.275547 test_loss=2.778312 cost=17.653481
-ROUND 153/800 accuracy=0.271309 test_loss=2.768222 cost=17.919964
-ROUND 154/800 accuracy=0.261191 test_loss=2.767710 cost=16.412458
-ROUND 155/800 accuracy=0.258353 test_loss=2.795210 cost=17.977486
-ROUND 156/800 accuracy=0.255431 test_loss=2.864478 cost=18.126763
-ROUND 157/800 accuracy=0.274436 test_loss=2.751656 cost=17.224403
-ROUND 158/800 accuracy=0.281598 test_loss=2.784063 cost=17.929121
-ROUND 159/800 accuracy=0.273086 test_loss=2.763859 cost=19.126711
-ROUND 160/800 accuracy=0.290793 test_loss=2.778677 cost=17.989235
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 161/800 accuracy=0.277342 test_loss=2.749786 cost=20.620810
-ROUND 162/800 accuracy=0.260712 test_loss=2.778034 cost=18.730231
-ROUND 163/800 accuracy=0.273992 test_loss=2.774671 cost=18.293301
-ROUND 164/800 accuracy=0.267754 test_loss=2.750184 cost=19.644235
-ROUND 165/800 accuracy=0.291425 test_loss=2.745533 cost=16.622330
-ROUND 166/800 accuracy=0.297441 test_loss=2.806060 cost=15.985922
-ROUND 167/800 accuracy=0.282435 test_loss=2.735663 cost=21.066089
-ROUND 168/800 accuracy=0.278470 test_loss=2.755569 cost=19.256952
-ROUND 169/800 accuracy=0.289357 test_loss=2.736685 cost=16.979154
-ROUND 170/800 accuracy=0.290707 test_loss=2.724328 cost=17.325806
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 171/800 accuracy=0.289477 test_loss=2.722281 cost=18.314528
-ROUND 172/800 accuracy=0.296912 test_loss=2.747037 cost=19.344652
-ROUND 173/800 accuracy=0.285563 test_loss=2.725708 cost=16.528889
-ROUND 174/800 accuracy=0.282213 test_loss=2.767129 cost=16.914538
-ROUND 175/800 accuracy=0.271463 test_loss=2.784641 cost=17.566275
-ROUND 176/800 accuracy=0.284623 test_loss=2.742617 cost=17.194569
-ROUND 177/800 accuracy=0.283563 test_loss=2.729064 cost=18.797845
-ROUND 178/800 accuracy=0.270232 test_loss=2.734694 cost=17.218427
-ROUND 179/800 accuracy=0.281444 test_loss=2.720536 cost=16.562075
-ROUND 180/800 accuracy=0.289408 test_loss=2.727687 cost=16.154290
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 181/800 accuracy=0.287973 test_loss=2.734411 cost=20.322419
-ROUND 182/800 accuracy=0.278914 test_loss=2.734378 cost=17.651825
-ROUND 183/800 accuracy=0.278128 test_loss=2.735105 cost=16.059004
-ROUND 184/800 accuracy=0.295972 test_loss=2.716625 cost=19.129957
-ROUND 185/800 accuracy=0.273719 test_loss=2.771419 cost=17.607742
-ROUND 186/800 accuracy=0.290348 test_loss=2.715161 cost=16.817176
-ROUND 187/800 accuracy=0.294656 test_loss=2.700947 cost=17.254311
-ROUND 188/800 accuracy=0.268437 test_loss=2.802626 cost=16.828199
-ROUND 189/800 accuracy=0.281034 test_loss=2.716677 cost=18.390956
-ROUND 190/800 accuracy=0.248748 test_loss=2.850673 cost=16.672941
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 191/800 accuracy=0.264284 test_loss=2.730465 cost=17.982206
-ROUND 192/800 accuracy=0.290622 test_loss=2.726581 cost=16.886472
-ROUND 193/800 accuracy=0.223008 test_loss=2.899016 cost=18.450987
-ROUND 194/800 accuracy=0.285050 test_loss=2.721597 cost=17.854580
-ROUND 195/800 accuracy=0.291647 test_loss=2.720435 cost=17.948675
-ROUND 196/800 accuracy=0.243518 test_loss=2.803497 cost=17.037374
-ROUND 197/800 accuracy=0.249415 test_loss=2.795044 cost=19.491482
-ROUND 198/800 accuracy=0.285956 test_loss=2.755668 cost=17.125214
-ROUND 199/800 accuracy=0.290212 test_loss=2.738284 cost=18.979466
-ROUND 200/800 accuracy=0.294177 test_loss=2.698131 cost=16.778892
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 201/800 accuracy=0.297083 test_loss=2.711449 cost=17.558181
-ROUND 202/800 accuracy=0.263395 test_loss=2.790598 cost=17.959080
-ROUND 203/800 accuracy=0.266421 test_loss=2.767759 cost=18.345006
-ROUND 204/800 accuracy=0.279649 test_loss=2.701673 cost=16.612035
-ROUND 205/800 accuracy=0.291340 test_loss=2.708388 cost=20.512845
-ROUND 206/800 accuracy=0.271958 test_loss=2.733897 cost=16.088690
-ROUND 207/800 accuracy=0.279222 test_loss=2.743062 cost=16.056069
-ROUND 208/800 accuracy=0.284708 test_loss=2.703511 cost=16.969619
-ROUND 209/800 accuracy=0.306944 test_loss=2.668818 cost=18.660076
-ROUND 210/800 accuracy=0.260302 test_loss=2.781329 cost=15.909127
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 211/800 accuracy=0.279068 test_loss=2.717965 cost=18.490646
-ROUND 212/800 accuracy=0.264267 test_loss=2.760071 cost=16.813878
-ROUND 213/800 accuracy=0.296980 test_loss=2.676127 cost=19.632091
-ROUND 214/800 accuracy=0.279171 test_loss=2.745157 cost=15.712435
-ROUND 215/800 accuracy=0.299885 test_loss=2.670854 cost=21.659914
-ROUND 216/800 accuracy=0.275496 test_loss=2.723989 cost=18.238244
-ROUND 217/800 accuracy=0.294262 test_loss=2.676833 cost=20.419591
-ROUND 218/800 accuracy=0.301270 test_loss=2.665135 cost=16.091699
-ROUND 219/800 accuracy=0.300484 test_loss=2.655870 cost=15.515312
-ROUND 220/800 accuracy=0.298997 test_loss=2.665537 cost=16.714687
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 221/800 accuracy=0.306722 test_loss=2.644658 cost=16.597417
-ROUND 222/800 accuracy=0.280760 test_loss=2.663497 cost=18.545756
-ROUND 223/800 accuracy=0.308004 test_loss=2.649910 cost=21.586733
-ROUND 224/800 accuracy=0.286161 test_loss=2.669778 cost=16.827036
-ROUND 225/800 accuracy=0.276282 test_loss=2.702888 cost=18.486491
-ROUND 226/800 accuracy=0.274812 test_loss=2.738320 cost=16.596376
-ROUND 227/800 accuracy=0.297988 test_loss=2.681355 cost=15.548269
-ROUND 228/800 accuracy=0.235468 test_loss=2.791633 cost=18.230350
-ROUND 229/800 accuracy=0.282521 test_loss=2.667625 cost=18.216018
-ROUND 230/800 accuracy=0.267754 test_loss=2.697609 cost=18.323671
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 231/800 accuracy=0.295066 test_loss=2.657455 cost=16.697973
-ROUND 232/800 accuracy=0.271035 test_loss=2.762893 cost=17.714610
-ROUND 233/800 accuracy=0.296433 test_loss=2.684058 cost=16.996433
-ROUND 234/800 accuracy=0.293681 test_loss=2.665897 cost=21.433833
-ROUND 235/800 accuracy=0.288964 test_loss=2.703673 cost=16.542897
-ROUND 236/800 accuracy=0.303765 test_loss=2.634340 cost=16.346865
-ROUND 237/800 accuracy=0.292912 test_loss=2.698825 cost=14.982767
-ROUND 238/800 accuracy=0.302278 test_loss=2.650143 cost=18.002435
-ROUND 239/800 accuracy=0.296877 test_loss=2.669271 cost=17.688287
-ROUND 240/800 accuracy=0.299988 test_loss=2.641616 cost=20.994605
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 241/800 accuracy=0.307354 test_loss=2.645046 cost=21.577221
-ROUND 242/800 accuracy=0.297322 test_loss=2.689981 cost=16.411300
-ROUND 243/800 accuracy=0.296570 test_loss=2.673056 cost=17.123121
-ROUND 244/800 accuracy=0.294314 test_loss=2.662058 cost=17.489828
-ROUND 245/800 accuracy=0.300740 test_loss=2.628714 cost=15.304659
-ROUND 246/800 accuracy=0.307765 test_loss=2.628148 cost=16.562981
-ROUND 247/800 accuracy=0.293715 test_loss=2.675707 cost=18.752347
-ROUND 248/800 accuracy=0.307337 test_loss=2.637364 cost=18.087903
-ROUND 249/800 accuracy=0.301390 test_loss=2.641624 cost=18.339463
-ROUND 250/800 accuracy=0.313405 test_loss=2.645693 cost=17.194873
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 251/800 accuracy=0.308944 test_loss=2.657189 cost=18.472008
-ROUND 252/800 accuracy=0.306004 test_loss=2.625688 cost=16.988759
-ROUND 253/800 accuracy=0.304346 test_loss=2.628117 cost=17.861703
-ROUND 254/800 accuracy=0.268677 test_loss=2.724712 cost=18.586558
-ROUND 255/800 accuracy=0.298091 test_loss=2.622109 cost=19.596972
-ROUND 256/800 accuracy=0.299065 test_loss=2.654390 cost=19.010984
-ROUND 257/800 accuracy=0.258678 test_loss=2.809108 cost=18.422430
-ROUND 258/800 accuracy=0.096088 test_loss=4.046176 cost=19.816234
-ROUND 259/800 accuracy=0.290417 test_loss=2.670398 cost=16.976561
-ROUND 260/800 accuracy=0.280965 test_loss=2.695114 cost=18.031486
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 261/800 accuracy=0.312721 test_loss=2.636025 cost=16.441385
-ROUND 262/800 accuracy=0.253875 test_loss=2.766265 cost=17.926224
-ROUND 263/800 accuracy=0.309457 test_loss=2.608493 cost=17.258364
-ROUND 264/800 accuracy=0.317079 test_loss=2.609377 cost=16.805976
-ROUND 265/800 accuracy=0.306346 test_loss=2.609349 cost=18.714079
-ROUND 266/800 accuracy=0.301355 test_loss=2.640327 cost=18.227757
-ROUND 267/800 accuracy=0.298723 test_loss=2.656045 cost=19.838754
-ROUND 268/800 accuracy=0.285648 test_loss=2.660990 cost=19.777421
-ROUND 269/800 accuracy=0.289238 test_loss=2.657988 cost=16.452125
-ROUND 270/800 accuracy=0.250970 test_loss=2.740373 cost=18.107344
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 271/800 accuracy=0.296125 test_loss=2.642201 cost=17.095551
-ROUND 272/800 accuracy=0.306380 test_loss=2.608021 cost=16.760903
-ROUND 273/800 accuracy=0.296877 test_loss=2.646406 cost=17.728304
-ROUND 274/800 accuracy=0.301885 test_loss=2.644041 cost=18.214455
-ROUND 275/800 accuracy=0.312157 test_loss=2.627612 cost=16.743152
-ROUND 276/800 accuracy=0.277222 test_loss=2.683283 cost=18.445077
-ROUND 277/800 accuracy=0.304927 test_loss=2.615476 cost=16.767428
-ROUND 278/800 accuracy=0.301868 test_loss=2.645468 cost=15.237355
-ROUND 279/800 accuracy=0.310448 test_loss=2.630674 cost=15.951898
-ROUND 280/800 accuracy=0.308790 test_loss=2.641544 cost=20.498410
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 281/800 accuracy=0.306431 test_loss=2.620322 cost=16.960476
-ROUND 282/800 accuracy=0.316550 test_loss=2.595892 cost=19.276327
-ROUND 283/800 accuracy=0.296125 test_loss=2.629418 cost=18.135995
-ROUND 284/800 accuracy=0.310773 test_loss=2.642510 cost=18.101570
-ROUND 285/800 accuracy=0.309798 test_loss=2.604639 cost=17.006840
-ROUND 286/800 accuracy=0.304210 test_loss=2.624324 cost=17.783036
-ROUND 287/800 accuracy=0.313405 test_loss=2.593753 cost=17.242894
-ROUND 288/800 accuracy=0.298621 test_loss=2.662476 cost=16.622406
-ROUND 289/800 accuracy=0.311337 test_loss=2.607937 cost=20.264855
-ROUND 290/800 accuracy=0.233195 test_loss=2.786029 cost=17.884924
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 291/800 accuracy=0.313969 test_loss=2.585581 cost=17.781486
-ROUND 292/800 accuracy=0.275684 test_loss=2.711143 cost=18.620527
-ROUND 293/800 accuracy=0.308294 test_loss=2.589649 cost=19.350875
-ROUND 294/800 accuracy=0.300962 test_loss=2.663333 cost=17.959572
-ROUND 295/800 accuracy=0.276915 test_loss=2.690191 cost=16.719415
-ROUND 296/800 accuracy=0.259789 test_loss=2.723298 cost=17.330859
-ROUND 297/800 accuracy=0.295903 test_loss=2.711151 cost=15.953284
-ROUND 298/800 accuracy=0.302227 test_loss=2.662523 cost=16.522316
-ROUND 299/800 accuracy=0.305714 test_loss=2.628591 cost=19.088560
-ROUND 300/800 accuracy=0.279632 test_loss=2.680714 cost=17.572616
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 301/800 accuracy=0.307132 test_loss=2.609853 cost=17.481694
-ROUND 302/800 accuracy=0.312157 test_loss=2.605676 cost=15.870779
-ROUND 303/800 accuracy=0.293972 test_loss=2.611474 cost=20.822668
-ROUND 304/800 accuracy=0.271018 test_loss=2.696953 cost=16.778381
-ROUND 305/800 accuracy=0.312106 test_loss=2.608884 cost=16.359500
-ROUND 306/800 accuracy=0.306688 test_loss=2.621656 cost=18.430541
-ROUND 307/800 accuracy=0.309422 test_loss=2.609004 cost=18.451215
-ROUND 308/800 accuracy=0.293921 test_loss=2.651140 cost=18.734289
-ROUND 309/800 accuracy=0.302637 test_loss=2.690017 cost=17.278539
-ROUND 310/800 accuracy=0.300569 test_loss=2.635599 cost=19.300073
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 311/800 accuracy=0.306431 test_loss=2.636071 cost=15.831994
-ROUND 312/800 accuracy=0.281444 test_loss=2.698777 cost=18.274807
-ROUND 313/800 accuracy=0.315712 test_loss=2.595202 cost=17.627994
-ROUND 314/800 accuracy=0.313610 test_loss=2.595115 cost=17.617003
-ROUND 315/800 accuracy=0.308568 test_loss=2.599097 cost=17.187218
-ROUND 316/800 accuracy=0.310465 test_loss=2.639821 cost=16.736062
-ROUND 317/800 accuracy=0.312550 test_loss=2.586337 cost=20.484819
-ROUND 318/800 accuracy=0.313644 test_loss=2.622362 cost=17.136456
-ROUND 319/800 accuracy=0.310175 test_loss=2.644060 cost=16.434838
-ROUND 320/800 accuracy=0.309200 test_loss=2.602814 cost=16.508607
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 321/800 accuracy=0.299321 test_loss=2.615567 cost=17.231662
-ROUND 322/800 accuracy=0.299321 test_loss=2.682345 cost=16.879511
-ROUND 323/800 accuracy=0.315524 test_loss=2.596719 cost=18.238134
-ROUND 324/800 accuracy=0.312020 test_loss=2.576226 cost=19.609742
-ROUND 325/800 accuracy=0.307918 test_loss=2.609764 cost=18.634327
-ROUND 326/800 accuracy=0.305679 test_loss=2.657349 cost=18.120488
-ROUND 327/800 accuracy=0.264951 test_loss=2.723295 cost=18.903937
-ROUND 328/800 accuracy=0.314601 test_loss=2.609709 cost=18.119309
-ROUND 329/800 accuracy=0.315216 test_loss=2.584294 cost=16.304384
-ROUND 330/800 accuracy=0.307508 test_loss=2.600034 cost=19.182662
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 331/800 accuracy=0.305765 test_loss=2.643292 cost=17.375316
-ROUND 332/800 accuracy=0.302124 test_loss=2.598124 cost=17.571789
-ROUND 333/800 accuracy=0.315798 test_loss=2.611136 cost=16.730757
-ROUND 334/800 accuracy=0.281512 test_loss=2.732697 cost=17.033593
-ROUND 335/800 accuracy=0.311405 test_loss=2.595611 cost=17.014785
-ROUND 336/800 accuracy=0.284435 test_loss=2.638477 cost=19.517440
-ROUND 337/800 accuracy=0.294126 test_loss=2.661793 cost=17.635770
-ROUND 338/800 accuracy=0.312909 test_loss=2.606236 cost=16.623584
-ROUND 339/800 accuracy=0.309610 test_loss=2.590882 cost=17.560956
-ROUND 340/800 accuracy=0.324224 test_loss=2.589191 cost=19.111549
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 341/800 accuracy=0.321592 test_loss=2.589767 cost=19.417989
-ROUND 342/800 accuracy=0.315131 test_loss=2.580650 cost=18.025973
-ROUND 343/800 accuracy=0.287460 test_loss=2.654731 cost=19.439167
-ROUND 344/800 accuracy=0.293613 test_loss=2.648737 cost=15.960180
-ROUND 345/800 accuracy=0.309337 test_loss=2.604433 cost=18.956285
-ROUND 346/800 accuracy=0.293169 test_loss=2.642556 cost=18.693788
-ROUND 347/800 accuracy=0.306261 test_loss=2.596183 cost=17.898585
-ROUND 348/800 accuracy=0.320019 test_loss=2.580180 cost=16.904634
-ROUND 349/800 accuracy=0.303423 test_loss=2.609421 cost=19.423595
-ROUND 350/800 accuracy=0.274283 test_loss=2.712913 cost=16.809764
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 351/800 accuracy=0.308739 test_loss=2.580445 cost=17.329570
-ROUND 352/800 accuracy=0.312448 test_loss=2.595954 cost=15.883881
-ROUND 353/800 accuracy=0.317165 test_loss=2.574188 cost=16.500992
-ROUND 354/800 accuracy=0.312003 test_loss=2.580286 cost=16.264485
-ROUND 355/800 accuracy=0.322600 test_loss=2.567569 cost=18.887683
-ROUND 356/800 accuracy=0.302637 test_loss=2.671294 cost=18.871218
-ROUND 357/800 accuracy=0.324224 test_loss=2.574628 cost=18.871446
-ROUND 358/800 accuracy=0.306449 test_loss=2.626946 cost=16.960305
-ROUND 359/800 accuracy=0.299202 test_loss=2.625669 cost=16.728643
-ROUND 360/800 accuracy=0.311815 test_loss=2.602830 cost=17.722987
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 361/800 accuracy=0.278504 test_loss=2.677564 cost=19.808846
-ROUND 362/800 accuracy=0.290143 test_loss=2.711569 cost=16.210968
-ROUND 363/800 accuracy=0.307765 test_loss=2.644794 cost=16.426923
-ROUND 364/800 accuracy=0.312995 test_loss=2.590410 cost=17.447081
-ROUND 365/800 accuracy=0.320908 test_loss=2.567275 cost=18.680508
-ROUND 366/800 accuracy=0.297048 test_loss=2.612277 cost=16.670144
-ROUND 367/800 accuracy=0.312721 test_loss=2.590592 cost=16.897580
-ROUND 368/800 accuracy=0.242869 test_loss=2.787055 cost=16.835780
-ROUND 369/800 accuracy=0.320942 test_loss=2.579630 cost=19.040320
-ROUND 370/800 accuracy=0.302603 test_loss=2.621051 cost=19.367772
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 371/800 accuracy=0.323301 test_loss=2.563163 cost=17.616136
-ROUND 372/800 accuracy=0.302210 test_loss=2.616611 cost=17.210781
-ROUND 373/800 accuracy=0.307525 test_loss=2.613981 cost=17.485766
-ROUND 374/800 accuracy=0.288144 test_loss=2.677930 cost=18.848082
-ROUND 375/800 accuracy=0.292485 test_loss=2.636933 cost=17.027911
-ROUND 376/800 accuracy=0.308773 test_loss=2.591450 cost=16.865030
-ROUND 377/800 accuracy=0.317250 test_loss=2.589428 cost=17.500564
-ROUND 378/800 accuracy=0.294963 test_loss=2.650453 cost=17.627395
-ROUND 379/800 accuracy=0.296621 test_loss=2.623721 cost=18.139042
-ROUND 380/800 accuracy=0.298467 test_loss=2.624550 cost=17.832460
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 381/800 accuracy=0.310892 test_loss=2.606311 cost=18.244435
-ROUND 382/800 accuracy=0.313354 test_loss=2.622589 cost=16.563116
-ROUND 383/800 accuracy=0.239878 test_loss=2.786534 cost=17.033762
-ROUND 384/800 accuracy=0.306397 test_loss=2.630510 cost=15.592234
-ROUND 385/800 accuracy=0.281188 test_loss=2.677967 cost=16.332540
-ROUND 386/800 accuracy=0.262062 test_loss=2.739738 cost=19.020859
-ROUND 387/800 accuracy=0.297424 test_loss=2.643364 cost=17.042544
-ROUND 388/800 accuracy=0.313371 test_loss=2.606074 cost=17.995556
-ROUND 389/800 accuracy=0.317387 test_loss=2.576312 cost=19.067867
-ROUND 390/800 accuracy=0.306825 test_loss=2.594268 cost=17.964975
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 391/800 accuracy=0.313012 test_loss=2.601644 cost=16.054316
-ROUND 392/800 accuracy=0.322207 test_loss=2.585639 cost=18.363389
-ROUND 393/800 accuracy=0.269617 test_loss=2.743260 cost=18.681202
-ROUND 394/800 accuracy=0.282247 test_loss=2.677245 cost=17.698531
-ROUND 395/800 accuracy=0.224752 test_loss=2.968737 cost=17.905328
-ROUND 396/800 accuracy=0.280504 test_loss=2.710252 cost=17.163729
-ROUND 397/800 accuracy=0.303372 test_loss=2.645326 cost=17.087111
-ROUND 398/800 accuracy=0.239963 test_loss=2.853258 cost=16.496678
-ROUND 399/800 accuracy=0.273565 test_loss=2.743001 cost=18.361601
-ROUND 400/800 accuracy=0.172965 test_loss=3.071423 cost=19.351593
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 401/800 accuracy=0.219385 test_loss=2.887450 cost=16.470360
-ROUND 402/800 accuracy=0.302090 test_loss=2.630645 cost=17.075919
-ROUND 403/800 accuracy=0.312567 test_loss=2.606755 cost=17.419340
-ROUND 404/800 accuracy=0.304158 test_loss=2.597368 cost=18.503857
-ROUND 405/800 accuracy=0.297681 test_loss=2.617649 cost=20.921637
-ROUND 406/800 accuracy=0.326189 test_loss=2.567189 cost=17.219094
-ROUND 407/800 accuracy=0.287614 test_loss=2.649107 cost=16.892543
-ROUND 408/800 accuracy=0.317473 test_loss=2.591011 cost=17.834486
-ROUND 409/800 accuracy=0.320840 test_loss=2.608694 cost=18.393069
-ROUND 410/800 accuracy=0.322993 test_loss=2.586152 cost=19.347950
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 411/800 accuracy=0.320583 test_loss=2.565401 cost=18.483670
-ROUND 412/800 accuracy=0.306449 test_loss=2.614637 cost=18.392917
-ROUND 413/800 accuracy=0.317831 test_loss=2.561047 cost=21.560489
-ROUND 414/800 accuracy=0.302347 test_loss=2.632046 cost=16.617161
-ROUND 415/800 accuracy=0.322395 test_loss=2.574679 cost=18.449546
-ROUND 416/800 accuracy=0.297647 test_loss=2.648920 cost=17.744623
-ROUND 417/800 accuracy=0.277940 test_loss=2.690231 cost=17.877659
-ROUND 418/800 accuracy=0.312721 test_loss=2.580654 cost=18.610311
-ROUND 419/800 accuracy=0.327044 test_loss=2.549815 cost=16.922426
-ROUND 420/800 accuracy=0.309696 test_loss=2.606297 cost=17.496074
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 421/800 accuracy=0.327830 test_loss=2.551025 cost=19.395623
-ROUND 422/800 accuracy=0.316874 test_loss=2.584556 cost=17.376270
-ROUND 423/800 accuracy=0.281136 test_loss=2.712784 cost=16.989333
-ROUND 424/800 accuracy=0.295835 test_loss=2.627007 cost=16.946391
-ROUND 425/800 accuracy=0.298399 test_loss=2.659725 cost=18.865584
-ROUND 426/800 accuracy=0.297356 test_loss=2.625572 cost=16.763108
-ROUND 427/800 accuracy=0.299082 test_loss=2.658680 cost=16.345675
-ROUND 428/800 accuracy=0.321506 test_loss=2.553781 cost=18.786574
-ROUND 429/800 accuracy=0.290246 test_loss=2.629174 cost=16.898236
-ROUND 430/800 accuracy=0.334290 test_loss=2.574604 cost=17.538252
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 431/800 accuracy=0.318395 test_loss=2.568378 cost=18.017339
-ROUND 432/800 accuracy=0.318122 test_loss=2.574953 cost=17.876012
-ROUND 433/800 accuracy=0.310004 test_loss=2.613526 cost=16.572605
-ROUND 434/800 accuracy=0.319865 test_loss=2.570894 cost=17.450404
-ROUND 435/800 accuracy=0.279513 test_loss=2.751148 cost=17.253676
-ROUND 436/800 accuracy=0.307525 test_loss=2.583986 cost=17.125613
-ROUND 437/800 accuracy=0.307201 test_loss=2.611677 cost=17.977222
-ROUND 438/800 accuracy=0.304261 test_loss=2.610779 cost=17.702490
-ROUND 439/800 accuracy=0.319387 test_loss=2.579509 cost=16.286691
-ROUND 440/800 accuracy=0.315866 test_loss=2.573785 cost=18.402788
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 441/800 accuracy=0.314704 test_loss=2.583268 cost=17.213897
-ROUND 442/800 accuracy=0.275479 test_loss=2.687106 cost=18.254421
-ROUND 443/800 accuracy=0.320088 test_loss=2.552020 cost=17.160059
-ROUND 444/800 accuracy=0.315917 test_loss=2.568421 cost=18.034118
-ROUND 445/800 accuracy=0.272300 test_loss=2.759420 cost=15.941210
-ROUND 446/800 accuracy=0.320754 test_loss=2.571084 cost=17.569571
-ROUND 447/800 accuracy=0.317729 test_loss=2.579068 cost=15.879089
-ROUND 448/800 accuracy=0.314174 test_loss=2.597255 cost=18.251636
-ROUND 449/800 accuracy=0.331368 test_loss=2.568851 cost=17.063263
-ROUND 450/800 accuracy=0.299578 test_loss=2.647574 cost=15.980565
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 451/800 accuracy=0.322002 test_loss=2.559792 cost=16.468630
-ROUND 452/800 accuracy=0.289682 test_loss=2.634365 cost=17.808262
-ROUND 453/800 accuracy=0.308312 test_loss=2.620228 cost=16.645549
-ROUND 454/800 accuracy=0.323044 test_loss=2.548220 cost=17.994860
-ROUND 455/800 accuracy=0.281341 test_loss=2.719096 cost=16.331002
-ROUND 456/800 accuracy=0.294228 test_loss=2.638579 cost=18.186980
-ROUND 457/800 accuracy=0.319233 test_loss=2.539463 cost=19.185466
-ROUND 458/800 accuracy=0.331778 test_loss=2.540726 cost=15.554519
-ROUND 459/800 accuracy=0.332701 test_loss=2.522381 cost=17.858277
-ROUND 460/800 accuracy=0.318378 test_loss=2.578114 cost=17.993499
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 461/800 accuracy=0.306893 test_loss=2.610155 cost=19.548968
-ROUND 462/800 accuracy=0.289443 test_loss=2.696367 cost=17.554546
-ROUND 463/800 accuracy=0.336974 test_loss=2.530424 cost=16.070804
-ROUND 464/800 accuracy=0.329505 test_loss=2.536208 cost=15.873377
-ROUND 465/800 accuracy=0.318464 test_loss=2.563195 cost=16.928190
-ROUND 466/800 accuracy=0.330479 test_loss=2.534627 cost=17.696417
-ROUND 467/800 accuracy=0.333521 test_loss=2.547316 cost=18.842497
-ROUND 468/800 accuracy=0.320224 test_loss=2.569412 cost=16.646473
-ROUND 469/800 accuracy=0.310516 test_loss=2.621118 cost=17.711966
-ROUND 470/800 accuracy=0.330855 test_loss=2.523636 cost=18.068817
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 471/800 accuracy=0.294314 test_loss=2.673627 cost=16.857558
-ROUND 472/800 accuracy=0.326651 test_loss=2.555272 cost=18.519037
-ROUND 473/800 accuracy=0.323284 test_loss=2.553062 cost=19.401069
-ROUND 474/800 accuracy=0.313012 test_loss=2.636150 cost=17.110766
-ROUND 475/800 accuracy=0.297920 test_loss=2.625814 cost=19.622691
-ROUND 476/800 accuracy=0.311969 test_loss=2.586054 cost=17.529366
-ROUND 477/800 accuracy=0.320139 test_loss=2.566455 cost=17.031492
-ROUND 478/800 accuracy=0.338991 test_loss=2.540353 cost=18.531695
-ROUND 479/800 accuracy=0.324976 test_loss=2.572292 cost=17.519352
-ROUND 480/800 accuracy=0.320993 test_loss=2.583259 cost=19.359944
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 481/800 accuracy=0.324275 test_loss=2.556678 cost=16.253817
-ROUND 482/800 accuracy=0.333761 test_loss=2.546418 cost=18.583994
-ROUND 483/800 accuracy=0.299116 test_loss=2.673495 cost=16.241289
-ROUND 484/800 accuracy=0.303270 test_loss=2.639389 cost=18.288649
-ROUND 485/800 accuracy=0.311320 test_loss=2.600326 cost=17.783967
-ROUND 486/800 accuracy=0.282418 test_loss=2.732206 cost=18.129006
-ROUND 487/800 accuracy=0.320310 test_loss=2.573954 cost=18.798538
-ROUND 488/800 accuracy=0.339674 test_loss=2.514420 cost=17.084243
-ROUND 489/800 accuracy=0.282726 test_loss=2.717229 cost=15.772926
-ROUND 490/800 accuracy=0.291545 test_loss=2.691396 cost=17.429479
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 491/800 accuracy=0.318464 test_loss=2.580099 cost=16.223890
-ROUND 492/800 accuracy=0.296518 test_loss=2.620404 cost=18.780341
-ROUND 493/800 accuracy=0.303458 test_loss=2.598931 cost=17.998646
-ROUND 494/800 accuracy=0.274624 test_loss=2.735773 cost=16.734315
-ROUND 495/800 accuracy=0.321113 test_loss=2.564972 cost=18.822519
-ROUND 496/800 accuracy=0.239792 test_loss=2.879460 cost=20.195966
-ROUND 497/800 accuracy=0.317302 test_loss=2.573728 cost=19.020701
-ROUND 498/800 accuracy=0.335436 test_loss=2.523935 cost=17.638849
-ROUND 499/800 accuracy=0.285512 test_loss=2.699922 cost=16.121227
-ROUND 500/800 accuracy=0.316909 test_loss=2.565840 cost=17.279887
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 501/800 accuracy=0.321147 test_loss=2.571524 cost=16.941374
-ROUND 502/800 accuracy=0.252235 test_loss=2.818041 cost=16.269918
-ROUND 503/800 accuracy=0.325352 test_loss=2.566558 cost=16.867315
-ROUND 504/800 accuracy=0.305047 test_loss=2.587697 cost=18.054781
-ROUND 505/800 accuracy=0.295954 test_loss=2.655680 cost=17.265332
-ROUND 506/800 accuracy=0.342990 test_loss=2.511187 cost=19.187998
-ROUND 507/800 accuracy=0.316242 test_loss=2.582296 cost=16.142064
-ROUND 508/800 accuracy=0.274898 test_loss=2.683924 cost=17.740010
-ROUND 509/800 accuracy=0.320258 test_loss=2.561788 cost=17.566524
-ROUND 510/800 accuracy=0.305936 test_loss=2.590628 cost=17.645723
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 511/800 accuracy=0.283050 test_loss=2.749691 cost=17.178279
-ROUND 512/800 accuracy=0.313319 test_loss=2.606748 cost=16.587468
-ROUND 513/800 accuracy=0.302774 test_loss=2.646837 cost=15.516420
-ROUND 514/800 accuracy=0.325010 test_loss=2.567163 cost=16.838720
-ROUND 515/800 accuracy=0.270608 test_loss=2.727573 cost=17.966988
-ROUND 516/800 accuracy=0.341195 test_loss=2.544545 cost=21.174784
-ROUND 517/800 accuracy=0.266814 test_loss=2.851700 cost=15.980067
-ROUND 518/800 accuracy=0.328924 test_loss=2.554838 cost=19.032534
-ROUND 519/800 accuracy=0.318430 test_loss=2.597216 cost=16.920529
-ROUND 520/800 accuracy=0.321216 test_loss=2.579196 cost=17.404888
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 521/800 accuracy=0.335111 test_loss=2.557058 cost=17.409997
-ROUND 522/800 accuracy=0.321831 test_loss=2.572108 cost=17.894947
-ROUND 523/800 accuracy=0.290519 test_loss=2.709419 cost=17.815894
-ROUND 524/800 accuracy=0.334359 test_loss=2.525266 cost=18.626033
-ROUND 525/800 accuracy=0.234767 test_loss=2.948980 cost=16.916793
-ROUND 526/800 accuracy=0.296877 test_loss=2.642585 cost=15.199224
-ROUND 527/800 accuracy=0.306705 test_loss=2.618667 cost=16.893714
-ROUND 528/800 accuracy=0.329419 test_loss=2.537100 cost=16.738600
-ROUND 529/800 accuracy=0.318207 test_loss=2.582905 cost=17.867154
-ROUND 530/800 accuracy=0.330513 test_loss=2.535802 cost=18.184284
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 531/800 accuracy=0.333162 test_loss=2.541734 cost=17.933696
-ROUND 532/800 accuracy=0.297800 test_loss=2.681648 cost=16.734654
-ROUND 533/800 accuracy=0.302945 test_loss=2.621529 cost=16.034933
-ROUND 534/800 accuracy=0.320088 test_loss=2.573429 cost=16.879940
-ROUND 535/800 accuracy=0.326668 test_loss=2.563348 cost=18.278763
-ROUND 536/800 accuracy=0.270591 test_loss=2.779027 cost=17.655026
-ROUND 537/800 accuracy=0.329898 test_loss=2.557668 cost=17.093968
-ROUND 538/800 accuracy=0.315097 test_loss=2.558534 cost=18.682595
-ROUND 539/800 accuracy=0.327539 test_loss=2.550466 cost=18.574176
-ROUND 540/800 accuracy=0.327932 test_loss=2.615218 cost=17.321712
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 541/800 accuracy=0.313712 test_loss=2.598481 cost=17.359868
-ROUND 542/800 accuracy=0.320344 test_loss=2.571787 cost=18.133912
-ROUND 543/800 accuracy=0.308089 test_loss=2.602934 cost=16.207583
-ROUND 544/800 accuracy=0.289631 test_loss=2.698958 cost=17.384594
-ROUND 545/800 accuracy=0.298843 test_loss=2.663230 cost=16.724229
-ROUND 546/800 accuracy=0.322497 test_loss=2.591309 cost=17.023913
-ROUND 547/800 accuracy=0.266284 test_loss=2.786376 cost=16.649649
-ROUND 548/800 accuracy=0.305782 test_loss=2.654523 cost=17.575230
-ROUND 549/800 accuracy=0.307508 test_loss=2.612211 cost=19.358737
-ROUND 550/800 accuracy=0.340443 test_loss=2.520501 cost=17.148583
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 551/800 accuracy=0.322600 test_loss=2.547735 cost=16.054474
-ROUND 552/800 accuracy=0.326736 test_loss=2.568758 cost=16.533335
-ROUND 553/800 accuracy=0.304158 test_loss=2.634863 cost=16.623054
-ROUND 554/800 accuracy=0.284965 test_loss=2.676839 cost=19.023933
-ROUND 555/800 accuracy=0.346853 test_loss=2.516033 cost=20.934133
-ROUND 556/800 accuracy=0.317490 test_loss=2.608057 cost=15.697403
-ROUND 557/800 accuracy=0.283802 test_loss=2.732568 cost=17.931084
-ROUND 558/800 accuracy=0.282640 test_loss=2.678867 cost=19.071188
-ROUND 559/800 accuracy=0.312225 test_loss=2.616664 cost=15.934123
-ROUND 560/800 accuracy=0.307542 test_loss=2.658015 cost=16.541192
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 561/800 accuracy=0.316327 test_loss=2.576960 cost=17.493787
-ROUND 562/800 accuracy=0.329556 test_loss=2.578144 cost=16.945322
-ROUND 563/800 accuracy=0.313439 test_loss=2.570252 cost=19.035317
-ROUND 564/800 accuracy=0.337316 test_loss=2.539530 cost=18.180287
-ROUND 565/800 accuracy=0.321745 test_loss=2.587133 cost=18.055870
-ROUND 566/800 accuracy=0.336888 test_loss=2.524053 cost=18.576727
-ROUND 567/800 accuracy=0.331778 test_loss=2.531913 cost=18.715868
-ROUND 568/800 accuracy=0.322344 test_loss=2.568907 cost=18.522090
-ROUND 569/800 accuracy=0.265669 test_loss=2.776406 cost=16.183600
-ROUND 570/800 accuracy=0.331317 test_loss=2.601530 cost=17.383912
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 571/800 accuracy=0.330513 test_loss=2.557265 cost=18.696502
-ROUND 572/800 accuracy=0.315883 test_loss=2.567770 cost=18.850808
-ROUND 573/800 accuracy=0.333795 test_loss=2.541212 cost=18.487612
-ROUND 574/800 accuracy=0.305953 test_loss=2.629631 cost=17.733590
-ROUND 575/800 accuracy=0.336735 test_loss=2.526340 cost=18.442208
-ROUND 576/800 accuracy=0.306346 test_loss=2.644663 cost=16.857286
-ROUND 577/800 accuracy=0.343639 test_loss=2.520167 cost=18.397169
-ROUND 578/800 accuracy=0.227230 test_loss=2.938266 cost=17.760494
-ROUND 579/800 accuracy=0.287494 test_loss=2.738209 cost=18.630481
-ROUND 580/800 accuracy=0.328582 test_loss=2.614546 cost=17.171156
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 581/800 accuracy=0.335111 test_loss=2.602961 cost=19.154742
-ROUND 582/800 accuracy=0.293767 test_loss=2.668574 cost=17.103130
-ROUND 583/800 accuracy=0.333863 test_loss=2.587239 cost=16.950272
-ROUND 584/800 accuracy=0.336444 test_loss=2.511083 cost=17.948901
-ROUND 585/800 accuracy=0.337606 test_loss=2.552517 cost=16.216545
-ROUND 586/800 accuracy=0.308209 test_loss=2.686578 cost=17.951131
-ROUND 587/800 accuracy=0.338939 test_loss=2.530911 cost=18.260091
-ROUND 588/800 accuracy=0.338768 test_loss=2.529261 cost=18.742005
-ROUND 589/800 accuracy=0.325899 test_loss=2.565534 cost=19.470960
-ROUND 590/800 accuracy=0.342477 test_loss=2.512418 cost=18.808962
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 591/800 accuracy=0.325129 test_loss=2.556852 cost=16.821517
-ROUND 592/800 accuracy=0.340153 test_loss=2.521961 cost=17.111471
-ROUND 593/800 accuracy=0.333949 test_loss=2.533996 cost=18.710169
-ROUND 594/800 accuracy=0.313542 test_loss=2.631456 cost=15.256679
-ROUND 595/800 accuracy=0.282931 test_loss=2.789592 cost=16.187052
-ROUND 596/800 accuracy=0.333795 test_loss=2.519585 cost=19.744148
-ROUND 597/800 accuracy=0.316721 test_loss=2.628272 cost=16.777552
-ROUND 598/800 accuracy=0.339315 test_loss=2.551808 cost=16.135426
-ROUND 599/800 accuracy=0.285597 test_loss=2.748069 cost=17.544981
-ROUND 600/800 accuracy=0.314670 test_loss=2.652779 cost=16.365877
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 601/800 accuracy=0.321147 test_loss=2.611480 cost=18.646102
-ROUND 602/800 accuracy=0.330257 test_loss=2.589906 cost=17.458536
-ROUND 603/800 accuracy=0.329488 test_loss=2.568466 cost=16.897985
-ROUND 604/800 accuracy=0.268489 test_loss=2.789968 cost=17.523983
-ROUND 605/800 accuracy=0.335128 test_loss=2.540044 cost=16.313358
-ROUND 606/800 accuracy=0.316550 test_loss=2.627065 cost=17.587606
-ROUND 607/800 accuracy=0.301868 test_loss=2.695881 cost=16.069710
-ROUND 608/800 accuracy=0.310619 test_loss=2.609465 cost=18.479268
-ROUND 609/800 accuracy=0.333316 test_loss=2.539891 cost=19.548848
-ROUND 610/800 accuracy=0.348254 test_loss=2.527643 cost=19.399469
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 611/800 accuracy=0.308961 test_loss=2.652808 cost=16.390949
-ROUND 612/800 accuracy=0.317712 test_loss=2.630214 cost=16.199396
-ROUND 613/800 accuracy=0.340956 test_loss=2.594692 cost=17.919787
-ROUND 614/800 accuracy=0.278555 test_loss=2.734917 cost=17.343281
-ROUND 615/800 accuracy=0.327625 test_loss=2.546201 cost=16.796563
-ROUND 616/800 accuracy=0.346101 test_loss=2.517604 cost=18.316533
-ROUND 617/800 accuracy=0.337145 test_loss=2.582174 cost=17.237593
-ROUND 618/800 accuracy=0.336735 test_loss=2.616769 cost=18.618283
-ROUND 619/800 accuracy=0.349827 test_loss=2.545814 cost=19.503797
-ROUND 620/800 accuracy=0.328890 test_loss=2.567137 cost=16.975998
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 621/800 accuracy=0.352373 test_loss=2.494351 cost=19.654406
-ROUND 622/800 accuracy=0.262165 test_loss=2.941390 cost=17.283092
-ROUND 623/800 accuracy=0.314345 test_loss=2.600772 cost=16.633237
-ROUND 624/800 accuracy=0.292861 test_loss=2.666148 cost=19.185073
-ROUND 625/800 accuracy=0.306397 test_loss=2.653022 cost=18.217354
-ROUND 626/800 accuracy=0.340341 test_loss=2.527264 cost=17.573789
-ROUND 627/800 accuracy=0.299185 test_loss=2.694658 cost=18.329497
-ROUND 628/800 accuracy=0.340426 test_loss=2.568750 cost=17.404863
-ROUND 629/800 accuracy=0.251448 test_loss=2.939777 cost=16.749981
-ROUND 630/800 accuracy=0.326121 test_loss=2.585850 cost=19.900922
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 631/800 accuracy=0.323865 test_loss=2.627636 cost=17.530462
-ROUND 632/800 accuracy=0.356561 test_loss=2.520728 cost=18.932241
-ROUND 633/800 accuracy=0.330872 test_loss=2.560763 cost=19.389210
-ROUND 634/800 accuracy=0.314926 test_loss=2.630425 cost=17.035600
-ROUND 635/800 accuracy=0.311303 test_loss=2.617514 cost=18.704531
-ROUND 636/800 accuracy=0.276487 test_loss=2.799082 cost=15.106998
-ROUND 637/800 accuracy=0.330753 test_loss=2.552841 cost=16.020968
-ROUND 638/800 accuracy=0.314311 test_loss=2.611537 cost=18.218255
-ROUND 639/800 accuracy=0.321455 test_loss=2.597527 cost=14.833399
-ROUND 640/800 accuracy=0.342631 test_loss=2.530971 cost=17.038668
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 641/800 accuracy=0.320105 test_loss=2.586446 cost=19.656954
-ROUND 642/800 accuracy=0.288964 test_loss=2.734567 cost=17.135150
-ROUND 643/800 accuracy=0.304158 test_loss=2.678625 cost=17.535443
-ROUND 644/800 accuracy=0.302535 test_loss=2.658214 cost=17.495656
-ROUND 645/800 accuracy=0.316139 test_loss=2.612766 cost=16.415206
-ROUND 646/800 accuracy=0.345417 test_loss=2.581803 cost=19.419838
-ROUND 647/800 accuracy=0.281649 test_loss=2.770880 cost=16.984206
-ROUND 648/800 accuracy=0.320156 test_loss=2.612997 cost=17.527533
-ROUND 649/800 accuracy=0.325540 test_loss=2.598872 cost=17.337637
-ROUND 650/800 accuracy=0.331915 test_loss=2.607775 cost=18.050217
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 651/800 accuracy=0.334752 test_loss=2.553561 cost=17.805753
-ROUND 652/800 accuracy=0.321250 test_loss=2.584974 cost=16.492157
-ROUND 653/800 accuracy=0.334906 test_loss=2.537800 cost=18.612560
-ROUND 654/800 accuracy=0.295168 test_loss=2.748192 cost=17.833433
-ROUND 655/800 accuracy=0.299253 test_loss=2.719046 cost=18.424854
-ROUND 656/800 accuracy=0.339794 test_loss=2.522420 cost=19.940266
-ROUND 657/800 accuracy=0.294382 test_loss=2.643510 cost=17.096977
-ROUND 658/800 accuracy=0.323540 test_loss=2.581115 cost=16.173128
-ROUND 659/800 accuracy=0.343434 test_loss=2.581955 cost=17.822974
-ROUND 660/800 accuracy=0.348989 test_loss=2.527050 cost=17.279218
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 661/800 accuracy=0.302278 test_loss=2.646678 cost=19.218954
-ROUND 662/800 accuracy=0.329710 test_loss=2.572459 cost=16.879756
-ROUND 663/800 accuracy=0.336102 test_loss=2.581415 cost=18.272456
-ROUND 664/800 accuracy=0.323660 test_loss=2.599887 cost=18.060738
-ROUND 665/800 accuracy=0.312174 test_loss=2.667052 cost=18.055541
-ROUND 666/800 accuracy=0.344340 test_loss=2.554246 cost=19.134479
-ROUND 667/800 accuracy=0.328035 test_loss=2.604067 cost=16.976540
-ROUND 668/800 accuracy=0.329693 test_loss=2.573688 cost=21.762011
-ROUND 669/800 accuracy=0.346648 test_loss=2.565876 cost=16.606336
-ROUND 670/800 accuracy=0.303851 test_loss=2.693362 cost=17.162359
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 671/800 accuracy=0.334188 test_loss=2.576818 cost=18.435660
-ROUND 672/800 accuracy=0.332479 test_loss=2.550419 cost=16.355856
-ROUND 673/800 accuracy=0.327779 test_loss=2.628719 cost=17.643387
-ROUND 674/800 accuracy=0.295852 test_loss=2.780302 cost=18.474873
-ROUND 675/800 accuracy=0.274214 test_loss=2.811888 cost=17.874902
-ROUND 676/800 accuracy=0.304910 test_loss=2.763798 cost=16.863640
-ROUND 677/800 accuracy=0.344443 test_loss=2.530311 cost=17.996968
-ROUND 678/800 accuracy=0.317558 test_loss=2.644829 cost=15.944825
-ROUND 679/800 accuracy=0.286896 test_loss=2.776564 cost=17.804107
-ROUND 680/800 accuracy=0.348767 test_loss=2.566236 cost=17.737635
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 681/800 accuracy=0.297031 test_loss=2.637874 cost=19.359463
-ROUND 682/800 accuracy=0.301646 test_loss=2.655748 cost=17.528554
-ROUND 683/800 accuracy=0.341606 test_loss=2.574879 cost=18.665613
-ROUND 684/800 accuracy=0.311234 test_loss=2.680891 cost=17.312620
-ROUND 685/800 accuracy=0.256302 test_loss=2.957777 cost=17.789907
-ROUND 686/800 accuracy=0.304859 test_loss=2.673860 cost=17.696508
-ROUND 687/800 accuracy=0.268813 test_loss=2.832357 cost=17.888893
-ROUND 688/800 accuracy=0.357244 test_loss=2.549534 cost=18.637282
-ROUND 689/800 accuracy=0.305697 test_loss=2.736168 cost=16.511631
-ROUND 690/800 accuracy=0.316977 test_loss=2.658475 cost=18.415688
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 691/800 accuracy=0.316464 test_loss=2.610522 cost=18.780969
-ROUND 692/800 accuracy=0.311439 test_loss=2.691339 cost=17.294562
-ROUND 693/800 accuracy=0.351946 test_loss=2.558877 cost=19.338542
-ROUND 694/800 accuracy=0.344836 test_loss=2.553074 cost=17.784948
-ROUND 695/800 accuracy=0.333180 test_loss=2.587872 cost=17.909515
-ROUND 696/800 accuracy=0.337692 test_loss=2.590887 cost=18.376612
-ROUND 697/800 accuracy=0.297766 test_loss=2.669360 cost=15.654535
-ROUND 698/800 accuracy=0.332308 test_loss=2.575890 cost=17.181917
-ROUND 699/800 accuracy=0.310516 test_loss=2.694633 cost=15.246914
-ROUND 700/800 accuracy=0.332445 test_loss=2.585369 cost=17.364629
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 701/800 accuracy=0.297476 test_loss=2.678705 cost=18.242544
-ROUND 702/800 accuracy=0.325591 test_loss=2.663783 cost=17.385145
-ROUND 703/800 accuracy=0.278778 test_loss=2.792074 cost=18.517561
-ROUND 704/800 accuracy=0.334137 test_loss=2.570076 cost=17.619824
-ROUND 705/800 accuracy=0.225965 test_loss=2.935304 cost=18.589490
-ROUND 706/800 accuracy=0.260592 test_loss=2.913820 cost=16.114310
-ROUND 707/800 accuracy=0.329949 test_loss=2.621357 cost=16.501203
-ROUND 708/800 accuracy=0.334820 test_loss=2.582601 cost=19.389746
-ROUND 709/800 accuracy=0.326719 test_loss=2.595537 cost=19.750879
-ROUND 710/800 accuracy=0.336888 test_loss=2.626540 cost=16.415805
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 711/800 accuracy=0.344015 test_loss=2.582285 cost=20.466293
-ROUND 712/800 accuracy=0.352920 test_loss=2.535711 cost=18.728543
-ROUND 713/800 accuracy=0.347519 test_loss=2.586906 cost=15.853302
-ROUND 714/800 accuracy=0.350305 test_loss=2.540591 cost=16.617781
-ROUND 715/800 accuracy=0.333538 test_loss=2.608989 cost=18.562206
-ROUND 716/800 accuracy=0.339384 test_loss=2.590079 cost=19.079999
-ROUND 717/800 accuracy=0.298997 test_loss=2.731485 cost=15.930352
-ROUND 718/800 accuracy=0.349604 test_loss=2.544456 cost=18.945779
-ROUND 719/800 accuracy=0.292468 test_loss=2.684131 cost=16.315778
-ROUND 720/800 accuracy=0.353997 test_loss=2.551140 cost=17.749363
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 721/800 accuracy=0.339743 test_loss=2.565350 cost=16.683389
-ROUND 722/800 accuracy=0.312413 test_loss=2.675585 cost=18.381288
-ROUND 723/800 accuracy=0.321814 test_loss=2.652776 cost=17.494947
-ROUND 724/800 accuracy=0.335606 test_loss=2.551130 cost=18.701594
-ROUND 725/800 accuracy=0.341264 test_loss=2.621907 cost=18.060772
-ROUND 726/800 accuracy=0.327813 test_loss=2.586302 cost=17.803114
-ROUND 727/800 accuracy=0.313097 test_loss=2.674213 cost=16.493649
-ROUND 728/800 accuracy=0.339982 test_loss=2.567701 cost=14.752173
-ROUND 729/800 accuracy=0.350442 test_loss=2.533556 cost=19.689726
-ROUND 730/800 accuracy=0.328633 test_loss=2.592732 cost=18.299125
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 731/800 accuracy=0.348784 test_loss=2.596169 cost=17.545382
-ROUND 732/800 accuracy=0.305252 test_loss=2.724205 cost=19.949540
-ROUND 733/800 accuracy=0.358304 test_loss=2.537007 cost=16.433749
-ROUND 734/800 accuracy=0.350955 test_loss=2.574750 cost=16.803368
-ROUND 735/800 accuracy=0.340443 test_loss=2.624182 cost=18.149010
-ROUND 736/800 accuracy=0.282281 test_loss=2.753547 cost=17.033906
-ROUND 737/800 accuracy=0.325659 test_loss=2.602509 cost=17.840656
-ROUND 738/800 accuracy=0.304603 test_loss=2.692956 cost=17.843133
-ROUND 739/800 accuracy=0.327129 test_loss=2.644993 cost=18.538261
-ROUND 740/800 accuracy=0.288862 test_loss=2.799146 cost=19.265084
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 741/800 accuracy=0.336000 test_loss=2.575472 cost=17.080973
-ROUND 742/800 accuracy=0.350801 test_loss=2.566859 cost=18.925812
-ROUND 743/800 accuracy=0.345605 test_loss=2.618858 cost=16.616762
-ROUND 744/800 accuracy=0.334290 test_loss=2.590538 cost=16.913986
-ROUND 745/800 accuracy=0.283905 test_loss=2.761915 cost=17.113710
-ROUND 746/800 accuracy=0.348340 test_loss=2.556822 cost=17.461788
-ROUND 747/800 accuracy=0.331077 test_loss=2.612059 cost=18.218660
-ROUND 748/800 accuracy=0.320703 test_loss=2.640746 cost=16.057438
-ROUND 749/800 accuracy=0.358406 test_loss=2.562651 cost=18.105438
-ROUND 750/800 accuracy=0.297424 test_loss=2.697165 cost=18.155019
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 751/800 accuracy=0.315456 test_loss=2.669124 cost=16.350012
-ROUND 752/800 accuracy=0.329710 test_loss=2.647015 cost=17.760132
-ROUND 753/800 accuracy=0.344648 test_loss=2.595482 cost=16.514285
-ROUND 754/800 accuracy=0.304620 test_loss=2.726873 cost=18.123081
-ROUND 755/800 accuracy=0.354749 test_loss=2.567868 cost=18.478157
-ROUND 756/800 accuracy=0.302244 test_loss=2.743353 cost=16.626189
-ROUND 757/800 accuracy=0.341452 test_loss=2.598887 cost=17.986861
-ROUND 758/800 accuracy=0.341999 test_loss=2.597863 cost=16.588797
-ROUND 759/800 accuracy=0.329351 test_loss=2.645819 cost=16.739284
-ROUND 760/800 accuracy=0.349656 test_loss=2.588490 cost=17.024447
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 761/800 accuracy=0.321882 test_loss=2.650716 cost=18.462677
-ROUND 762/800 accuracy=0.321814 test_loss=2.647490 cost=15.438069
-ROUND 763/800 accuracy=0.338495 test_loss=2.627252 cost=16.255678
-ROUND 764/800 accuracy=0.343947 test_loss=2.561539 cost=16.553306
-ROUND 765/800 accuracy=0.332974 test_loss=2.600396 cost=19.168102
-ROUND 766/800 accuracy=0.337914 test_loss=2.562303 cost=17.670090
-ROUND 767/800 accuracy=0.342699 test_loss=2.581342 cost=15.533342
-ROUND 768/800 accuracy=0.332804 test_loss=2.638143 cost=16.200544
-ROUND 769/800 accuracy=0.336222 test_loss=2.640161 cost=16.590542
-ROUND 770/800 accuracy=0.333504 test_loss=2.607887 cost=17.402053
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 771/800 accuracy=0.343622 test_loss=2.603647 cost=19.701896
-ROUND 772/800 accuracy=0.292587 test_loss=2.809870 cost=18.707603
-ROUND 773/800 accuracy=0.356014 test_loss=2.614146 cost=18.113359
-ROUND 774/800 accuracy=0.329898 test_loss=2.595261 cost=20.047229
-ROUND 775/800 accuracy=0.324736 test_loss=2.705149 cost=17.281643
-ROUND 776/800 accuracy=0.305081 test_loss=2.747294 cost=18.110463
-ROUND 777/800 accuracy=0.298911 test_loss=2.837096 cost=16.211326
-ROUND 778/800 accuracy=0.297339 test_loss=2.808894 cost=17.155447
-ROUND 779/800 accuracy=0.315063 test_loss=2.740651 cost=15.969779
-ROUND 780/800 accuracy=0.334273 test_loss=2.725126 cost=17.170266
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 781/800 accuracy=0.282316 test_loss=2.864117 cost=16.849485
-ROUND 782/800 accuracy=0.339777 test_loss=2.590343 cost=21.092929
-ROUND 783/800 accuracy=0.329710 test_loss=2.608292 cost=16.711685
-ROUND 784/800 accuracy=0.334342 test_loss=2.608192 cost=19.330504
-ROUND 785/800 accuracy=0.273889 test_loss=2.897181 cost=16.989770
-ROUND 786/800 accuracy=0.335692 test_loss=2.617219 cost=19.821217
-ROUND 787/800 accuracy=0.323694 test_loss=2.708683 cost=17.292068
-ROUND 788/800 accuracy=0.338409 test_loss=2.597409 cost=17.937250
-ROUND 789/800 accuracy=0.289904 test_loss=2.802056 cost=17.213787
-ROUND 790/800 accuracy=0.341999 test_loss=2.636271 cost=17.333115
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
-ROUND 791/800 accuracy=0.339281 test_loss=2.652798 cost=19.000991
-ROUND 792/800 accuracy=0.306158 test_loss=2.770322 cost=18.083689
-ROUND 793/800 accuracy=0.316498 test_loss=2.694172 cost=18.564535
-ROUND 794/800 accuracy=0.314311 test_loss=2.714109 cost=16.417487
-ROUND 795/800 accuracy=0.337196 test_loss=2.626224 cost=16.804896
-ROUND 796/800 accuracy=0.304620 test_loss=2.825216 cost=16.746494
-ROUND 797/800 accuracy=0.303338 test_loss=2.811224 cost=16.391155
-ROUND 798/800 accuracy=0.326155 test_loss=2.638570 cost=16.731228
-ROUND 799/800 accuracy=0.337623 test_loss=2.651491 cost=17.608968
-ROUND 800/800 accuracy=0.263259 test_loss=2.925371 cost=18.096505
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
+Adap-CTA settings: {'sc_initialization': 'zero', 'control_protocol': 'original_v1', 'decision_protocol': 'fixed_suffix', 'communication_coefficient': 0.09, 'fixed_decision_l': 6, 'control_warmup_rounds': 100, 'balance_control': True}
+ROUND 1/800 accuracy=0.088516 test_loss=4.069442 cost=18.699867
+ROUND 2/800 accuracy=0.088516 test_loss=3.675112 cost=19.564236
+ROUND 3/800 accuracy=0.189885 test_loss=3.445601 cost=21.079625
+ROUND 4/800 accuracy=0.088516 test_loss=3.374324 cost=18.467768
+ROUND 5/800 accuracy=0.088516 test_loss=3.395345 cost=18.867939
+ROUND 6/800 accuracy=0.189885 test_loss=3.258483 cost=18.310443
+ROUND 7/800 accuracy=0.189885 test_loss=3.257349 cost=18.278430
+ROUND 8/800 accuracy=0.058487 test_loss=3.378200 cost=18.583985
+ROUND 9/800 accuracy=0.189885 test_loss=3.207255 cost=19.470939
+ROUND 10/800 accuracy=0.045907 test_loss=3.337711 cost=18.533703
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 11/800 accuracy=0.047736 test_loss=3.261758 cost=17.250875
+ROUND 12/800 accuracy=0.051889 test_loss=3.308023 cost=18.017688
+ROUND 13/800 accuracy=0.063050 test_loss=3.303080 cost=20.002976
+ROUND 14/800 accuracy=0.047446 test_loss=3.315608 cost=18.630368
+ROUND 15/800 accuracy=0.068331 test_loss=3.315800 cost=20.718492
+ROUND 16/800 accuracy=0.063050 test_loss=3.306591 cost=19.522771
+ROUND 17/800 accuracy=0.061187 test_loss=3.343531 cost=19.669456
+ROUND 18/800 accuracy=0.059837 test_loss=3.269449 cost=18.978657
+ROUND 19/800 accuracy=0.058487 test_loss=3.229975 cost=18.752057
+ROUND 20/800 accuracy=0.189885 test_loss=3.221264 cost=16.613719
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 21/800 accuracy=0.058487 test_loss=3.335780 cost=17.095350
+ROUND 22/800 accuracy=0.174982 test_loss=3.294303 cost=18.971699
+ROUND 23/800 accuracy=0.189885 test_loss=3.263076 cost=18.526536
+ROUND 24/800 accuracy=0.110923 test_loss=3.267794 cost=17.147232
+ROUND 25/800 accuracy=0.058487 test_loss=3.236079 cost=19.840522
+ROUND 26/800 accuracy=0.189954 test_loss=3.181884 cost=16.965186
+ROUND 27/800 accuracy=0.198790 test_loss=3.186659 cost=20.358309
+ROUND 28/800 accuracy=0.088516 test_loss=3.242868 cost=17.635413
+ROUND 29/800 accuracy=0.189902 test_loss=3.152327 cost=17.806057
+ROUND 30/800 accuracy=0.196602 test_loss=3.171908 cost=20.900408
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 31/800 accuracy=0.189885 test_loss=3.140321 cost=19.679028
+ROUND 32/800 accuracy=0.064281 test_loss=3.297092 cost=17.637666
+ROUND 33/800 accuracy=0.089542 test_loss=3.225086 cost=18.489527
+ROUND 34/800 accuracy=0.103352 test_loss=3.200101 cost=17.583101
+ROUND 35/800 accuracy=0.110427 test_loss=3.258368 cost=18.120602
+ROUND 36/800 accuracy=0.044523 test_loss=3.301369 cost=19.483946
+ROUND 37/800 accuracy=0.088516 test_loss=3.195016 cost=19.956403
+ROUND 38/800 accuracy=0.211352 test_loss=3.169543 cost=16.639154
+ROUND 39/800 accuracy=0.212224 test_loss=3.137935 cost=17.086632
+ROUND 40/800 accuracy=0.180485 test_loss=3.206772 cost=18.260385
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 41/800 accuracy=0.213420 test_loss=3.151545 cost=18.779396
+ROUND 42/800 accuracy=0.094755 test_loss=3.205071 cost=17.316920
+ROUND 43/800 accuracy=0.223760 test_loss=3.099946 cost=20.292683
+ROUND 44/800 accuracy=0.209865 test_loss=3.125717 cost=16.902129
+ROUND 45/800 accuracy=0.212600 test_loss=3.072826 cost=18.339408
+ROUND 46/800 accuracy=0.135791 test_loss=3.251540 cost=16.586419
+ROUND 47/800 accuracy=0.223778 test_loss=3.119855 cost=18.331675
+ROUND 48/800 accuracy=0.207592 test_loss=3.101699 cost=20.550408
+ROUND 49/800 accuracy=0.223179 test_loss=3.123800 cost=17.625353
+ROUND 50/800 accuracy=0.216719 test_loss=3.064458 cost=17.289787
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 51/800 accuracy=0.202618 test_loss=3.185531 cost=18.215126
+ROUND 52/800 accuracy=0.232323 test_loss=3.089810 cost=17.733999
+ROUND 53/800 accuracy=0.215762 test_loss=3.126919 cost=16.795143
+ROUND 54/800 accuracy=0.069767 test_loss=3.154947 cost=17.550789
+ROUND 55/800 accuracy=0.240801 test_loss=3.118086 cost=15.960505
+ROUND 56/800 accuracy=0.229948 test_loss=3.055708 cost=20.975130
+ROUND 57/800 accuracy=0.218753 test_loss=3.097772 cost=18.229859
+ROUND 58/800 accuracy=0.219710 test_loss=3.091643 cost=16.107386
+ROUND 59/800 accuracy=0.092806 test_loss=3.171578 cost=17.960671
+ROUND 60/800 accuracy=0.230341 test_loss=3.057303 cost=17.193586
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 61/800 accuracy=0.240373 test_loss=3.065281 cost=15.676655
+ROUND 62/800 accuracy=0.215300 test_loss=3.143415 cost=16.735731
+ROUND 63/800 accuracy=0.205216 test_loss=3.170612 cost=17.460836
+ROUND 64/800 accuracy=0.245415 test_loss=3.045933 cost=19.035691
+ROUND 65/800 accuracy=0.227350 test_loss=3.043851 cost=19.152319
+ROUND 66/800 accuracy=0.197696 test_loss=3.099049 cost=19.897046
+ROUND 67/800 accuracy=0.088516 test_loss=3.238996 cost=18.507785
+ROUND 68/800 accuracy=0.214018 test_loss=3.101386 cost=19.757834
+ROUND 69/800 accuracy=0.209369 test_loss=3.129608 cost=16.899082
+ROUND 70/800 accuracy=0.194927 test_loss=3.109446 cost=20.236868
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 71/800 accuracy=0.232289 test_loss=3.035465 cost=16.701900
+ROUND 72/800 accuracy=0.237827 test_loss=3.077266 cost=16.342395
+ROUND 73/800 accuracy=0.223214 test_loss=3.163751 cost=14.799805
+ROUND 74/800 accuracy=0.094379 test_loss=3.174722 cost=16.808461
+ROUND 75/800 accuracy=0.088499 test_loss=3.190477 cost=17.891693
+ROUND 76/800 accuracy=0.238391 test_loss=3.042251 cost=18.297591
+ROUND 77/800 accuracy=0.088516 test_loss=3.147584 cost=19.892376
+ROUND 78/800 accuracy=0.230682 test_loss=3.100601 cost=17.182165
+ROUND 79/800 accuracy=0.238596 test_loss=3.022528 cost=18.343561
+ROUND 80/800 accuracy=0.238288 test_loss=3.036138 cost=16.041654
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 81/800 accuracy=0.091388 test_loss=3.177802 cost=19.559533
+ROUND 82/800 accuracy=0.238322 test_loss=3.059957 cost=17.698019
+ROUND 83/800 accuracy=0.239433 test_loss=2.985743 cost=16.470390
+ROUND 84/800 accuracy=0.199132 test_loss=3.039576 cost=19.370471
+ROUND 85/800 accuracy=0.142081 test_loss=3.108762 cost=18.508370
+ROUND 86/800 accuracy=0.088516 test_loss=3.219879 cost=18.795908
+ROUND 87/800 accuracy=0.236425 test_loss=2.994682 cost=17.845045
+ROUND 88/800 accuracy=0.250286 test_loss=3.030951 cost=17.634403
+ROUND 89/800 accuracy=0.241245 test_loss=2.992427 cost=16.684372
+ROUND 90/800 accuracy=0.230409 test_loss=3.039657 cost=18.217340
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 91/800 accuracy=0.090311 test_loss=3.069098 cost=18.457826
+ROUND 92/800 accuracy=0.205883 test_loss=3.085991 cost=16.933949
+ROUND 93/800 accuracy=0.088602 test_loss=3.108087 cost=17.098329
+ROUND 94/800 accuracy=0.235143 test_loss=2.992330 cost=17.377658
+ROUND 95/800 accuracy=0.229161 test_loss=3.039777 cost=16.997290
+ROUND 96/800 accuracy=0.218240 test_loss=3.075670 cost=16.738347
+ROUND 97/800 accuracy=0.213779 test_loss=3.040164 cost=18.207564
+ROUND 98/800 accuracy=0.240459 test_loss=3.010715 cost=15.683804
+ROUND 99/800 accuracy=0.221539 test_loss=3.028647 cost=20.082802
+ROUND 100/800 accuracy=0.213728 test_loss=3.027198 cost=15.935106
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 101/800 accuracy=0.241347 test_loss=2.943025 cost=17.123535
+ROUND 102/800 accuracy=0.212805 test_loss=3.025254 cost=15.528158
+ROUND 103/800 accuracy=0.241672 test_loss=2.954958 cost=14.983375
+ROUND 104/800 accuracy=0.247432 test_loss=2.993674 cost=16.822587
+ROUND 105/800 accuracy=0.194158 test_loss=3.063340 cost=17.147237
+ROUND 106/800 accuracy=0.208395 test_loss=3.011688 cost=18.357443
+ROUND 107/800 accuracy=0.230956 test_loss=2.992111 cost=16.963338
+ROUND 108/800 accuracy=0.230922 test_loss=3.016129 cost=17.844055
+ROUND 109/800 accuracy=0.135603 test_loss=3.034683 cost=19.341474
+ROUND 110/800 accuracy=0.256508 test_loss=2.963296 cost=18.068402
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 111/800 accuracy=0.243962 test_loss=3.037662 cost=17.329484
+ROUND 112/800 accuracy=0.247791 test_loss=2.892472 cost=19.900313
+ROUND 113/800 accuracy=0.250919 test_loss=2.906807 cost=17.564052
+ROUND 114/800 accuracy=0.259396 test_loss=2.915414 cost=17.735388
+ROUND 115/800 accuracy=0.258200 test_loss=2.898784 cost=16.698904
+ROUND 116/800 accuracy=0.237177 test_loss=2.939255 cost=16.516961
+ROUND 117/800 accuracy=0.257550 test_loss=2.863816 cost=17.185604
+ROUND 118/800 accuracy=0.254867 test_loss=2.915040 cost=17.132403
+ROUND 119/800 accuracy=0.252816 test_loss=2.910410 cost=16.768749
+ROUND 120/800 accuracy=0.251910 test_loss=2.856780 cost=16.841835
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 121/800 accuracy=0.257140 test_loss=2.853783 cost=18.646328
+ROUND 122/800 accuracy=0.259960 test_loss=2.855941 cost=18.890243
+ROUND 123/800 accuracy=0.245005 test_loss=2.890541 cost=16.910884
+ROUND 124/800 accuracy=0.256559 test_loss=2.847272 cost=19.364443
+ROUND 125/800 accuracy=0.245945 test_loss=2.842981 cost=18.782287
+ROUND 126/800 accuracy=0.265139 test_loss=2.838285 cost=17.613934
+ROUND 127/800 accuracy=0.256747 test_loss=2.860318 cost=15.592954
+ROUND 128/800 accuracy=0.258336 test_loss=2.896046 cost=17.777998
+ROUND 129/800 accuracy=0.271531 test_loss=2.887955 cost=15.605182
+ROUND 130/800 accuracy=0.249979 test_loss=2.862116 cost=17.101251
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 131/800 accuracy=0.260866 test_loss=2.830577 cost=19.329376
+ROUND 132/800 accuracy=0.254132 test_loss=2.827252 cost=17.563934
+ROUND 133/800 accuracy=0.255721 test_loss=2.850231 cost=16.155444
+ROUND 134/800 accuracy=0.264028 test_loss=2.803539 cost=18.953610
+ROUND 135/800 accuracy=0.268660 test_loss=2.833209 cost=18.739221
+ROUND 136/800 accuracy=0.269326 test_loss=2.812282 cost=17.548049
+ROUND 137/800 accuracy=0.265857 test_loss=2.815786 cost=16.950475
+ROUND 138/800 accuracy=0.275513 test_loss=2.799215 cost=17.486179
+ROUND 139/800 accuracy=0.274830 test_loss=2.816907 cost=18.061258
+ROUND 140/800 accuracy=0.258131 test_loss=2.806965 cost=16.723598
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 141/800 accuracy=0.264831 test_loss=2.796605 cost=15.944296
+ROUND 142/800 accuracy=0.272334 test_loss=2.847951 cost=18.758498
+ROUND 143/800 accuracy=0.269514 test_loss=2.803363 cost=16.337653
+ROUND 144/800 accuracy=0.257413 test_loss=2.787108 cost=17.875265
+ROUND 145/800 accuracy=0.265993 test_loss=2.800786 cost=16.572947
+ROUND 146/800 accuracy=0.266147 test_loss=2.776034 cost=17.075624
+ROUND 147/800 accuracy=0.266557 test_loss=2.812203 cost=18.063946
+ROUND 148/800 accuracy=0.267754 test_loss=2.769732 cost=21.517461
+ROUND 149/800 accuracy=0.265651 test_loss=2.777439 cost=19.273517
+ROUND 150/800 accuracy=0.279461 test_loss=2.788806 cost=16.982499
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 151/800 accuracy=0.283529 test_loss=2.832277 cost=14.420746
+ROUND 152/800 accuracy=0.276898 test_loss=2.778755 cost=16.639979
+ROUND 153/800 accuracy=0.264352 test_loss=2.799903 cost=16.989526
+ROUND 154/800 accuracy=0.253363 test_loss=2.826556 cost=15.490737
+ROUND 155/800 accuracy=0.254063 test_loss=2.779544 cost=17.020385
+ROUND 156/800 accuracy=0.268096 test_loss=2.773863 cost=17.000116
+ROUND 157/800 accuracy=0.272078 test_loss=2.746939 cost=16.247989
+ROUND 158/800 accuracy=0.258678 test_loss=2.834237 cost=17.158317
+ROUND 159/800 accuracy=0.264506 test_loss=2.774775 cost=18.212510
+ROUND 160/800 accuracy=0.279923 test_loss=2.773290 cost=17.097936
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 161/800 accuracy=0.273616 test_loss=2.751823 cost=19.658069
+ROUND 162/800 accuracy=0.245415 test_loss=2.851585 cost=17.883199
+ROUND 163/800 accuracy=0.265686 test_loss=2.764392 cost=17.376365
+ROUND 164/800 accuracy=0.271975 test_loss=2.755726 cost=18.602019
+ROUND 165/800 accuracy=0.270420 test_loss=2.742074 cost=15.832383
+ROUND 166/800 accuracy=0.271275 test_loss=2.788150 cost=15.247592
+ROUND 167/800 accuracy=0.280059 test_loss=2.725393 cost=20.089846
+ROUND 168/800 accuracy=0.277940 test_loss=2.771087 cost=18.262250
+ROUND 169/800 accuracy=0.261755 test_loss=2.818848 cost=16.255180
+ROUND 170/800 accuracy=0.272915 test_loss=2.780162 cost=16.503727
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 171/800 accuracy=0.253243 test_loss=2.812433 cost=17.676866
+ROUND 172/800 accuracy=0.284811 test_loss=2.788708 cost=18.465659
+ROUND 173/800 accuracy=0.247637 test_loss=2.780005 cost=15.908147
+ROUND 174/800 accuracy=0.265344 test_loss=2.766977 cost=16.083230
+ROUND 175/800 accuracy=0.257636 test_loss=2.887980 cost=16.704545
+ROUND 176/800 accuracy=0.276556 test_loss=2.746676 cost=16.275240
+ROUND 177/800 accuracy=0.271155 test_loss=2.744774 cost=17.921929
+ROUND 178/800 accuracy=0.247671 test_loss=2.802229 cost=16.444034
+ROUND 179/800 accuracy=0.285272 test_loss=2.734067 cost=15.523791
+ROUND 180/800 accuracy=0.284384 test_loss=2.732210 cost=15.204538
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 181/800 accuracy=0.270642 test_loss=2.765864 cost=19.495726
+ROUND 182/800 accuracy=0.267309 test_loss=2.760712 cost=16.767876
+ROUND 183/800 accuracy=0.259635 test_loss=2.758559 cost=15.243933
+ROUND 184/800 accuracy=0.275616 test_loss=2.770080 cost=18.333515
+ROUND 185/800 accuracy=0.252337 test_loss=2.807737 cost=16.821555
+ROUND 186/800 accuracy=0.259857 test_loss=2.779895 cost=16.122087
+ROUND 187/800 accuracy=0.273513 test_loss=2.756074 cost=16.465731
+ROUND 188/800 accuracy=0.248697 test_loss=2.851214 cost=16.025605
+ROUND 189/800 accuracy=0.254371 test_loss=2.792527 cost=17.657582
+ROUND 190/800 accuracy=0.266985 test_loss=2.810980 cost=15.490576
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 191/800 accuracy=0.258183 test_loss=2.795919 cost=17.043222
+ROUND 192/800 accuracy=0.253106 test_loss=2.837712 cost=16.261628
+ROUND 193/800 accuracy=0.247347 test_loss=2.830864 cost=17.207605
+ROUND 194/800 accuracy=0.287699 test_loss=2.702934 cost=16.828088
+ROUND 195/800 accuracy=0.283632 test_loss=2.692497 cost=17.028834
+ROUND 196/800 accuracy=0.282862 test_loss=2.713700 cost=15.643931
+ROUND 197/800 accuracy=0.281170 test_loss=2.695683 cost=18.173924
+ROUND 198/800 accuracy=0.273821 test_loss=2.731070 cost=16.246563
+ROUND 199/800 accuracy=0.289391 test_loss=2.726428 cost=17.987670
+ROUND 200/800 accuracy=0.291220 test_loss=2.681512 cost=15.808460
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 201/800 accuracy=0.291870 test_loss=2.676301 cost=16.610310
+ROUND 202/800 accuracy=0.263002 test_loss=2.759936 cost=16.963011
+ROUND 203/800 accuracy=0.263515 test_loss=2.807615 cost=17.374061
+ROUND 204/800 accuracy=0.272949 test_loss=2.695022 cost=15.679033
+ROUND 205/800 accuracy=0.283426 test_loss=2.753074 cost=19.591978
+ROUND 206/800 accuracy=0.267019 test_loss=2.799560 cost=15.138084
+ROUND 207/800 accuracy=0.265105 test_loss=2.777253 cost=15.197244
+ROUND 208/800 accuracy=0.290725 test_loss=2.695172 cost=15.909457
+ROUND 209/800 accuracy=0.315353 test_loss=2.670276 cost=17.575987
+ROUND 210/800 accuracy=0.249791 test_loss=2.859100 cost=15.014239
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 211/800 accuracy=0.275752 test_loss=2.775073 cost=17.523803
+ROUND 212/800 accuracy=0.284896 test_loss=2.747955 cost=15.607585
+ROUND 213/800 accuracy=0.301902 test_loss=2.684895 cost=18.582868
+ROUND 214/800 accuracy=0.283273 test_loss=2.741743 cost=14.671415
+ROUND 215/800 accuracy=0.304039 test_loss=2.655169 cost=20.618382
+ROUND 216/800 accuracy=0.285084 test_loss=2.705104 cost=17.142361
+ROUND 217/800 accuracy=0.294587 test_loss=2.681512 cost=19.416344
+ROUND 218/800 accuracy=0.305731 test_loss=2.657642 cost=15.047091
+ROUND 219/800 accuracy=0.307833 test_loss=2.657802 cost=14.441819
+ROUND 220/800 accuracy=0.289784 test_loss=2.726389 cost=15.806810
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 221/800 accuracy=0.309012 test_loss=2.647175 cost=15.574514
+ROUND 222/800 accuracy=0.298535 test_loss=2.671257 cost=17.368005
+ROUND 223/800 accuracy=0.313986 test_loss=2.638761 cost=20.526913
+ROUND 224/800 accuracy=0.301885 test_loss=2.668374 cost=15.669796
+ROUND 225/800 accuracy=0.271035 test_loss=2.776447 cost=17.538961
+ROUND 226/800 accuracy=0.266660 test_loss=2.820084 cost=15.677902
+ROUND 227/800 accuracy=0.266677 test_loss=2.781977 cost=14.861383
+ROUND 228/800 accuracy=0.238442 test_loss=2.823777 cost=17.200611
+ROUND 229/800 accuracy=0.284931 test_loss=2.731094 cost=17.191920
+ROUND 230/800 accuracy=0.300364 test_loss=2.682576 cost=16.997567
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 231/800 accuracy=0.297185 test_loss=2.682726 cost=15.676780
+ROUND 232/800 accuracy=0.283050 test_loss=2.741644 cost=16.594457
+ROUND 233/800 accuracy=0.307987 test_loss=2.649838 cost=15.880896
+ROUND 234/800 accuracy=0.293664 test_loss=2.677004 cost=20.434004
+ROUND 235/800 accuracy=0.288246 test_loss=2.696707 cost=15.550076
+ROUND 236/800 accuracy=0.307286 test_loss=2.632067 cost=15.311657
+ROUND 237/800 accuracy=0.296963 test_loss=2.694500 cost=13.942261
+ROUND 238/800 accuracy=0.307970 test_loss=2.647477 cost=16.945521
+ROUND 239/800 accuracy=0.292793 test_loss=2.673406 cost=16.729135
+ROUND 240/800 accuracy=0.300313 test_loss=2.632947 cost=19.991358
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 241/800 accuracy=0.296313 test_loss=2.650325 cost=20.687632
+ROUND 242/800 accuracy=0.281256 test_loss=2.720196 cost=15.571959
+ROUND 243/800 accuracy=0.294126 test_loss=2.673568 cost=16.147561
+ROUND 244/800 accuracy=0.298723 test_loss=2.678940 cost=16.445732
+ROUND 245/800 accuracy=0.303218 test_loss=2.626890 cost=14.279877
+ROUND 246/800 accuracy=0.306278 test_loss=2.632213 cost=15.577850
+ROUND 247/800 accuracy=0.307987 test_loss=2.640140 cost=17.609633
+ROUND 248/800 accuracy=0.309405 test_loss=2.628313 cost=17.067222
+ROUND 249/800 accuracy=0.301851 test_loss=2.659058 cost=17.334848
+ROUND 250/800 accuracy=0.305389 test_loss=2.663312 cost=16.275032
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 251/800 accuracy=0.305389 test_loss=2.639662 cost=17.507558
+ROUND 252/800 accuracy=0.313918 test_loss=2.630019 cost=15.909626
+ROUND 253/800 accuracy=0.309867 test_loss=2.635255 cost=16.806498
+ROUND 254/800 accuracy=0.276761 test_loss=2.740809 cost=17.505715
+ROUND 255/800 accuracy=0.310243 test_loss=2.619024 cost=18.475452
+ROUND 256/800 accuracy=0.291665 test_loss=2.683349 cost=18.084989
+ROUND 257/800 accuracy=0.266421 test_loss=2.800904 cost=17.345006
+ROUND 258/800 accuracy=0.291203 test_loss=2.694121 cost=16.865081
+ROUND 259/800 accuracy=0.295647 test_loss=2.671755 cost=15.924261
+ROUND 260/800 accuracy=0.323061 test_loss=2.608151 cost=16.610525
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 261/800 accuracy=0.308346 test_loss=2.634244 cost=15.485139
+ROUND 262/800 accuracy=0.234237 test_loss=2.899930 cost=17.122604
+ROUND 263/800 accuracy=0.281649 test_loss=2.731552 cost=16.536441
+ROUND 264/800 accuracy=0.310653 test_loss=2.619470 cost=15.870240
+ROUND 265/800 accuracy=0.310055 test_loss=2.625326 cost=17.676990
+ROUND 266/800 accuracy=0.292160 test_loss=2.659902 cost=17.319708
+ROUND 267/800 accuracy=0.304141 test_loss=2.657779 cost=18.784574
+ROUND 268/800 accuracy=0.305714 test_loss=2.627069 cost=18.576768
+ROUND 269/800 accuracy=0.296963 test_loss=2.687929 cost=15.374872
+ROUND 270/800 accuracy=0.280008 test_loss=2.721612 cost=16.816962
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 271/800 accuracy=0.307662 test_loss=2.651064 cost=15.980184
+ROUND 272/800 accuracy=0.312807 test_loss=2.620001 cost=15.696640
+ROUND 273/800 accuracy=0.284862 test_loss=2.669068 cost=16.848456
+ROUND 274/800 accuracy=0.294775 test_loss=2.665679 cost=17.285555
+ROUND 275/800 accuracy=0.306996 test_loss=2.657787 cost=15.794768
+ROUND 276/800 accuracy=0.284657 test_loss=2.687342 cost=17.370729
+ROUND 277/800 accuracy=0.312619 test_loss=2.639036 cost=15.690516
+ROUND 278/800 accuracy=0.295100 test_loss=2.690672 cost=14.305037
+ROUND 279/800 accuracy=0.306192 test_loss=2.641257 cost=14.994456
+ROUND 280/800 accuracy=0.299868 test_loss=2.633525 cost=19.587627
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 281/800 accuracy=0.311303 test_loss=2.622570 cost=15.911766
+ROUND 282/800 accuracy=0.307474 test_loss=2.607893 cost=18.367082
+ROUND 283/800 accuracy=0.301834 test_loss=2.634564 cost=17.078910
+ROUND 284/800 accuracy=0.307286 test_loss=2.650818 cost=17.136436
+ROUND 285/800 accuracy=0.311798 test_loss=2.604554 cost=15.986843
+ROUND 286/800 accuracy=0.303252 test_loss=2.638274 cost=16.792608
+ROUND 287/800 accuracy=0.302039 test_loss=2.653177 cost=16.356551
+ROUND 288/800 accuracy=0.299544 test_loss=2.680983 cost=15.613177
+ROUND 289/800 accuracy=0.309337 test_loss=2.602682 cost=19.284852
+ROUND 290/800 accuracy=0.258952 test_loss=2.764715 cost=16.627357
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 291/800 accuracy=0.317985 test_loss=2.599920 cost=16.741321
+ROUND 292/800 accuracy=0.276282 test_loss=2.714305 cost=17.614545
+ROUND 293/800 accuracy=0.314584 test_loss=2.600751 cost=18.287978
+ROUND 294/800 accuracy=0.312157 test_loss=2.622046 cost=16.847623
+ROUND 295/800 accuracy=0.286093 test_loss=2.693575 cost=15.627635
+ROUND 296/800 accuracy=0.267446 test_loss=2.744936 cost=16.254290
+ROUND 297/800 accuracy=0.299868 test_loss=2.684692 cost=14.913632
+ROUND 298/800 accuracy=0.292673 test_loss=2.681790 cost=15.617857
+ROUND 299/800 accuracy=0.316823 test_loss=2.577411 cost=17.977466
+ROUND 300/800 accuracy=0.268284 test_loss=2.736732 cost=16.686103
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 301/800 accuracy=0.301407 test_loss=2.642885 cost=16.538950
+ROUND 302/800 accuracy=0.319182 test_loss=2.600891 cost=14.800534
+ROUND 303/800 accuracy=0.300091 test_loss=2.614758 cost=19.761480
+ROUND 304/800 accuracy=0.275616 test_loss=2.726317 cost=15.732405
+ROUND 305/800 accuracy=0.302193 test_loss=2.645040 cost=15.458630
+ROUND 306/800 accuracy=0.302381 test_loss=2.627944 cost=17.473611
+ROUND 307/800 accuracy=0.287887 test_loss=2.671771 cost=17.666567
+ROUND 308/800 accuracy=0.292878 test_loss=2.648353 cost=17.744715
+ROUND 309/800 accuracy=0.282025 test_loss=2.716893 cost=16.484661
+ROUND 310/800 accuracy=0.299817 test_loss=2.635435 cost=18.307593
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 311/800 accuracy=0.309559 test_loss=2.624374 cost=14.800717
+ROUND 312/800 accuracy=0.275411 test_loss=2.704917 cost=17.335139
+ROUND 313/800 accuracy=0.302894 test_loss=2.624194 cost=16.756180
+ROUND 314/800 accuracy=0.306705 test_loss=2.586775 cost=16.686052
+ROUND 315/800 accuracy=0.304722 test_loss=2.622806 cost=16.225673
+ROUND 316/800 accuracy=0.305731 test_loss=2.650642 cost=15.783405
+ROUND 317/800 accuracy=0.313969 test_loss=2.583413 cost=19.470633
+ROUND 318/800 accuracy=0.314191 test_loss=2.640387 cost=16.130987
+ROUND 319/800 accuracy=0.287597 test_loss=2.721609 cost=15.660615
+ROUND 320/800 accuracy=0.279615 test_loss=2.755346 cost=15.804459
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 321/800 accuracy=0.309388 test_loss=2.608799 cost=16.130993
+ROUND 322/800 accuracy=0.308739 test_loss=2.643598 cost=15.785338
+ROUND 323/800 accuracy=0.313524 test_loss=2.617905 cost=17.258131
+ROUND 324/800 accuracy=0.309730 test_loss=2.581497 cost=18.632644
+ROUND 325/800 accuracy=0.278658 test_loss=2.654079 cost=17.926932
+ROUND 326/800 accuracy=0.304910 test_loss=2.656014 cost=17.128179
+ROUND 327/800 accuracy=0.272830 test_loss=2.719873 cost=17.825145
+ROUND 328/800 accuracy=0.306602 test_loss=2.610321 cost=17.199296
+ROUND 329/800 accuracy=0.305184 test_loss=2.627303 cost=15.404710
+ROUND 330/800 accuracy=0.289904 test_loss=2.657197 cost=18.358703
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 331/800 accuracy=0.299407 test_loss=2.637399 cost=16.438896
+ROUND 332/800 accuracy=0.293015 test_loss=2.644754 cost=16.662886
+ROUND 333/800 accuracy=0.300313 test_loss=2.638153 cost=15.885605
+ROUND 334/800 accuracy=0.253961 test_loss=2.868428 cost=16.309107
+ROUND 335/800 accuracy=0.318532 test_loss=2.597672 cost=15.943513
+ROUND 336/800 accuracy=0.269309 test_loss=2.669761 cost=18.668699
+ROUND 337/800 accuracy=0.290297 test_loss=2.675379 cost=16.674054
+ROUND 338/800 accuracy=0.307013 test_loss=2.611558 cost=15.682549
+ROUND 339/800 accuracy=0.306654 test_loss=2.594154 cost=16.590524
+ROUND 340/800 accuracy=0.309183 test_loss=2.586399 cost=18.261953
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 341/800 accuracy=0.308397 test_loss=2.600461 cost=18.549935
+ROUND 342/800 accuracy=0.313336 test_loss=2.578788 cost=17.043919
+ROUND 343/800 accuracy=0.314430 test_loss=2.599080 cost=18.169465
+ROUND 344/800 accuracy=0.306500 test_loss=2.622475 cost=14.831311
+ROUND 345/800 accuracy=0.292912 test_loss=2.623784 cost=18.120533
+ROUND 346/800 accuracy=0.287546 test_loss=2.651631 cost=17.750019
+ROUND 347/800 accuracy=0.319814 test_loss=2.574437 cost=16.763050
+ROUND 348/800 accuracy=0.319814 test_loss=2.600240 cost=15.906685
+ROUND 349/800 accuracy=0.300210 test_loss=2.624319 cost=18.455727
+ROUND 350/800 accuracy=0.281068 test_loss=2.704999 cost=15.741911
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 351/800 accuracy=0.315951 test_loss=2.581543 cost=16.257444
+ROUND 352/800 accuracy=0.315439 test_loss=2.615534 cost=14.853971
+ROUND 353/800 accuracy=0.315473 test_loss=2.577633 cost=15.517912
+ROUND 354/800 accuracy=0.285067 test_loss=2.652170 cost=15.533845
+ROUND 355/800 accuracy=0.305064 test_loss=2.589815 cost=18.063041
+ROUND 356/800 accuracy=0.307577 test_loss=2.639891 cost=17.821824
+ROUND 357/800 accuracy=0.302193 test_loss=2.624870 cost=18.091754
+ROUND 358/800 accuracy=0.305594 test_loss=2.653894 cost=15.968851
+ROUND 359/800 accuracy=0.309593 test_loss=2.584614 cost=15.624727
+ROUND 360/800 accuracy=0.299971 test_loss=2.633574 cost=16.841430
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 361/800 accuracy=0.312636 test_loss=2.610835 cost=18.467531
+ROUND 362/800 accuracy=0.282316 test_loss=2.725078 cost=15.289246
+ROUND 363/800 accuracy=0.292006 test_loss=2.690020 cost=15.584505
+ROUND 364/800 accuracy=0.301236 test_loss=2.633704 cost=16.564670
+ROUND 365/800 accuracy=0.317643 test_loss=2.591747 cost=17.713153
+ROUND 366/800 accuracy=0.307645 test_loss=2.611683 cost=15.564177
+ROUND 367/800 accuracy=0.294861 test_loss=2.636677 cost=16.076185
+ROUND 368/800 accuracy=0.259242 test_loss=2.758473 cost=15.672045
+ROUND 369/800 accuracy=0.312789 test_loss=2.586292 cost=18.121846
+ROUND 370/800 accuracy=0.302518 test_loss=2.624670 cost=18.368627
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 371/800 accuracy=0.318840 test_loss=2.563192 cost=16.660744
+ROUND 372/800 accuracy=0.289135 test_loss=2.658665 cost=16.341530
+ROUND 373/800 accuracy=0.310824 test_loss=2.612206 cost=16.452780
+ROUND 374/800 accuracy=0.258131 test_loss=2.721733 cost=18.148206
+ROUND 375/800 accuracy=0.303287 test_loss=2.612406 cost=15.919893
+ROUND 376/800 accuracy=0.309986 test_loss=2.601798 cost=15.852895
+ROUND 377/800 accuracy=0.320925 test_loss=2.578727 cost=16.463818
+ROUND 378/800 accuracy=0.292998 test_loss=2.641603 cost=16.647050
+ROUND 379/800 accuracy=0.298945 test_loss=2.625663 cost=17.115798
+ROUND 380/800 accuracy=0.283426 test_loss=2.696041 cost=16.982864
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 381/800 accuracy=0.298176 test_loss=2.639168 cost=17.371595
+ROUND 382/800 accuracy=0.290776 test_loss=2.650070 cost=15.788893
+ROUND 383/800 accuracy=0.266198 test_loss=2.722813 cost=15.770555
+ROUND 384/800 accuracy=0.270078 test_loss=2.675880 cost=14.955426
+ROUND 385/800 accuracy=0.251038 test_loss=2.720053 cost=15.634032
+ROUND 386/800 accuracy=0.259618 test_loss=2.720647 cost=18.045299
+ROUND 387/800 accuracy=0.289699 test_loss=2.684373 cost=16.119797
+ROUND 388/800 accuracy=0.295920 test_loss=2.678208 cost=17.170060
+ROUND 389/800 accuracy=0.303663 test_loss=2.567967 cost=18.205110
+ROUND 390/800 accuracy=0.310260 test_loss=2.565372 cost=16.930622
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 391/800 accuracy=0.299629 test_loss=2.610689 cost=15.188141
+ROUND 392/800 accuracy=0.312533 test_loss=2.569514 cost=17.460126
+ROUND 393/800 accuracy=0.260524 test_loss=2.754574 cost=17.772128
+ROUND 394/800 accuracy=0.298911 test_loss=2.654109 cost=16.531890
+ROUND 395/800 accuracy=0.240732 test_loss=2.780962 cost=16.745524
+ROUND 396/800 accuracy=0.309969 test_loss=2.575331 cost=15.869073
+ROUND 397/800 accuracy=0.313012 test_loss=2.612855 cost=15.990715
+ROUND 398/800 accuracy=0.296057 test_loss=2.611382 cost=14.935739
+ROUND 399/800 accuracy=0.290502 test_loss=2.648126 cost=17.192226
+ROUND 400/800 accuracy=0.280931 test_loss=2.629760 cost=17.271931
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 401/800 accuracy=0.265634 test_loss=2.694729 cost=15.007867
+ROUND 402/800 accuracy=0.304381 test_loss=2.643094 cost=16.053016
+ROUND 403/800 accuracy=0.288827 test_loss=2.640481 cost=16.656739
+ROUND 404/800 accuracy=0.298723 test_loss=2.599185 cost=17.558207
+ROUND 405/800 accuracy=0.281085 test_loss=2.664242 cost=20.087595
+ROUND 406/800 accuracy=0.288332 test_loss=2.599111 cost=16.597669
+ROUND 407/800 accuracy=0.283307 test_loss=2.662524 cost=15.935613
+ROUND 408/800 accuracy=0.298945 test_loss=2.629210 cost=17.019757
+ROUND 409/800 accuracy=0.309559 test_loss=2.616436 cost=17.505872
+ROUND 410/800 accuracy=0.282948 test_loss=2.613242 cost=18.748401
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 411/800 accuracy=0.309884 test_loss=2.565019 cost=17.590662
+ROUND 412/800 accuracy=0.281324 test_loss=2.637079 cost=17.644160
+ROUND 413/800 accuracy=0.308294 test_loss=2.553714 cost=20.655859
+ROUND 414/800 accuracy=0.308500 test_loss=2.574563 cost=15.555632
+ROUND 415/800 accuracy=0.310294 test_loss=2.563687 cost=17.570553
+ROUND 416/800 accuracy=0.268916 test_loss=2.725969 cost=17.031929
+ROUND 417/800 accuracy=0.234699 test_loss=2.759764 cost=17.310071
+ROUND 418/800 accuracy=0.292075 test_loss=2.660998 cost=17.816775
+ROUND 419/800 accuracy=0.305184 test_loss=2.588893 cost=16.141025
+ROUND 420/800 accuracy=0.298381 test_loss=2.599215 cost=16.609219
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 421/800 accuracy=0.315422 test_loss=2.562050 cost=18.519706
+ROUND 422/800 accuracy=0.294006 test_loss=2.652323 cost=16.604953
+ROUND 423/800 accuracy=0.286742 test_loss=2.655195 cost=15.933273
+ROUND 424/800 accuracy=0.280521 test_loss=2.680714 cost=16.099530
+ROUND 425/800 accuracy=0.265839 test_loss=2.688133 cost=18.191175
+ROUND 426/800 accuracy=0.276094 test_loss=2.646467 cost=15.975725
+ROUND 427/800 accuracy=0.267155 test_loss=2.727995 cost=15.664942
+ROUND 428/800 accuracy=0.304586 test_loss=2.564765 cost=17.955779
+ROUND 429/800 accuracy=0.295014 test_loss=2.585005 cost=15.850551
+ROUND 430/800 accuracy=0.302654 test_loss=2.574365 cost=16.854614
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 431/800 accuracy=0.292844 test_loss=2.615381 cost=17.272855
+ROUND 432/800 accuracy=0.298655 test_loss=2.630956 cost=17.070683
+ROUND 433/800 accuracy=0.275838 test_loss=2.670495 cost=15.914262
+ROUND 434/800 accuracy=0.310192 test_loss=2.572894 cost=16.547141
+ROUND 435/800 accuracy=0.254422 test_loss=2.769176 cost=16.504577
+ROUND 436/800 accuracy=0.274488 test_loss=2.646234 cost=16.455989
+ROUND 437/800 accuracy=0.278692 test_loss=2.662114 cost=17.262307
+ROUND 438/800 accuracy=0.282469 test_loss=2.657492 cost=16.920405
+ROUND 439/800 accuracy=0.294297 test_loss=2.612185 cost=15.537593
+ROUND 440/800 accuracy=0.280179 test_loss=2.633395 cost=17.759656
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 441/800 accuracy=0.284144 test_loss=2.634531 cost=16.519491
+ROUND 442/800 accuracy=0.246013 test_loss=2.753067 cost=17.549077
+ROUND 443/800 accuracy=0.288827 test_loss=2.598505 cost=16.472661
+ROUND 444/800 accuracy=0.293066 test_loss=2.611820 cost=17.262629
+ROUND 445/800 accuracy=0.262934 test_loss=2.824535 cost=15.034871
+ROUND 446/800 accuracy=0.313695 test_loss=2.579459 cost=16.640159
+ROUND 447/800 accuracy=0.303799 test_loss=2.612184 cost=15.018383
+ROUND 448/800 accuracy=0.297288 test_loss=2.672433 cost=17.420499
+ROUND 449/800 accuracy=0.308243 test_loss=2.578838 cost=16.294510
+ROUND 450/800 accuracy=0.266147 test_loss=2.656068 cost=15.314873
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 451/800 accuracy=0.298347 test_loss=2.599678 cost=15.705175
+ROUND 452/800 accuracy=0.275394 test_loss=2.633594 cost=16.951146
+ROUND 453/800 accuracy=0.305611 test_loss=2.593757 cost=15.672554
+ROUND 454/800 accuracy=0.301424 test_loss=2.565597 cost=17.211066
+ROUND 455/800 accuracy=0.266523 test_loss=2.703265 cost=15.479184
+ROUND 456/800 accuracy=0.301133 test_loss=2.585315 cost=17.117931
+ROUND 457/800 accuracy=0.307628 test_loss=2.533065 cost=18.301516
+ROUND 458/800 accuracy=0.299646 test_loss=2.586993 cost=14.875837
+ROUND 459/800 accuracy=0.313114 test_loss=2.545802 cost=17.054144
+ROUND 460/800 accuracy=0.303030 test_loss=2.591662 cost=17.146980
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 461/800 accuracy=0.302295 test_loss=2.562421 cost=18.594944
+ROUND 462/800 accuracy=0.265036 test_loss=2.705935 cost=16.798611
+ROUND 463/800 accuracy=0.307320 test_loss=2.547575 cost=15.367339
+ROUND 464/800 accuracy=0.302381 test_loss=2.558066 cost=15.144617
+ROUND 465/800 accuracy=0.299971 test_loss=2.571792 cost=16.113119
+ROUND 466/800 accuracy=0.315968 test_loss=2.536727 cost=16.841523
+ROUND 467/800 accuracy=0.316310 test_loss=2.545669 cost=18.014607
+ROUND 468/800 accuracy=0.298501 test_loss=2.587713 cost=15.863705
+ROUND 469/800 accuracy=0.277000 test_loss=2.657840 cost=17.047128
+ROUND 470/800 accuracy=0.307525 test_loss=2.572449 cost=17.302115
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 471/800 accuracy=0.269275 test_loss=2.737925 cost=16.107947
+ROUND 472/800 accuracy=0.315678 test_loss=2.545721 cost=17.628763
+ROUND 473/800 accuracy=0.302090 test_loss=2.590767 cost=18.613002
+ROUND 474/800 accuracy=0.291357 test_loss=2.677848 cost=16.327314
+ROUND 475/800 accuracy=0.263498 test_loss=2.691241 cost=18.966912
+ROUND 476/800 accuracy=0.263207 test_loss=2.755422 cost=17.016984
+ROUND 477/800 accuracy=0.303270 test_loss=2.572201 cost=16.200184
+ROUND 478/800 accuracy=0.288844 test_loss=2.601491 cost=18.033156
+ROUND 479/800 accuracy=0.311354 test_loss=2.547329 cost=16.655571
+ROUND 480/800 accuracy=0.299749 test_loss=2.594962 cost=18.572390
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 481/800 accuracy=0.299321 test_loss=2.598700 cost=15.503351
+ROUND 482/800 accuracy=0.324685 test_loss=2.533352 cost=17.674750
+ROUND 483/800 accuracy=0.278641 test_loss=2.747629 cost=15.446044
+ROUND 484/800 accuracy=0.301680 test_loss=2.616754 cost=17.304544
+ROUND 485/800 accuracy=0.269651 test_loss=2.657528 cost=17.200655
+ROUND 486/800 accuracy=0.256200 test_loss=2.703680 cost=17.391188
+ROUND 487/800 accuracy=0.302620 test_loss=2.573011 cost=17.975434
+ROUND 488/800 accuracy=0.309628 test_loss=2.549713 cost=16.384710
+ROUND 489/800 accuracy=0.281068 test_loss=2.644096 cost=14.789504
+ROUND 490/800 accuracy=0.281427 test_loss=2.655819 cost=16.530660
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 491/800 accuracy=0.297749 test_loss=2.606343 cost=15.431037
+ROUND 492/800 accuracy=0.300638 test_loss=2.578877 cost=17.739150
+ROUND 493/800 accuracy=0.302159 test_loss=2.591947 cost=17.011635
+ROUND 494/800 accuracy=0.270796 test_loss=2.695867 cost=15.772599
+ROUND 495/800 accuracy=0.315319 test_loss=2.526735 cost=17.880458
+ROUND 496/800 accuracy=0.280521 test_loss=2.630168 cost=18.788678
+ROUND 497/800 accuracy=0.296091 test_loss=2.604675 cost=18.232805
+ROUND 498/800 accuracy=0.313097 test_loss=2.545863 cost=16.862233
+ROUND 499/800 accuracy=0.262507 test_loss=2.702131 cost=15.351277
+ROUND 500/800 accuracy=0.311610 test_loss=2.579421 cost=16.332870
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 501/800 accuracy=0.320652 test_loss=2.573474 cost=15.946330
+ROUND 502/800 accuracy=0.241587 test_loss=2.785470 cost=15.376397
+ROUND 503/800 accuracy=0.308175 test_loss=2.559657 cost=16.039084
+ROUND 504/800 accuracy=0.305885 test_loss=2.561922 cost=17.046406
+ROUND 505/800 accuracy=0.278778 test_loss=2.667478 cost=16.437100
+ROUND 506/800 accuracy=0.308106 test_loss=2.544970 cost=18.536833
+ROUND 507/800 accuracy=0.275889 test_loss=2.623487 cost=15.545592
+ROUND 508/800 accuracy=0.275718 test_loss=2.634985 cost=16.731806
+ROUND 509/800 accuracy=0.304671 test_loss=2.586702 cost=16.722398
+ROUND 510/800 accuracy=0.303714 test_loss=2.562069 cost=16.667942
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 511/800 accuracy=0.254662 test_loss=2.763995 cost=16.462167
+ROUND 512/800 accuracy=0.317695 test_loss=2.558857 cost=15.543714
+ROUND 513/800 accuracy=0.293083 test_loss=2.665426 cost=14.613328
+ROUND 514/800 accuracy=0.290519 test_loss=2.607208 cost=16.183624
+ROUND 515/800 accuracy=0.249329 test_loss=2.730488 cost=17.179776
+ROUND 516/800 accuracy=0.326719 test_loss=2.535909 cost=20.319548
+ROUND 517/800 accuracy=0.260011 test_loss=2.794428 cost=15.048091
+ROUND 518/800 accuracy=0.313610 test_loss=2.562393 cost=18.185673
+ROUND 519/800 accuracy=0.280982 test_loss=2.654637 cost=16.295001
+ROUND 520/800 accuracy=0.308551 test_loss=2.576968 cost=16.531536
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 521/800 accuracy=0.320652 test_loss=2.542273 cost=16.554590
+ROUND 522/800 accuracy=0.297373 test_loss=2.595936 cost=17.139525
+ROUND 523/800 accuracy=0.251021 test_loss=2.804516 cost=17.210876
+ROUND 524/800 accuracy=0.311405 test_loss=2.543330 cost=17.855570
+ROUND 525/800 accuracy=0.231879 test_loss=2.802486 cost=15.945678
+ROUND 526/800 accuracy=0.267378 test_loss=2.659975 cost=14.494222
+ROUND 527/800 accuracy=0.261481 test_loss=2.664883 cost=16.345952
+ROUND 528/800 accuracy=0.313969 test_loss=2.531494 cost=15.893106
+ROUND 529/800 accuracy=0.299441 test_loss=2.577660 cost=17.054817
+ROUND 530/800 accuracy=0.288571 test_loss=2.570992 cost=17.603706
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 531/800 accuracy=0.292587 test_loss=2.588134 cost=17.339446
+ROUND 532/800 accuracy=0.279427 test_loss=2.694158 cost=15.918387
+ROUND 533/800 accuracy=0.287033 test_loss=2.633097 cost=15.194053
+ROUND 534/800 accuracy=0.274043 test_loss=2.633219 cost=16.340382
+ROUND 535/800 accuracy=0.301065 test_loss=2.581966 cost=17.534792
+ROUND 536/800 accuracy=0.239519 test_loss=2.773665 cost=16.965747
+ROUND 537/800 accuracy=0.294468 test_loss=2.595481 cost=16.448273
+ROUND 538/800 accuracy=0.308072 test_loss=2.582016 cost=17.752840
+ROUND 539/800 accuracy=0.301697 test_loss=2.547288 cost=17.832598
+ROUND 540/800 accuracy=0.315592 test_loss=2.567157 cost=16.445112
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 541/800 accuracy=0.288298 test_loss=2.645658 cost=16.614017
+ROUND 542/800 accuracy=0.319575 test_loss=2.559414 cost=17.141604
+ROUND 543/800 accuracy=0.289938 test_loss=2.613143 cost=15.389094
+ROUND 544/800 accuracy=0.279478 test_loss=2.639388 cost=16.486117
+ROUND 545/800 accuracy=0.282999 test_loss=2.648763 cost=15.882666
+ROUND 546/800 accuracy=0.320566 test_loss=2.560848 cost=16.043226
+ROUND 547/800 accuracy=0.251380 test_loss=2.780974 cost=15.798686
+ROUND 548/800 accuracy=0.295596 test_loss=2.632038 cost=16.677095
+ROUND 549/800 accuracy=0.273189 test_loss=2.655715 cost=18.701932
+ROUND 550/800 accuracy=0.311012 test_loss=2.539680 cost=16.442897
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 551/800 accuracy=0.297612 test_loss=2.589138 cost=15.304350
+ROUND 552/800 accuracy=0.308141 test_loss=2.563501 cost=15.719289
+ROUND 553/800 accuracy=0.277991 test_loss=2.681423 cost=15.884723
+ROUND 554/800 accuracy=0.278709 test_loss=2.629604 cost=18.086488
+ROUND 555/800 accuracy=0.320942 test_loss=2.525624 cost=20.193239
+ROUND 556/800 accuracy=0.301236 test_loss=2.600626 cost=14.859942
+ROUND 557/800 accuracy=0.268472 test_loss=2.717087 cost=17.084393
+ROUND 558/800 accuracy=0.271873 test_loss=2.650577 cost=18.178863
+ROUND 559/800 accuracy=0.292605 test_loss=2.617069 cost=15.130332
+ROUND 560/800 accuracy=0.307115 test_loss=2.564534 cost=15.545465
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 561/800 accuracy=0.285307 test_loss=2.617601 cost=16.803996
+ROUND 562/800 accuracy=0.317421 test_loss=2.570787 cost=16.066671
+ROUND 563/800 accuracy=0.292707 test_loss=2.590062 cost=18.242635
+ROUND 564/800 accuracy=0.316840 test_loss=2.523198 cost=17.385042
+ROUND 565/800 accuracy=0.310123 test_loss=2.566547 cost=17.172092
+ROUND 566/800 accuracy=0.319421 test_loss=2.524145 cost=17.751401
+ROUND 567/800 accuracy=0.312516 test_loss=2.547950 cost=17.908488
+ROUND 568/800 accuracy=0.305833 test_loss=2.574325 cost=17.687193
+ROUND 569/800 accuracy=0.258353 test_loss=2.699699 cost=15.256751
+ROUND 570/800 accuracy=0.316618 test_loss=2.591481 cost=16.530898
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 571/800 accuracy=0.309029 test_loss=2.574597 cost=17.911341
+ROUND 572/800 accuracy=0.292468 test_loss=2.591240 cost=18.084960
+ROUND 573/800 accuracy=0.301560 test_loss=2.554616 cost=17.809955
+ROUND 574/800 accuracy=0.283529 test_loss=2.625123 cost=16.957829
+ROUND 575/800 accuracy=0.305799 test_loss=2.549170 cost=17.751562
+ROUND 576/800 accuracy=0.291118 test_loss=2.621624 cost=16.009571
+ROUND 577/800 accuracy=0.325659 test_loss=2.515769 cost=17.576970
+ROUND 578/800 accuracy=0.243604 test_loss=2.755091 cost=16.596759
+ROUND 579/800 accuracy=0.259311 test_loss=2.731898 cost=17.912318
+ROUND 580/800 accuracy=0.311268 test_loss=2.591547 cost=16.344292
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 581/800 accuracy=0.322532 test_loss=2.610104 cost=18.280534
+ROUND 582/800 accuracy=0.284230 test_loss=2.625850 cost=16.198500
+ROUND 583/800 accuracy=0.292724 test_loss=2.633182 cost=16.361662
+ROUND 584/800 accuracy=0.299321 test_loss=2.577278 cost=17.320126
+ROUND 585/800 accuracy=0.314123 test_loss=2.560884 cost=15.451380
+ROUND 586/800 accuracy=0.294553 test_loss=2.623210 cost=17.087692
+ROUND 587/800 accuracy=0.320361 test_loss=2.546422 cost=17.445875
+ROUND 588/800 accuracy=0.311097 test_loss=2.547427 cost=18.018715
+ROUND 589/800 accuracy=0.284315 test_loss=2.594217 cost=18.886793
+ROUND 590/800 accuracy=0.317831 test_loss=2.539597 cost=18.055419
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 591/800 accuracy=0.297441 test_loss=2.593834 cost=16.098397
+ROUND 592/800 accuracy=0.305474 test_loss=2.556409 cost=16.458256
+ROUND 593/800 accuracy=0.302227 test_loss=2.574032 cost=18.027385
+ROUND 594/800 accuracy=0.285853 test_loss=2.642002 cost=14.533560
+ROUND 595/800 accuracy=0.263310 test_loss=2.704144 cost=15.383261
+ROUND 596/800 accuracy=0.318925 test_loss=2.520400 cost=18.892843
+ROUND 597/800 accuracy=0.282213 test_loss=2.691243 cost=16.122627
+ROUND 598/800 accuracy=0.308705 test_loss=2.557770 cost=15.441533
+ROUND 599/800 accuracy=0.301509 test_loss=2.605481 cost=16.385860
+ROUND 600/800 accuracy=0.293186 test_loss=2.677769 cost=15.580716
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 601/800 accuracy=0.295185 test_loss=2.594696 cost=17.905720
+ROUND 602/800 accuracy=0.316550 test_loss=2.577573 cost=16.595609
+ROUND 603/800 accuracy=0.314721 test_loss=2.559015 cost=16.045655
+ROUND 604/800 accuracy=0.247996 test_loss=2.776815 cost=16.728909
+ROUND 605/800 accuracy=0.314294 test_loss=2.539102 cost=15.521702
+ROUND 606/800 accuracy=0.253687 test_loss=2.692833 cost=17.216227
+ROUND 607/800 accuracy=0.289750 test_loss=2.656286 cost=15.190888
+ROUND 608/800 accuracy=0.284999 test_loss=2.599250 cost=17.735468
+ROUND 609/800 accuracy=0.298176 test_loss=2.587720 cost=18.900247
+ROUND 610/800 accuracy=0.329761 test_loss=2.530331 cost=18.584398
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 611/800 accuracy=0.287101 test_loss=2.652500 cost=15.609547
+ROUND 612/800 accuracy=0.301287 test_loss=2.599675 cost=15.363644
+ROUND 613/800 accuracy=0.330171 test_loss=2.594977 cost=17.027634
+ROUND 614/800 accuracy=0.273035 test_loss=2.656459 cost=16.398486
+ROUND 615/800 accuracy=0.299817 test_loss=2.575718 cost=16.074640
+ROUND 616/800 accuracy=0.320857 test_loss=2.530865 cost=17.568973
+ROUND 617/800 accuracy=0.322959 test_loss=2.573374 cost=16.379452
+ROUND 618/800 accuracy=0.316379 test_loss=2.610066 cost=17.821841
+ROUND 619/800 accuracy=0.322668 test_loss=2.561896 cost=18.775379
+ROUND 620/800 accuracy=0.280213 test_loss=2.605108 cost=16.462760
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 621/800 accuracy=0.316909 test_loss=2.538508 cost=19.009052
+ROUND 622/800 accuracy=0.239399 test_loss=2.818261 cost=16.510749
+ROUND 623/800 accuracy=0.293134 test_loss=2.587224 cost=15.845341
+ROUND 624/800 accuracy=0.275992 test_loss=2.625131 cost=18.353765
+ROUND 625/800 accuracy=0.303030 test_loss=2.578538 cost=17.251024
+ROUND 626/800 accuracy=0.313371 test_loss=2.543051 cost=16.843492
+ROUND 627/800 accuracy=0.268420 test_loss=2.727989 cost=17.637142
+ROUND 628/800 accuracy=0.321523 test_loss=2.558134 cost=16.593894
+ROUND 629/800 accuracy=0.240100 test_loss=2.897067 cost=15.863468
+ROUND 630/800 accuracy=0.286691 test_loss=2.596639 cost=19.295221
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 631/800 accuracy=0.315336 test_loss=2.599478 cost=16.615748
+ROUND 632/800 accuracy=0.332051 test_loss=2.546608 cost=18.177332
+ROUND 633/800 accuracy=0.296399 test_loss=2.592028 cost=18.733944
+ROUND 634/800 accuracy=0.298809 test_loss=2.595582 cost=16.196772
+ROUND 635/800 accuracy=0.294057 test_loss=2.589420 cost=17.876983
+ROUND 636/800 accuracy=0.247278 test_loss=2.748340 cost=14.399090
+ROUND 637/800 accuracy=0.291135 test_loss=2.595564 cost=15.417147
+ROUND 638/800 accuracy=0.303201 test_loss=2.590212 cost=17.329349
+ROUND 639/800 accuracy=0.272710 test_loss=2.669732 cost=14.320845
+ROUND 640/800 accuracy=0.315199 test_loss=2.550240 cost=16.312985
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 641/800 accuracy=0.308534 test_loss=2.560719 cost=18.772663
+ROUND 642/800 accuracy=0.276607 test_loss=2.634199 cost=16.258721
+ROUND 643/800 accuracy=0.277615 test_loss=2.648100 cost=16.800873
+ROUND 644/800 accuracy=0.273770 test_loss=2.660789 cost=16.783304
+ROUND 645/800 accuracy=0.295954 test_loss=2.596681 cost=15.617055
+ROUND 646/800 accuracy=0.328103 test_loss=2.585871 cost=18.592973
+ROUND 647/800 accuracy=0.295202 test_loss=2.624184 cost=15.848671
+ROUND 648/800 accuracy=0.297561 test_loss=2.575380 cost=16.753481
+ROUND 649/800 accuracy=0.283768 test_loss=2.600606 cost=16.755350
+ROUND 650/800 accuracy=0.299031 test_loss=2.616587 cost=17.379056
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 651/800 accuracy=0.290126 test_loss=2.608949 cost=17.252010
+ROUND 652/800 accuracy=0.285187 test_loss=2.629830 cost=15.852785
+ROUND 653/800 accuracy=0.304039 test_loss=2.565667 cost=17.921231
+ROUND 654/800 accuracy=0.254251 test_loss=2.752095 cost=17.242601
+ROUND 655/800 accuracy=0.261379 test_loss=2.733896 cost=17.803599
+ROUND 656/800 accuracy=0.316806 test_loss=2.554804 cost=19.170146
+ROUND 657/800 accuracy=0.275445 test_loss=2.619513 cost=16.286350
+ROUND 658/800 accuracy=0.301082 test_loss=2.597353 cost=15.397709
+ROUND 659/800 accuracy=0.325266 test_loss=2.591241 cost=17.004655
+ROUND 660/800 accuracy=0.325437 test_loss=2.520832 cost=16.514738
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 661/800 accuracy=0.293664 test_loss=2.605870 cost=18.305095
+ROUND 662/800 accuracy=0.317267 test_loss=2.559249 cost=16.004182
+ROUND 663/800 accuracy=0.323660 test_loss=2.554983 cost=17.396882
+ROUND 664/800 accuracy=0.286007 test_loss=2.644846 cost=17.437261
+ROUND 665/800 accuracy=0.307508 test_loss=2.606731 cost=17.102200
+ROUND 666/800 accuracy=0.317421 test_loss=2.560661 cost=18.403668
+ROUND 667/800 accuracy=0.291494 test_loss=2.647203 cost=16.341954
+ROUND 668/800 accuracy=0.303987 test_loss=2.615824 cost=21.019065
+ROUND 669/800 accuracy=0.319455 test_loss=2.567482 cost=15.878260
+ROUND 670/800 accuracy=0.284913 test_loss=2.657804 cost=16.351732
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 671/800 accuracy=0.300039 test_loss=2.622625 cost=17.777146
+ROUND 672/800 accuracy=0.301270 test_loss=2.589845 cost=15.667945
+ROUND 673/800 accuracy=0.306585 test_loss=2.631956 cost=16.855320
+ROUND 674/800 accuracy=0.265959 test_loss=2.720914 cost=17.773801
+ROUND 675/800 accuracy=0.250543 test_loss=2.745371 cost=17.111617
+ROUND 676/800 accuracy=0.269736 test_loss=2.739093 cost=16.215380
+ROUND 677/800 accuracy=0.303287 test_loss=2.575547 cost=17.408529
+ROUND 678/800 accuracy=0.289938 test_loss=2.609096 cost=15.221022
+ROUND 679/800 accuracy=0.244817 test_loss=2.778339 cost=17.224897
+ROUND 680/800 accuracy=0.317524 test_loss=2.584892 cost=17.050065
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 681/800 accuracy=0.271839 test_loss=2.672472 cost=18.611390
+ROUND 682/800 accuracy=0.264164 test_loss=2.733015 cost=16.903368
+ROUND 683/800 accuracy=0.318583 test_loss=2.607682 cost=17.895834
+ROUND 684/800 accuracy=0.282486 test_loss=2.626746 cost=16.600097
+ROUND 685/800 accuracy=0.232682 test_loss=2.890158 cost=17.026110
+ROUND 686/800 accuracy=0.287699 test_loss=2.679466 cost=16.868105
+ROUND 687/800 accuracy=0.255926 test_loss=2.746273 cost=17.017762
+ROUND 688/800 accuracy=0.330189 test_loss=2.581879 cost=17.907838
+ROUND 689/800 accuracy=0.285084 test_loss=2.688558 cost=15.717753
+ROUND 690/800 accuracy=0.296860 test_loss=2.599972 cost=17.616854
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 691/800 accuracy=0.292502 test_loss=2.616968 cost=18.020591
+ROUND 692/800 accuracy=0.279102 test_loss=2.725429 cost=16.617931
+ROUND 693/800 accuracy=0.320105 test_loss=2.588147 cost=18.656954
+ROUND 694/800 accuracy=0.324976 test_loss=2.573775 cost=16.983550
+ROUND 695/800 accuracy=0.309969 test_loss=2.578865 cost=17.141616
+ROUND 696/800 accuracy=0.298313 test_loss=2.606755 cost=17.770398
+ROUND 697/800 accuracy=0.275035 test_loss=2.652678 cost=14.881850
+ROUND 698/800 accuracy=0.303235 test_loss=2.588967 cost=16.472642
+ROUND 699/800 accuracy=0.276778 test_loss=2.715589 cost=14.584298
+ROUND 700/800 accuracy=0.289938 test_loss=2.611588 cost=16.789692
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 701/800 accuracy=0.302774 test_loss=2.595800 cost=17.189561
+ROUND 702/800 accuracy=0.311747 test_loss=2.686224 cost=16.523585
+ROUND 703/800 accuracy=0.237639 test_loss=2.875353 cost=17.928951
+ROUND 704/800 accuracy=0.303150 test_loss=2.607031 cost=16.929691
+ROUND 705/800 accuracy=0.252166 test_loss=2.682847 cost=17.327479
+ROUND 706/800 accuracy=0.237536 test_loss=2.863694 cost=15.344873
+ROUND 707/800 accuracy=0.271975 test_loss=2.741618 cost=16.080943
+ROUND 708/800 accuracy=0.307953 test_loss=2.604847 cost=18.658423
+ROUND 709/800 accuracy=0.298963 test_loss=2.629221 cost=19.028443
+ROUND 710/800 accuracy=0.325215 test_loss=2.597662 cost=15.532539
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 711/800 accuracy=0.329659 test_loss=2.599465 cost=19.609861
+ROUND 712/800 accuracy=0.325095 test_loss=2.569703 cost=18.006791
+ROUND 713/800 accuracy=0.312584 test_loss=2.603282 cost=15.202650
+ROUND 714/800 accuracy=0.301184 test_loss=2.611776 cost=16.108988
+ROUND 715/800 accuracy=0.300364 test_loss=2.665995 cost=17.893950
+ROUND 716/800 accuracy=0.315063 test_loss=2.594821 cost=18.323210
+ROUND 717/800 accuracy=0.254969 test_loss=2.729118 cost=15.370626
+ROUND 718/800 accuracy=0.322224 test_loss=2.605485 cost=18.219583
+ROUND 719/800 accuracy=0.248816 test_loss=2.737312 cost=15.752292
+ROUND 720/800 accuracy=0.310704 test_loss=2.628026 cost=17.182287
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 721/800 accuracy=0.320976 test_loss=2.587713 cost=15.871052
+ROUND 722/800 accuracy=0.286264 test_loss=2.699410 cost=17.642786
+ROUND 723/800 accuracy=0.309730 test_loss=2.628559 cost=16.615783
+ROUND 724/800 accuracy=0.286537 test_loss=2.657454 cost=18.192288
+ROUND 725/800 accuracy=0.319746 test_loss=2.617149 cost=17.275952
+ROUND 726/800 accuracy=0.302330 test_loss=2.594572 cost=17.057946
+ROUND 727/800 accuracy=0.284144 test_loss=2.650006 cost=15.783177
+ROUND 728/800 accuracy=0.302295 test_loss=2.607470 cost=14.129038
+ROUND 729/800 accuracy=0.325027 test_loss=2.583652 cost=18.943875
+ROUND 730/800 accuracy=0.296587 test_loss=2.639318 cost=17.619589
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 731/800 accuracy=0.318994 test_loss=2.616625 cost=16.843285
+ROUND 732/800 accuracy=0.271052 test_loss=2.759859 cost=19.291539
+ROUND 733/800 accuracy=0.326138 test_loss=2.576619 cost=15.755409
+ROUND 734/800 accuracy=0.301919 test_loss=2.621353 cost=16.293720
+ROUND 735/800 accuracy=0.317028 test_loss=2.640572 cost=17.383162
+ROUND 736/800 accuracy=0.254046 test_loss=2.739584 cost=16.316255
+ROUND 737/800 accuracy=0.267805 test_loss=2.740618 cost=17.419199
+ROUND 738/800 accuracy=0.279085 test_loss=2.711516 cost=17.098307
+ROUND 739/800 accuracy=0.288417 test_loss=2.699163 cost=17.925381
+ROUND 740/800 accuracy=0.276761 test_loss=2.744271 cost=18.386091
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 741/800 accuracy=0.297305 test_loss=2.614691 cost=16.467922
+ROUND 742/800 accuracy=0.329334 test_loss=2.593224 cost=18.140480
+ROUND 743/800 accuracy=0.321301 test_loss=2.632980 cost=15.859802
+ROUND 744/800 accuracy=0.288332 test_loss=2.623574 cost=16.373573
+ROUND 745/800 accuracy=0.273907 test_loss=2.688315 cost=16.213694
+ROUND 746/800 accuracy=0.321233 test_loss=2.611652 cost=16.732858
+ROUND 747/800 accuracy=0.301270 test_loss=2.638240 cost=17.516734
+ROUND 748/800 accuracy=0.295202 test_loss=2.632999 cost=15.312442
+ROUND 749/800 accuracy=0.327659 test_loss=2.604638 cost=17.412912
+ROUND 750/800 accuracy=0.282999 test_loss=2.681158 cost=17.299270
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 751/800 accuracy=0.291545 test_loss=2.674835 cost=15.589120
+ROUND 752/800 accuracy=0.324651 test_loss=2.593010 cost=16.810723
+ROUND 753/800 accuracy=0.306483 test_loss=2.636953 cost=15.895936
+ROUND 754/800 accuracy=0.272796 test_loss=2.753999 cost=17.441323
+ROUND 755/800 accuracy=0.315131 test_loss=2.628879 cost=17.874335
+ROUND 756/800 accuracy=0.280042 test_loss=2.718275 cost=15.848207
+ROUND 757/800 accuracy=0.323489 test_loss=2.588779 cost=17.166492
+ROUND 758/800 accuracy=0.310602 test_loss=2.630062 cost=15.902766
+ROUND 759/800 accuracy=0.304654 test_loss=2.636615 cost=15.986255
+ROUND 760/800 accuracy=0.322190 test_loss=2.627183 cost=16.299105
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 761/800 accuracy=0.304654 test_loss=2.626910 cost=17.634958
+ROUND 762/800 accuracy=0.286486 test_loss=2.685058 cost=14.791348
+ROUND 763/800 accuracy=0.321865 test_loss=2.624764 cost=15.421977
+ROUND 764/800 accuracy=0.305440 test_loss=2.603470 cost=15.938375
+ROUND 765/800 accuracy=0.298057 test_loss=2.634560 cost=18.517279
+ROUND 766/800 accuracy=0.316259 test_loss=2.602100 cost=16.886638
+ROUND 767/800 accuracy=0.306209 test_loss=2.635695 cost=14.898244
+ROUND 768/800 accuracy=0.303817 test_loss=2.642465 cost=15.490414
+ROUND 769/800 accuracy=0.303748 test_loss=2.666574 cost=15.915279
+ROUND 770/800 accuracy=0.295032 test_loss=2.690092 cost=16.786780
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 771/800 accuracy=0.318652 test_loss=2.648843 cost=18.951602
+ROUND 772/800 accuracy=0.249432 test_loss=2.850933 cost=18.139160
+ROUND 773/800 accuracy=0.327198 test_loss=2.660208 cost=17.401519
+ROUND 774/800 accuracy=0.307440 test_loss=2.633234 cost=19.271810
+ROUND 775/800 accuracy=0.280641 test_loss=2.728008 cost=16.722600
+ROUND 776/800 accuracy=0.293784 test_loss=2.706117 cost=17.223437
+ROUND 777/800 accuracy=0.286520 test_loss=2.761053 cost=15.335239
+ROUND 778/800 accuracy=0.277940 test_loss=2.762647 cost=16.349434
+ROUND 779/800 accuracy=0.271257 test_loss=2.778960 cost=15.407831
+ROUND 780/800 accuracy=0.317900 test_loss=2.648284 cost=16.334001
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 781/800 accuracy=0.242954 test_loss=2.879137 cost=16.243100
+ROUND 782/800 accuracy=0.306295 test_loss=2.648978 cost=20.427750
+ROUND 783/800 accuracy=0.288280 test_loss=2.693886 cost=16.125980
+ROUND 784/800 accuracy=0.328599 test_loss=2.624530 cost=18.387932
+ROUND 785/800 accuracy=0.238886 test_loss=2.884736 cost=16.339801
+ROUND 786/800 accuracy=0.295886 test_loss=2.683714 cost=19.219276
+ROUND 787/800 accuracy=0.288964 test_loss=2.750857 cost=16.639365
+ROUND 788/800 accuracy=0.306893 test_loss=2.616769 cost=17.252415
+ROUND 789/800 accuracy=0.294143 test_loss=2.680915 cost=16.171401
+ROUND 790/800 accuracy=0.314276 test_loss=2.660675 cost=16.610337
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
+ROUND 791/800 accuracy=0.298142 test_loss=2.719491 cost=18.412380
+ROUND 792/800 accuracy=0.289716 test_loss=2.717054 cost=17.248108
+ROUND 793/800 accuracy=0.303321 test_loss=2.683544 cost=17.696310
+ROUND 794/800 accuracy=0.283751 test_loss=2.744702 cost=15.723081
+ROUND 795/800 accuracy=0.315951 test_loss=2.635767 cost=16.017342
+ROUND 796/800 accuracy=0.275308 test_loss=2.817486 cost=16.039611
+ROUND 797/800 accuracy=0.300296 test_loss=2.689557 cost=15.421578
+ROUND 798/800 accuracy=0.281478 test_loss=2.692518 cost=16.177997
+ROUND 799/800 accuracy=0.305970 test_loss=2.720806 cost=16.925501
+ROUND 800/800 accuracy=0.271377 test_loss=2.759775 cost=17.015321
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
 
 Best accuracy.
-0.35840639901553606
+0.3320514792596011
 
 Average time cost per round.
-25.814156777867687
-File path: ../results/Shakespeare_lstm_Adap-CTA_retrain_AdapCTA_lstm_warmup100_balanced_s1_0.h5
+31.833522156869364
+File path: results/training/runs/Shakespeare_lstm_Adap-CTA_paper_Shakespeare_lstm_fixed6_d02_0.h5
 
-Average time cost: 20948.17s.
+Average time cost: 25516.76s.
 All done!

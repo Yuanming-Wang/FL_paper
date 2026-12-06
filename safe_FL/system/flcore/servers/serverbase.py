@@ -123,9 +123,8 @@ class Server(object):
             client.model.cpu()
         self.total_data_samples = sum(c.train_samples + c.test_samples for c in self.clients)
         if self.clients and hasattr(self.clients[0], 'client_c'):
-            # Adap-CTA follows the original protocol: cc_i^0=g_i(w0), while sc^0=0.
             self.global_c = [torch.zeros_like(p) for p in self.global_model.parameters()]
-            if self.algorithm != 'Adap-CTA':
+            if getattr(self, 'adapcta_metadata', {}).get('sc_initialization') != 'zero':
                 with torch.no_grad():
                     for client in self.clients:
                         for server_control, client_control in zip(self.global_c, client.client_c):
@@ -266,6 +265,7 @@ class Server(object):
                     data_sha256=os.environ.get('FL_DATA_SHA256', 'not_recorded'),
                     cost_timing='post_aggregation', noise_multiplier=self.args.noise_multiplier,
                     target_accuracy=self.target_acc)
+                metadata.update(getattr(self, 'adapcta_metadata', {}))
                 for key, value in metadata.items():
                     if value is not None:
                         hf.attrs[key] = value
@@ -284,6 +284,8 @@ class Server(object):
                 hf.create_dataset('round_selected_count', data=self.round_selected_count)
                 if self.decision_history:
                     hf.create_dataset('decision_history', data=self.decision_history)
+                if hasattr(self, 'suffix_fractions'):
+                    hf.create_dataset('suffix_parameter_fractions', data=self.suffix_fractions)
                 if self.mechanism_history:
                     for index, name in enumerate(('raw_update_norm', 'corrected_update_norm', 'cc_norm',
                                                   'sc_norm', 'sc_cc_norm', 'correction_magnitude')):
@@ -483,7 +485,8 @@ class Server(object):
             ratio = sum(sizes[-decision:]) / sum(sizes) if decision else 0.0
             batches = max(1, client.train_samples // self.batch_size)
             privacy += float(np.exp(-ratio))
-            energy += 0.82 * batches / (self.total_data_samples / self.num_clients / self.batch_size) + 0.09 + 0.09 * ratio
+            comm = getattr(self, 'communication_coefficient', 0.09)
+            energy += 0.82 * batches / (self.total_data_samples / self.num_clients / self.batch_size) + comm + comm * ratio
             model_cost += max(0.0, client.target_acc - accuracy)
             decisions.append(decision)
         total = privacy + energy + model_cost
@@ -502,8 +505,11 @@ class Server(object):
         print(f'ROUND {round_index + 1}/{self.global_rounds} accuracy={accuracy:.6f} test_loss={test_loss:.6f} cost={total:.6f}', flush=True)
         os.makedirs(os.path.join(results_root, 'metrics'), exist_ok=True)
         with open(os.path.join(results_root, 'metrics', f'{self.goal}.jsonl'), 'a', encoding='utf-8') as stream:
-            stream.write(json.dumps(dict(round=round_index+1, accuracy=accuracy, test_loss=test_loss,
-                total_cost=total, privacy_cost=privacy, energy_cost=energy, model_cost=model_cost)) + '\n')
+            record = dict(round=round_index+1, accuracy=accuracy, test_loss=test_loss,
+                          total_cost=total, privacy_cost=privacy, energy_cost=energy, model_cost=model_cost)
+            if self.algorithm == 'Adap-CTA':
+                record.update(client_ids=[int(c.id) for c in self.selected_clients], suffix_blocks=decisions)
+            stream.write(json.dumps(record) + '\n')
         if len(self.rs_test_acc) % 10 == 0:
             self.save_results()
             os.makedirs(os.path.join(results_root, 'checkpoints'), exist_ok=True)

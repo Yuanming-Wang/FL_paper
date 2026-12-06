@@ -40,10 +40,18 @@ def control_client(args,id,**kwargs):
 read_client_data=serverbase.read_client_data
 try:
     serverbase.read_client_data=lambda *a,**k: [0]
-    control_server.set_clients(control_client)
+    for algorithm, metadata, expected in (
+        ('SCAFFOLD', {}, 2.5),
+        ('Adap-CTA', {'sc_initialization': 'mean_initial_client_controls'}, 2.5),
+        ('Adap-CTA', {'sc_initialization': 'zero'}, 0.),
+    ):
+        control_server.algorithm = algorithm
+        control_server.adapcta_metadata = metadata
+        control_server.clients = []
+        control_server.set_clients(control_client)
+        assert torch.allclose(control_server.global_c[0], torch.tensor([[expected]]))
 finally:
     serverbase.read_client_data=read_client_data
-assert torch.allclose(control_server.global_c[0],torch.tensor([[2.5]]))
 for server_type in (exp,S_SCAFFOLD):
     partial=object.__new__(server_type)
     partial.global_model=torch.nn.Linear(1,1,bias=False)
@@ -57,18 +65,23 @@ for server_type in (exp,S_SCAFFOLD):
     assert torch.allclose(partial.global_c[0],torch.tensor([[(5.+2.+3.+2.)/4]]))
 
 game = object.__new__(exp)
-game.total_layer, game.min_decision = 27, 6
-game.global_model = torch.nn.Linear(1, 1, bias=False)
-game.args = SimpleNamespace(num_clients=100, batch_size=64)
-game.rs_test_acc = [0.0]
-game.selected_clients = [SimpleNamespace(decision_l=value, train_samples=64,
-                                          num_batches=1, target_acc=.5)
-                         for value in (6, 12, 27)]
-decisions = [c.decision_l for c in game.selected_clients]
-game.make_clients_decision(decisions)
-assert all(game.min_decision <= value <= game.total_layer for value in decisions)
-again=decisions.copy(); game.make_clients_decision(again)
-assert all(game.min_decision <= value <= game.total_layer for value in again)
+from torchvision.models import resnet18
+sizes = [p.numel() for p in resnet18(num_classes=10).parameters()]
+game.suffix_fractions = np.cumsum([0, *reversed(sizes)]) / sum(sizes)
+game.min_decision, game.fixed_decision_l = 6, None
+game.selected_clients = [SimpleNamespace(decision_l=6) for _ in range(10)]
+np.testing.assert_allclose(game.suffix_fractions[[7, 13, 17]], [.2116, .4345, .7511], atol=.00005)
+for coefficient, expected in ((.42, 17), (.09, len(sizes))):
+    game.communication_coefficient = coefficient
+    game.make_clients_decision()
+    assert [c.decision_l for c in game.selected_clients] == [expected] * 10
+    coverage = game.suffix_fractions[expected]
+    costs = game.stage_cost(game.suffix_fractions[6:], 9 * coverage, 10)
+    assert costs[expected - 6] == min(costs)
+for fixed in (7, 13):
+    game.fixed_decision_l = fixed
+    game.make_clients_decision()
+    assert all(c.decision_l == fixed for c in game.selected_clients)
 
 server = object.__new__(AdapLDPFL)
 server.args = SimpleNamespace(adapldp_direction_rate=.5)

@@ -1,0 +1,87 @@
+{
+  "verified_client_splits": 1800,
+  "hash_input": "Ordered by train/test, client 0..99, then x/y; includes dtype, shape and C-order tensor bytes",
+  "partitions": {
+    "Cifar10/Non-IID-0.2": {
+      "archive_sha256": "f5c026bf7a8bd3807ecc1429ecc02ad13d3deb730b41597855d093cca4e8eb51",
+      "run_npz_sha256": "f44f42b595ff417af50ef4734c62b285be7cc59dad57b10e6d72f660a1371ffc",
+      "ordered_tensor_sha256": "c946473f234e890bda0bf5ad85a91ec8f545638dfc6f117319303da18b177565",
+      "sample_counts": {
+        "train": 44958,
+        "test": 15042
+      }
+    },
+    "Cifar10/Non-IID-0.5": {
+      "archive_sha256": "e3672c8eff0fb6cc64da0e41ed04db6e4a8928ff325af2d1a2e5d10f9c779493",
+      "run_npz_sha256": "fd2ffb1c55b2abef2de5f6cbded8d790d56790a11f4f14813111bf832871ed0d",
+      "ordered_tensor_sha256": "e61d2c0009b9d2a01449fc8436a4932471e1b3556fdc1848c410ec802d3152a6",
+      "sample_counts": {
+        "train": 44964,
+        "test": 15036
+      }
+    },
+    "Cifar10/Non-IID-0.8": {
+      "archive_sha256": "0fd3a8017a35ad85206f0db3d21674187dbd7bbde16a2b03f9dc1c2410dbcff2",
+      "run_npz_sha256": "18cd2b460778a6dc3e806e7a4430237641ae12ceae813ab3238045a6237c8777",
+      "ordered_tensor_sha256": "1cc694357b8b4259aca82f376b62ddd75eb76fae892d42e88e208619435c7729",
+      "sample_counts": {
+        "train": 44959,
+        "test": 15041
+      }
+    },
+    "Cifar10/IID": {
+      "archive_sha256": "1e8e7d9f6bf12d518ebe5039c5566461a69a17100b6835840c38c5606c80667d",
+      "run_npz_sha256": "1e8e7d9f6bf12d518ebe5039c5566461a69a17100b6835840c38c5606c80667d",
+      "ordered_tensor_sha256": "d410c7d4651b54bd99fc1570c7fc60ba9395e3c7d25fbd32f384fa6b241c2dbd",
+      "sample_counts": {
+        "train": 44964,
+        "test": 15036
+      }
+    },
+    "Cifar100/Non-IID-0.2": {
+      "archive_sha256": "c539bbf1f6c4c8ccd538aa76c1fff22daa1e92d3dcff133f00fbcd6f90217753",
+      "run_npz_sha256": "72fe980c39c8f41c317f0068f22dd484c5ac683eb32c0aa099394615d287c0d6",
+      "ordered_tensor_sha256": "9b79b75583d9d2f01482c865609aa6893f6962ef00b67c3eed5d85e37a5dc6d7",
+      "sample_counts": {
+        "train": 44963,
+        "test": 15037
+      }
+    },
+    "Cifar100/Non-IID-0.5": {
+      "archive_sha256": "e715190fdf35daffbc823432bda74f8376e3f24ca10b0edfbfe0cd12b4f1e348",
+      "run_npz_sha256": "da8799a288ae78a460eb34d4ae4800b717d01a59a2d6eeb6f8a7c243a6bb7b03",
+      "ordered_tensor_sha256": "16d0e7cd00a51ca088bea4e991e6b5232220f7dae6f2871f03bc1afecb3ed9e3",
+      "sample_counts": {
+        "train": 44963,
+        "test": 15037
+      }
+    },
+    "Cifar100/Non-IID-0.8": {
+      "archive_sha256": "30b0ac217f05bc9e8d8373bb7579ee4702e249256127c65047e5c46bf987bf2c",
+      "run_npz_sha256": "f7b015cc1c1817ebcb53458ad77fb70fbf7c42c9f49aa5a5c9c8238a8ac651e2",
+      "ordered_tensor_sha256": "92575040fc627be060181aef7a11d7e573bde6ebf5afeb31aef90c1f5ee49828",
+      "sample_counts": {
+        "train": 44958,
+        "test": 15042
+      }
+    },
+    "Cifar100/IID": {
+      "archive_sha256": "820e314ea9f82f0f7c23ef742f8aed2c5dbee05f25b739217ec1d8fac0ccdd74",
+      "run_npz_sha256": "f8ec76ca2f635db27cbc82dd0eac504d0f61bba48d42fa638d382d1bc168744a",
+      "ordered_tensor_sha256": "8e7e7dab843b18f8a43b33f83ba01274a0fe160b5831bafecc4eaf3be1b988e6",
+      "sample_counts": {
+        "train": 45000,
+        "test": 15000
+      }
+    },
+    "Shakespeare/Non-IID-0.2": {
+      "archive_sha256": "30ae304ac6f216d577a5d9eea2e7826d62b0502d2a7bd3a7809c1f2f40a36714",
+      "run_npz_sha256": "30ae304ac6f216d577a5d9eea2e7826d62b0502d2a7bd3a7809c1f2f40a36714",
+      "ordered_tensor_sha256": "ec2f926a496b6d32c88883a7e47d9230c5c928f1bdc16c23e3e1e3392b190434",
+      "sample_counts": {
+        "train": 597211,
+        "test": 58509
+      }
+    }
+  }
+}

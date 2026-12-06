@@ -149,8 +149,13 @@ class AdapLDPFL(FedAvg):
                             local_epochs=self.local_epochs, local_learning_rate=self.learning_rate,
                             seed=self.args.seed, rounds_requested=self.global_rounds,
                             noise_multiplier=self.args.noise_multiplier)
+            if self.algorithm == 'Adap-CTA':
+                from os import environ
+                expected.update(self.adapcta_metadata, distribution=str(self.args.NIID),
+                                target_accuracy=self.target_acc, server_learning_rate=self.server_learning_rate,
+                                data_sha256=environ.get('FL_DATA_SHA256', 'not_recorded'))
             for name, value in expected.items():
-                if curves.attrs[name] != value:
+                if curves.attrs.get(name) != value:
                     raise ValueError(f'resume protocol mismatch: {name}')
             if curves.attrs['source_sha256'] != state['source_sha256']:
                 raise ValueError('checkpoint and curves source hashes differ')
@@ -188,8 +193,6 @@ class AdapLDPFL(FedAvg):
             self.global_c = [value.to(self.device) for value in state['sc']]
         if self.algorithm == 'FedMut':
             self.next_local_models = state['next_local_models']
-        if self.algorithm == 'Adap-CTA':
-            self.average_decision_l = max(self.min_decision,self.total_layer-completed)
         self.start_round = completed
         if hasattr(self,'baseline_metadata'):
             self.baseline_metadata['resume_from_round'] = completed

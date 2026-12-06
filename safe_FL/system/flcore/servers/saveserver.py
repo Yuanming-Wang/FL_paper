@@ -32,7 +32,6 @@ import numpy as np
 from threading import Thread
 import torchvision.transforms as transforms
 from sklearn.preprocessing import label_binarize
-from flcore.privacy_cost import privacy_cost
 from utils.data_utils import read_client_data
 from torch.utils.data import DataLoader
 
@@ -47,26 +46,38 @@ class exp(Server):
     def __init__(self, args, times):
         super().__init__(args, times)
 
-        # select slow clients
-        self.set_slow_clients()
-        self.set_clients(exp_client)
-
-        print(f"\nJoin ratio / total clients: {self.join_ratio} / {self.num_clients}")
-        print("Finished creating server and clients.")
-
-        # self.load_model()
         self.Budget = []
-        # self.load_model()
         self.server_learning_rate = args.server_learning_rate
-        self.total_layer = int(getattr(args, "total_layer", len(list(self.global_model.parameters()))))
+        sizes = [p.numel() for p in self.global_model.parameters()]
+        self.total_layer = len(sizes)
+        self.suffix_fractions = np.cumsum([0, *reversed(sizes)]) / sum(sizes)
         self.min_decision = min(min_decision, self.total_layer)
+        self.communication_coefficient = float(getattr(args, 'adapcta_comm_coefficient', 0.09))
+        if not np.isfinite(self.communication_coefficient) or self.communication_coefficient < 0:
+            raise ValueError('Adap-CTA requires a finite, nonnegative communication coefficient')
         self.fixed_decision_l = getattr(args, "fixed_decision_l", None)
         if self.fixed_decision_l is not None:
             lower = 1 if getattr(args, 'allow_short_decision', False) else self.min_decision
-            self.fixed_decision_l = max(lower, min(int(self.fixed_decision_l), self.total_layer))
+            if not lower <= self.fixed_decision_l <= self.total_layer:
+                raise ValueError(f'fixed suffix must be between {lower} and {self.total_layer} blocks')
+        zero_control = getattr(args, 'adapcta_zero_server_control', False)
+        self.adapcta_metadata = dict(
+            sc_initialization='zero' if zero_control else 'mean_initial_client_controls',
+            control_protocol='original_v1' if zero_control else 'consistent_v2',
+            decision_protocol='fixed_suffix' if self.fixed_decision_l is not None else 'eq18_synchronous',
+            communication_coefficient=self.communication_coefficient,
+            fixed_decision_l=self.fixed_decision_l,
+            control_warmup_rounds=getattr(args, 'adapcta_control_warmup', 0),
+            balance_control=getattr(args, 'adapcta_balance_control', False),
+        )
+        self.set_slow_clients()
+        self.set_clients(exp_client)
+        for client in self.clients:
+            client.decision_l = self.fixed_decision_l or self.min_decision
+        print(f"\nJoin ratio / total clients: {self.join_ratio} / {self.num_clients}")
+        print("Adap-CTA settings:", self.adapcta_metadata, flush=True)
         self.round_index = 5
         self.total_cost = []
-        self.average_decision_l = self.total_layer
         self.slope = 0
         self.total_train_cost = []
         self.round_privacy_cost = []
@@ -90,13 +101,7 @@ class exp(Server):
             for c in self.selected_clients:
                 c.model.to(c.device)
 
-            client_decision_list = []
-            for client in self.selected_clients:
-                client_decision_list.append(client.decision_l)
-
-            if self.args.algorithm == "Adap-CTA":
-                total_train_cost = self.make_clients_decision(client_decision_list)
-                # Realized costs are recorded after aggregation.
+            self.make_clients_decision()
 
             for client in self.selected_clients:
                 client._adaptive_round = i
@@ -106,13 +111,6 @@ class exp(Server):
             self.aggregate_parameters()
             self.evaluate()
 
-            #
-            # if i > 100:
-            #     self.shuffle_layers()
-
-            # self.average_decision_l = max(math.sqrt(self.average_decision_l), 2)  ## resnet10 + Cifar10
-            self.average_decision_l = max(self.min_decision, self.average_decision_l - 1)
-            # self.average_decision_l = min(max(self.average_decision_l + 1, 10), 62)  ## resnet10 + Cifar10
             for c in self.selected_clients:
                 c.model.to('cpu')
             self.Budget.append(time.time() - s_t)
@@ -189,7 +187,7 @@ class exp(Server):
         for client in self.selected_clients:
             dy, dc = client.delta_yc()
             for server_param, client_param in zip(global_model.parameters(), dy):
-                server_param.data += client_param.data.clone() / self.num_join_clients * self.server_learning_rate
+                server_param.data += client_param.data.clone() / len(self.selected_clients) * self.server_learning_rate
             for server_param, client_param in zip(global_c, dc):
                 server_param.data += client_param.data.clone() / self.num_clients
 
@@ -217,65 +215,36 @@ class exp(Server):
                     loss.backward()
                     opt.step()
 
-    def make_clients_decision(self, last_decision_list):
-        fixed_decision_l = getattr(self, 'fixed_decision_l', None)
-        if fixed_decision_l is not None:
+    def stage_cost(self, coverage, others_sum, participants):
+        """Equation (18), omitting the strategy-independent constant."""
+        return (np.exp(-coverage) + self.communication_coefficient * (1 + coverage)
+                + np.sqrt((others_sum + coverage) / participants))
+
+    def make_clients_decision(self):
+        if self.fixed_decision_l is not None:
             for client in self.selected_clients:
-                client.decision_l = fixed_decision_l
-            last_decision_list[:] = [fixed_decision_l] * len(self.selected_clients)
-            return [self.calculate_cost(fixed_decision_l, client, last_decision_list, index)[0]
-                    for index, client in enumerate(self.selected_clients)]
-        # Keep the original one-step best-response update.  The previous
-        # rewrite iterated a synthetic global objective to convergence, which
-        # sent every Shakespeare/LSTM client to all 11 layers and applied the
-        # control correction to the whole recurrent model.
-        new_decisions = [0] * len(self.selected_clients)
-        previous = np.asarray(last_decision_list, dtype=int)
-        for index, client in enumerate(self.selected_clients):
-            current = int(np.clip(client.decision_l, self.min_decision, self.total_layer))
-            lower = int(np.clip(previous[index] - 1, self.min_decision, self.total_layer))
-            upper = int(np.clip(previous[index] + 1, self.min_decision, self.total_layer))
-            current_cost = self.calculate_cost(current, client, new_decisions, index)[0]
-            lower_cost = self.calculate_cost(lower, client, new_decisions, index)[0]
-            upper_cost = self.calculate_cost(upper, client, new_decisions, index)[0]
-            if lower_cost < current_cost:
-                current = lower
-            elif upper_cost <= current_cost:
-                current = upper
-            client.decision_l = current
-            new_decisions[index] = current
-            previous[index] = current
-        last_decision_list[:] = new_decisions
-        return [self.calculate_cost(decision, client, new_decisions, index)[0]
-                for index, (client, decision) in enumerate(zip(self.selected_clients, new_decisions))]
+                client.decision_l = self.fixed_decision_l
+            return
 
-
-    def calculate_cost(self, decision_l, client, new_decision_list, count):
-        # 计算ratio：
-
-        total_model_size = model_size = 0
-
-        decisions = list(new_decision_list)
-        decisions[count] = int(max(min(decision_l, self.total_layer), self.min_decision))
-        step = 0
-        average_decision_l = int(sum(decisions) / len(decisions))
-        for param in self.global_model.parameters():
-            step += 1
-            total_model_size += param.numel()
-            if step > self.total_layer - average_decision_l:
-                model_size += param.numel()
-        ratio = model_size / total_model_size
-
-        # 计算隐私成本
-        privacy_value = privacy_cost(ratio)
-        denominator = 60000 / max(self.args.num_clients, 1) / max(self.args.batch_size, 1)
-        energy_cost = 0.82 * client.num_batches / max(denominator, 1e-12) + 0.09 + ratio * 0.09
-        # 计算能耗成本
-        # 计算模型性能成本
-        last_accuracy = self.rs_test_acc[-1] if self.rs_test_acc else 0.0
-        model_cost = max(0, (client.target_acc - last_accuracy))
-        total_cost = privacy_value + energy_cost + model_cost
-        return total_cost, privacy_value, energy_cost, model_cost
+        decisions = np.array([client.decision_l for client in self.selected_clients])
+        candidates = self.suffix_fractions[self.min_decision:]
+        rows = np.arange(len(decisions))
+        seen = set()
+        while tuple(decisions) not in seen:
+            seen.add(tuple(decisions))
+            coverage = self.suffix_fractions[decisions]
+            others = coverage.sum() - coverage
+            # Every client's comparison uses the same previous sweep (Algorithm 1, line 7).
+            costs = self.stage_cost(candidates, others[:, None], len(decisions))
+            best = costs.argmin(axis=1)
+            improved = costs[rows, best] < costs[rows, decisions - self.min_decision]
+            if not improved.any():
+                break
+            decisions[improved] = best[improved] + self.min_decision
+        else:
+            raise RuntimeError('Algorithm 1 revisited a suffix profile before reaching equilibrium')
+        for client, decision in zip(self.selected_clients, decisions):
+            client.decision_l = int(decision)
 
     def reconstructor_process(self, model, dataset):
         model_name = 'ResNet10'

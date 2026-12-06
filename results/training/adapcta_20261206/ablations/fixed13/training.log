@@ -1,0 +1,922 @@
+==================================================
+Algorithm: Adap-CTA
+Local batch size: 64
+Local epochs: 5
+Local learing rate: 0.01
+Local learing rate decay: False
+Total number of clients: 100
+Clients join in each round: 0.1
+Clients randomly join: False
+Client drop rate: 0.0
+Client select regarding time: False
+Running times: 1
+Dataset: Cifar10
+Number of classes: 10
+Backbone: resnet
+Using device: cuda
+Auto break: False
+Global rounds: 800
+Cuda device id: 1
+DLG attack: False
+Total number of new clients: 0
+Fine tuning epoches on new clients: 0
+==================================================
+RUNTIME_PROVENANCE source_sha256=205a6290a7896c82ad79d3d6a4682d76818b9acee0f0d0a8942e903cdcee771b data_sha256=f44f42b595ff417af50ef4734c62b285be7cc59dad57b10e6d72f660a1371ffc
+resnet
+
+============= Running time: 0th =============
+Creating server and clients ...
+51.68000793457031 MB
+
+Join ratio / total clients: 0.1 / 100
+Adap-CTA settings: {'sc_initialization': 'mean_initial_client_controls', 'control_protocol': 'consistent_v2', 'decision_protocol': 'fixed_suffix', 'communication_coefficient': 0.42, 'fixed_decision_l': 13, 'control_warmup_rounds': 0, 'balance_control': False}
+ROUND 1/800 accuracy=0.131897 test_loss=3.177370 cost=23.741715
+ROUND 2/800 accuracy=0.141404 test_loss=2.870095 cost=22.771981
+ROUND 3/800 accuracy=0.154501 test_loss=2.906952 cost=23.428215
+ROUND 4/800 accuracy=0.125449 test_loss=3.619967 cost=23.456335
+ROUND 5/800 accuracy=0.149714 test_loss=3.102617 cost=20.764614
+ROUND 6/800 accuracy=0.158290 test_loss=2.971642 cost=21.990854
+ROUND 7/800 accuracy=0.125715 test_loss=2.893511 cost=23.891009
+ROUND 8/800 accuracy=0.159753 test_loss=2.873821 cost=23.113295
+ROUND 9/800 accuracy=0.172583 test_loss=2.650605 cost=22.635121
+ROUND 10/800 accuracy=0.168728 test_loss=2.714119 cost=22.586213
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 11/800 accuracy=0.184218 test_loss=2.635351 cost=22.081447
+ROUND 12/800 accuracy=0.161282 test_loss=3.314687 cost=24.497471
+ROUND 13/800 accuracy=0.183087 test_loss=3.096807 cost=23.492215
+ROUND 14/800 accuracy=0.164672 test_loss=2.906189 cost=24.900900
+ROUND 15/800 accuracy=0.192594 test_loss=2.787942 cost=21.647815
+ROUND 16/800 accuracy=0.180960 test_loss=2.776111 cost=22.026556
+ROUND 17/800 accuracy=0.188805 test_loss=3.021057 cost=21.423309
+ROUND 18/800 accuracy=0.196184 test_loss=2.721719 cost=22.748982
+ROUND 19/800 accuracy=0.181292 test_loss=2.744508 cost=22.548032
+ROUND 20/800 accuracy=0.212339 test_loss=2.614549 cost=21.887701
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 21/800 accuracy=0.206422 test_loss=2.656115 cost=22.209269
+ROUND 22/800 accuracy=0.199707 test_loss=2.638142 cost=21.401747
+ROUND 23/800 accuracy=0.207885 test_loss=2.673977 cost=22.107176
+ROUND 24/800 accuracy=0.212006 test_loss=2.866835 cost=21.978492
+ROUND 25/800 accuracy=0.214001 test_loss=2.744676 cost=21.871081
+ROUND 26/800 accuracy=0.213270 test_loss=2.798114 cost=22.053327
+ROUND 27/800 accuracy=0.195320 test_loss=2.845759 cost=22.845091
+ROUND 28/800 accuracy=0.220715 test_loss=2.502086 cost=21.891402
+ROUND 29/800 accuracy=0.217657 test_loss=2.546579 cost=21.222250
+ROUND 30/800 accuracy=0.217524 test_loss=2.581605 cost=22.535580
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 31/800 accuracy=0.205890 test_loss=2.787107 cost=23.089254
+ROUND 32/800 accuracy=0.224106 test_loss=2.706918 cost=22.469764
+ROUND 33/800 accuracy=0.226300 test_loss=2.684786 cost=20.873425
+ROUND 34/800 accuracy=0.232017 test_loss=2.802687 cost=20.903719
+ROUND 35/800 accuracy=0.232881 test_loss=2.652055 cost=21.769743
+ROUND 36/800 accuracy=0.224438 test_loss=2.553382 cost=25.002973
+ROUND 37/800 accuracy=0.231419 test_loss=2.637447 cost=20.647302
+ROUND 38/800 accuracy=0.237070 test_loss=2.590660 cost=22.165193
+ROUND 39/800 accuracy=0.233280 test_loss=2.731772 cost=21.503354
+ROUND 40/800 accuracy=0.223109 test_loss=2.583003 cost=21.167736
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 41/800 accuracy=0.237335 test_loss=2.443652 cost=22.512401
+ROUND 42/800 accuracy=0.240394 test_loss=2.575439 cost=20.120220
+ROUND 43/800 accuracy=0.236937 test_loss=2.413174 cost=22.866256
+ROUND 44/800 accuracy=0.257413 test_loss=2.597554 cost=21.349496
+ROUND 45/800 accuracy=0.242454 test_loss=2.944475 cost=22.023878
+ROUND 46/800 accuracy=0.262066 test_loss=2.554129 cost=23.314693
+ROUND 47/800 accuracy=0.200971 test_loss=2.892399 cost=22.788583
+ROUND 48/800 accuracy=0.254886 test_loss=2.563243 cost=22.949159
+ROUND 49/800 accuracy=0.246044 test_loss=2.549067 cost=21.987978
+ROUND 50/800 accuracy=0.245446 test_loss=2.456103 cost=21.906495
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 51/800 accuracy=0.256748 test_loss=2.586744 cost=20.219078
+ROUND 52/800 accuracy=0.238466 test_loss=2.826366 cost=21.801366
+ROUND 53/800 accuracy=0.229956 test_loss=2.588714 cost=22.673661
+ROUND 54/800 accuracy=0.258343 test_loss=2.560980 cost=21.864989
+ROUND 55/800 accuracy=0.241391 test_loss=2.396776 cost=20.984914
+ROUND 56/800 accuracy=0.254421 test_loss=2.337171 cost=23.653546
+ROUND 57/800 accuracy=0.236338 test_loss=2.513471 cost=21.910106
+ROUND 58/800 accuracy=0.241923 test_loss=2.502829 cost=21.854263
+ROUND 59/800 accuracy=0.262465 test_loss=2.574853 cost=21.823771
+ROUND 60/800 accuracy=0.238732 test_loss=2.853379 cost=21.886173
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 61/800 accuracy=0.218654 test_loss=3.033255 cost=21.212278
+ROUND 62/800 accuracy=0.232549 test_loss=2.573300 cost=20.985867
+ROUND 63/800 accuracy=0.229690 test_loss=2.698030 cost=21.714187
+ROUND 64/800 accuracy=0.256615 test_loss=2.612432 cost=20.657741
+ROUND 65/800 accuracy=0.233679 test_loss=2.649494 cost=21.586832
+ROUND 66/800 accuracy=0.245978 test_loss=2.499616 cost=20.851576
+ROUND 67/800 accuracy=0.248504 test_loss=2.543118 cost=22.225780
+ROUND 68/800 accuracy=0.234676 test_loss=2.616805 cost=20.789660
+ROUND 69/800 accuracy=0.265856 test_loss=2.539921 cost=21.789866
+ROUND 70/800 accuracy=0.259540 test_loss=2.532725 cost=21.590623
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 71/800 accuracy=0.255086 test_loss=2.604371 cost=21.722631
+ROUND 72/800 accuracy=0.267252 test_loss=2.549889 cost=21.513505
+ROUND 73/800 accuracy=0.262066 test_loss=2.604242 cost=20.953093
+ROUND 74/800 accuracy=0.267451 test_loss=2.481294 cost=22.736044
+ROUND 75/800 accuracy=0.267917 test_loss=2.581649 cost=22.906324
+ROUND 76/800 accuracy=0.255418 test_loss=2.493535 cost=19.445174
+ROUND 77/800 accuracy=0.248571 test_loss=2.497770 cost=21.612849
+ROUND 78/800 accuracy=0.266055 test_loss=2.560168 cost=23.887072
+ROUND 79/800 accuracy=0.250897 test_loss=2.421805 cost=21.589581
+ROUND 80/800 accuracy=0.266454 test_loss=2.575971 cost=20.384416
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 81/800 accuracy=0.286465 test_loss=2.292604 cost=23.158177
+ROUND 82/800 accuracy=0.274299 test_loss=2.359965 cost=21.443036
+ROUND 83/800 accuracy=0.269180 test_loss=2.587893 cost=21.669159
+ROUND 84/800 accuracy=0.273434 test_loss=2.542306 cost=20.751945
+ROUND 85/800 accuracy=0.270310 test_loss=2.514987 cost=23.582124
+ROUND 86/800 accuracy=0.287329 test_loss=2.476456 cost=21.662601
+ROUND 87/800 accuracy=0.273368 test_loss=2.435852 cost=21.277410
+ROUND 88/800 accuracy=0.244715 test_loss=2.706277 cost=21.476474
+ROUND 89/800 accuracy=0.277024 test_loss=2.503534 cost=22.028046
+ROUND 90/800 accuracy=0.257479 test_loss=2.566376 cost=21.261365
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 91/800 accuracy=0.269844 test_loss=2.433737 cost=23.499311
+ROUND 92/800 accuracy=0.260072 test_loss=2.485092 cost=22.197571
+ROUND 93/800 accuracy=0.272105 test_loss=2.451327 cost=19.628174
+ROUND 94/800 accuracy=0.268116 test_loss=2.417271 cost=23.166729
+ROUND 95/800 accuracy=0.278354 test_loss=2.485967 cost=21.927283
+ROUND 96/800 accuracy=0.280215 test_loss=2.560870 cost=21.471335
+ROUND 97/800 accuracy=0.293777 test_loss=2.612072 cost=19.761315
+ROUND 98/800 accuracy=0.281080 test_loss=2.660062 cost=21.112826
+ROUND 99/800 accuracy=0.294309 test_loss=2.417910 cost=22.117596
+ROUND 100/800 accuracy=0.289124 test_loss=2.419530 cost=20.682518
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 101/800 accuracy=0.282542 test_loss=2.657545 cost=20.923267
+ROUND 102/800 accuracy=0.280614 test_loss=2.534874 cost=20.855079
+ROUND 103/800 accuracy=0.289390 test_loss=2.480904 cost=21.991858
+ROUND 104/800 accuracy=0.289922 test_loss=2.477418 cost=22.598807
+ROUND 105/800 accuracy=0.289390 test_loss=2.399349 cost=20.504925
+ROUND 106/800 accuracy=0.266919 test_loss=2.483613 cost=21.079496
+ROUND 107/800 accuracy=0.269778 test_loss=2.587822 cost=21.575709
+ROUND 108/800 accuracy=0.281611 test_loss=2.625262 cost=20.145374
+ROUND 109/800 accuracy=0.288193 test_loss=2.372021 cost=22.178758
+ROUND 110/800 accuracy=0.285999 test_loss=2.280082 cost=21.588430
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 111/800 accuracy=0.298298 test_loss=2.453392 cost=20.765708
+ROUND 112/800 accuracy=0.281479 test_loss=2.544011 cost=21.546170
+ROUND 113/800 accuracy=0.284603 test_loss=2.506233 cost=21.252524
+ROUND 114/800 accuracy=0.260471 test_loss=2.815104 cost=21.581315
+ROUND 115/800 accuracy=0.302087 test_loss=2.438262 cost=20.727814
+ROUND 116/800 accuracy=0.292448 test_loss=2.630059 cost=21.086611
+ROUND 117/800 accuracy=0.280082 test_loss=2.456801 cost=21.647598
+ROUND 118/800 accuracy=0.291783 test_loss=2.439332 cost=22.492725
+ROUND 119/800 accuracy=0.284005 test_loss=2.510088 cost=21.083574
+ROUND 120/800 accuracy=0.276891 test_loss=2.454374 cost=22.116842
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 121/800 accuracy=0.297234 test_loss=2.535150 cost=21.038745
+ROUND 122/800 accuracy=0.296703 test_loss=2.646162 cost=21.743797
+ROUND 123/800 accuracy=0.240859 test_loss=2.843793 cost=22.564633
+ROUND 124/800 accuracy=0.279484 test_loss=2.722549 cost=19.904248
+ROUND 125/800 accuracy=0.296836 test_loss=2.328402 cost=22.967000
+ROUND 126/800 accuracy=0.275429 test_loss=2.498575 cost=20.819468
+ROUND 127/800 accuracy=0.267518 test_loss=2.651378 cost=20.723646
+ROUND 128/800 accuracy=0.295306 test_loss=2.475888 cost=21.145491
+ROUND 129/800 accuracy=0.306475 test_loss=2.339167 cost=19.371937
+ROUND 130/800 accuracy=0.292714 test_loss=2.604822 cost=20.296751
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 131/800 accuracy=0.285667 test_loss=2.410459 cost=21.504288
+ROUND 132/800 accuracy=0.296570 test_loss=2.505311 cost=21.745126
+ROUND 133/800 accuracy=0.289257 test_loss=2.439937 cost=21.905721
+ROUND 134/800 accuracy=0.293977 test_loss=2.572846 cost=21.858520
+ROUND 135/800 accuracy=0.289922 test_loss=2.461605 cost=23.298540
+ROUND 136/800 accuracy=0.296636 test_loss=2.570660 cost=20.170061
+ROUND 137/800 accuracy=0.308137 test_loss=2.508286 cost=21.716917
+ROUND 138/800 accuracy=0.317511 test_loss=2.398682 cost=21.273312
+ROUND 139/800 accuracy=0.283340 test_loss=2.497675 cost=22.052356
+ROUND 140/800 accuracy=0.297633 test_loss=2.392937 cost=20.072623
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 141/800 accuracy=0.298165 test_loss=2.467552 cost=22.253971
+ROUND 142/800 accuracy=0.304082 test_loss=2.511102 cost=21.320136
+ROUND 143/800 accuracy=0.293977 test_loss=2.555400 cost=21.246254
+ROUND 144/800 accuracy=0.312724 test_loss=2.464285 cost=21.671045
+ROUND 145/800 accuracy=0.300359 test_loss=2.690267 cost=21.707232
+ROUND 146/800 accuracy=0.303550 test_loss=2.381828 cost=19.751055
+ROUND 147/800 accuracy=0.310331 test_loss=2.361876 cost=21.957378
+ROUND 148/800 accuracy=0.307406 test_loss=2.391450 cost=20.412230
+ROUND 149/800 accuracy=0.301622 test_loss=2.474297 cost=19.945268
+ROUND 150/800 accuracy=0.299096 test_loss=2.492372 cost=21.020130
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 151/800 accuracy=0.304015 test_loss=2.551424 cost=21.933068
+ROUND 152/800 accuracy=0.302154 test_loss=2.575338 cost=20.289816
+ROUND 153/800 accuracy=0.307539 test_loss=2.328962 cost=21.373033
+ROUND 154/800 accuracy=0.313589 test_loss=2.517163 cost=22.099736
+ROUND 155/800 accuracy=0.290586 test_loss=2.512308 cost=22.154825
+ROUND 156/800 accuracy=0.302553 test_loss=2.342752 cost=21.335427
+ROUND 157/800 accuracy=0.309201 test_loss=2.479746 cost=21.618813
+ROUND 158/800 accuracy=0.312591 test_loss=2.361693 cost=23.771575
+ROUND 159/800 accuracy=0.301489 test_loss=2.568118 cost=23.445264
+ROUND 160/800 accuracy=0.306741 test_loss=2.388988 cost=20.856211
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 161/800 accuracy=0.319372 test_loss=2.460481 cost=21.954431
+ROUND 162/800 accuracy=0.308337 test_loss=2.501313 cost=21.102656
+ROUND 163/800 accuracy=0.311461 test_loss=2.486526 cost=20.896476
+ROUND 164/800 accuracy=0.317312 test_loss=2.476220 cost=22.062507
+ROUND 165/800 accuracy=0.300957 test_loss=2.460478 cost=19.951916
+ROUND 166/800 accuracy=0.309400 test_loss=2.439444 cost=20.304819
+ROUND 167/800 accuracy=0.310929 test_loss=2.603946 cost=20.376995
+ROUND 168/800 accuracy=0.320104 test_loss=2.353403 cost=21.684718
+ROUND 169/800 accuracy=0.271108 test_loss=2.528111 cost=22.174680
+ROUND 170/800 accuracy=0.283872 test_loss=2.709070 cost=21.697171
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 171/800 accuracy=0.297367 test_loss=2.599432 cost=20.512615
+ROUND 172/800 accuracy=0.309799 test_loss=2.343091 cost=22.837363
+ROUND 173/800 accuracy=0.325090 test_loss=2.562243 cost=20.322858
+ROUND 174/800 accuracy=0.323760 test_loss=2.459354 cost=20.248687
+ROUND 175/800 accuracy=0.300425 test_loss=2.709195 cost=21.881501
+ROUND 176/800 accuracy=0.320569 test_loss=2.398906 cost=21.155265
+ROUND 177/800 accuracy=0.311661 test_loss=2.438192 cost=21.681682
+ROUND 178/800 accuracy=0.288725 test_loss=2.582916 cost=21.298773
+ROUND 179/800 accuracy=0.315716 test_loss=2.378654 cost=20.678996
+ROUND 180/800 accuracy=0.306542 test_loss=2.465300 cost=20.245939
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 181/800 accuracy=0.319638 test_loss=2.497762 cost=20.464839
+ROUND 182/800 accuracy=0.311328 test_loss=2.368376 cost=20.810339
+ROUND 183/800 accuracy=0.313456 test_loss=2.554406 cost=22.538399
+ROUND 184/800 accuracy=0.316713 test_loss=2.491986 cost=19.619423
+ROUND 185/800 accuracy=0.308802 test_loss=2.630995 cost=21.535335
+ROUND 186/800 accuracy=0.322364 test_loss=2.535991 cost=21.487182
+ROUND 187/800 accuracy=0.318575 test_loss=2.503276 cost=20.388009
+ROUND 188/800 accuracy=0.298099 test_loss=2.494376 cost=21.554902
+ROUND 189/800 accuracy=0.316514 test_loss=2.457545 cost=21.808085
+ROUND 190/800 accuracy=0.323029 test_loss=2.546383 cost=19.818667
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 191/800 accuracy=0.334397 test_loss=2.437082 cost=20.317252
+ROUND 192/800 accuracy=0.322962 test_loss=2.635878 cost=20.081732
+ROUND 193/800 accuracy=0.323494 test_loss=2.414197 cost=23.137747
+ROUND 194/800 accuracy=0.318974 test_loss=2.319585 cost=20.821353
+ROUND 195/800 accuracy=0.329943 test_loss=2.470989 cost=19.574594
+ROUND 196/800 accuracy=0.328680 test_loss=2.584299 cost=20.024559
+ROUND 197/800 accuracy=0.326153 test_loss=2.312586 cost=20.224754
+ROUND 198/800 accuracy=0.295506 test_loss=2.543976 cost=21.230963
+ROUND 199/800 accuracy=0.320901 test_loss=2.445804 cost=19.577541
+ROUND 200/800 accuracy=0.300160 test_loss=2.668993 cost=21.271893
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 201/800 accuracy=0.314918 test_loss=2.598260 cost=19.287507
+ROUND 202/800 accuracy=0.323960 test_loss=2.537864 cost=20.071760
+ROUND 203/800 accuracy=0.330142 test_loss=2.424491 cost=20.272333
+ROUND 204/800 accuracy=0.333067 test_loss=2.396776 cost=21.642548
+ROUND 205/800 accuracy=0.325023 test_loss=2.551856 cost=19.098989
+ROUND 206/800 accuracy=0.290919 test_loss=2.655692 cost=20.926968
+ROUND 207/800 accuracy=0.311328 test_loss=2.646915 cost=20.460473
+ROUND 208/800 accuracy=0.313722 test_loss=2.446102 cost=19.999206
+ROUND 209/800 accuracy=0.329876 test_loss=2.460045 cost=18.875525
+ROUND 210/800 accuracy=0.325821 test_loss=2.532674 cost=20.752879
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 211/800 accuracy=0.328813 test_loss=2.624938 cost=20.722962
+ROUND 212/800 accuracy=0.312990 test_loss=2.421466 cost=20.881186
+ROUND 213/800 accuracy=0.329943 test_loss=2.570627 cost=21.236461
+ROUND 214/800 accuracy=0.336990 test_loss=2.506255 cost=21.603325
+ROUND 215/800 accuracy=0.322231 test_loss=2.443208 cost=21.838378
+ROUND 216/800 accuracy=0.333865 test_loss=2.235954 cost=21.809504
+ROUND 217/800 accuracy=0.335195 test_loss=2.385770 cost=22.845808
+ROUND 218/800 accuracy=0.331738 test_loss=2.479869 cost=21.305978
+ROUND 219/800 accuracy=0.323095 test_loss=2.701449 cost=20.867602
+ROUND 220/800 accuracy=0.331804 test_loss=2.615788 cost=20.430646
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 221/800 accuracy=0.336790 test_loss=2.526517 cost=19.068786
+ROUND 222/800 accuracy=0.345832 test_loss=2.314064 cost=21.952239
+ROUND 223/800 accuracy=0.338785 test_loss=2.463262 cost=19.486175
+ROUND 224/800 accuracy=0.319372 test_loss=2.484835 cost=20.817365
+ROUND 225/800 accuracy=0.327417 test_loss=2.471431 cost=21.524123
+ROUND 226/800 accuracy=0.325688 test_loss=2.460388 cost=22.153675
+ROUND 227/800 accuracy=0.303284 test_loss=2.501669 cost=20.278514
+ROUND 228/800 accuracy=0.341377 test_loss=2.304513 cost=20.247447
+ROUND 229/800 accuracy=0.333267 test_loss=2.290679 cost=21.990420
+ROUND 230/800 accuracy=0.331405 test_loss=2.495243 cost=20.347168
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 231/800 accuracy=0.340114 test_loss=2.479489 cost=20.872345
+ROUND 232/800 accuracy=0.339583 test_loss=2.621806 cost=20.877664
+ROUND 233/800 accuracy=0.347959 test_loss=2.371799 cost=21.581098
+ROUND 234/800 accuracy=0.345898 test_loss=2.656877 cost=21.514241
+ROUND 235/800 accuracy=0.332669 test_loss=2.501775 cost=19.897204
+ROUND 236/800 accuracy=0.343638 test_loss=2.493861 cost=20.224844
+ROUND 237/800 accuracy=0.316780 test_loss=2.689553 cost=20.493425
+ROUND 238/800 accuracy=0.335128 test_loss=2.572597 cost=18.910472
+ROUND 239/800 accuracy=0.343970 test_loss=2.447007 cost=20.746320
+ROUND 240/800 accuracy=0.345632 test_loss=2.481759 cost=20.292367
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 241/800 accuracy=0.330076 test_loss=2.636072 cost=21.322598
+ROUND 242/800 accuracy=0.323228 test_loss=2.498408 cost=20.603873
+ROUND 243/800 accuracy=0.328746 test_loss=2.584606 cost=20.461227
+ROUND 244/800 accuracy=0.339383 test_loss=2.451786 cost=21.491925
+ROUND 245/800 accuracy=0.347693 test_loss=2.542409 cost=20.884024
+ROUND 246/800 accuracy=0.351815 test_loss=2.382901 cost=22.242273
+ROUND 247/800 accuracy=0.321766 test_loss=2.617786 cost=20.880898
+ROUND 248/800 accuracy=0.323827 test_loss=2.436477 cost=20.510423
+ROUND 249/800 accuracy=0.335727 test_loss=2.645398 cost=19.954089
+ROUND 250/800 accuracy=0.333400 test_loss=2.323821 cost=21.551757
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 251/800 accuracy=0.338918 test_loss=2.283669 cost=20.971779
+ROUND 252/800 accuracy=0.303018 test_loss=2.673358 cost=21.155840
+ROUND 253/800 accuracy=0.316381 test_loss=2.587825 cost=21.984348
+ROUND 254/800 accuracy=0.333400 test_loss=2.465866 cost=22.251491
+ROUND 255/800 accuracy=0.334995 test_loss=2.612866 cost=20.398735
+ROUND 256/800 accuracy=0.346031 test_loss=2.491611 cost=18.888911
+ROUND 257/800 accuracy=0.352147 test_loss=2.455947 cost=23.900816
+ROUND 258/800 accuracy=0.337455 test_loss=2.514354 cost=20.374138
+ROUND 259/800 accuracy=0.355205 test_loss=2.455504 cost=19.759301
+ROUND 260/800 accuracy=0.339383 test_loss=2.535276 cost=20.267392
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 261/800 accuracy=0.338452 test_loss=2.449377 cost=22.288432
+ROUND 262/800 accuracy=0.350286 test_loss=2.499478 cost=19.983430
+ROUND 263/800 accuracy=0.283539 test_loss=3.051179 cost=21.700495
+ROUND 264/800 accuracy=0.312392 test_loss=2.590745 cost=21.324502
+ROUND 265/800 accuracy=0.341776 test_loss=2.643015 cost=20.855725
+ROUND 266/800 accuracy=0.344303 test_loss=2.579288 cost=20.655529
+ROUND 267/800 accuracy=0.326552 test_loss=2.436967 cost=20.745566
+ROUND 268/800 accuracy=0.347028 test_loss=2.365375 cost=21.502939
+ROUND 269/800 accuracy=0.349621 test_loss=2.493265 cost=19.815145
+ROUND 270/800 accuracy=0.357067 test_loss=2.463410 cost=20.790287
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 271/800 accuracy=0.338851 test_loss=2.573257 cost=21.672177
+ROUND 272/800 accuracy=0.342907 test_loss=2.474524 cost=20.057224
+ROUND 273/800 accuracy=0.340048 test_loss=2.524133 cost=20.873010
+ROUND 274/800 accuracy=0.340779 test_loss=2.353320 cost=24.189431
+ROUND 275/800 accuracy=0.329345 test_loss=2.356467 cost=20.192844
+ROUND 276/800 accuracy=0.349688 test_loss=2.389879 cost=19.114747
+ROUND 277/800 accuracy=0.348690 test_loss=2.521327 cost=20.699119
+ROUND 278/800 accuracy=0.332270 test_loss=2.725749 cost=20.863326
+ROUND 279/800 accuracy=0.352081 test_loss=2.486650 cost=20.227880
+ROUND 280/800 accuracy=0.331671 test_loss=2.438884 cost=21.831442
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 281/800 accuracy=0.349621 test_loss=2.449535 cost=19.990078
+ROUND 282/800 accuracy=0.352879 test_loss=2.478727 cost=20.919636
+ROUND 283/800 accuracy=0.354142 test_loss=2.480321 cost=23.093671
+ROUND 284/800 accuracy=0.331007 test_loss=2.499745 cost=20.088757
+ROUND 285/800 accuracy=0.356336 test_loss=2.470134 cost=20.622666
+ROUND 286/800 accuracy=0.360457 test_loss=2.372426 cost=20.581448
+ROUND 287/800 accuracy=0.357333 test_loss=2.224548 cost=24.461228
+ROUND 288/800 accuracy=0.337455 test_loss=2.343472 cost=22.036004
+ROUND 289/800 accuracy=0.356070 test_loss=2.571249 cost=19.663192
+ROUND 290/800 accuracy=0.349289 test_loss=2.506192 cost=20.605669
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 291/800 accuracy=0.347361 test_loss=2.448755 cost=21.149748
+ROUND 292/800 accuracy=0.342641 test_loss=2.395470 cost=21.109483
+ROUND 293/800 accuracy=0.344436 test_loss=2.485586 cost=22.141133
+ROUND 294/800 accuracy=0.355338 test_loss=2.429495 cost=20.807572
+ROUND 295/800 accuracy=0.358131 test_loss=2.502327 cost=21.216983
+ROUND 296/800 accuracy=0.348624 test_loss=2.519954 cost=21.574450
+ROUND 297/800 accuracy=0.346962 test_loss=2.692956 cost=21.241204
+ROUND 298/800 accuracy=0.310398 test_loss=2.617222 cost=22.131647
+ROUND 299/800 accuracy=0.357865 test_loss=2.310907 cost=20.257509
+ROUND 300/800 accuracy=0.353078 test_loss=2.519436 cost=19.780575
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 301/800 accuracy=0.335926 test_loss=2.587161 cost=20.127028
+ROUND 302/800 accuracy=0.360457 test_loss=2.458922 cost=19.706782
+ROUND 303/800 accuracy=0.353477 test_loss=2.517154 cost=19.601653
+ROUND 304/800 accuracy=0.354275 test_loss=2.463700 cost=20.380875
+ROUND 305/800 accuracy=0.351682 test_loss=2.302554 cost=22.243603
+ROUND 306/800 accuracy=0.358463 test_loss=2.536917 cost=22.525659
+ROUND 307/800 accuracy=0.332403 test_loss=2.425267 cost=20.599596
+ROUND 308/800 accuracy=0.363648 test_loss=2.443748 cost=19.237538
+ROUND 309/800 accuracy=0.343837 test_loss=2.592955 cost=21.972183
+ROUND 310/800 accuracy=0.344170 test_loss=2.359550 cost=21.444059
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 311/800 accuracy=0.340247 test_loss=2.477272 cost=19.121682
+ROUND 312/800 accuracy=0.356668 test_loss=2.222191 cost=22.806009
+ROUND 313/800 accuracy=0.352746 test_loss=2.561216 cost=20.658566
+ROUND 314/800 accuracy=0.365178 test_loss=2.402811 cost=19.921980
+ROUND 315/800 accuracy=0.352746 test_loss=2.503349 cost=19.521499
+ROUND 316/800 accuracy=0.356535 test_loss=2.457377 cost=19.133738
+ROUND 317/800 accuracy=0.365244 test_loss=2.385722 cost=19.396516
+ROUND 318/800 accuracy=0.352879 test_loss=2.485415 cost=20.832169
+ROUND 319/800 accuracy=0.340646 test_loss=2.533899 cost=22.004094
+ROUND 320/800 accuracy=0.350485 test_loss=2.458696 cost=19.281702
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 321/800 accuracy=0.363383 test_loss=2.510045 cost=19.327664
+ROUND 322/800 accuracy=0.360391 test_loss=2.505244 cost=20.144780
+ROUND 323/800 accuracy=0.355139 test_loss=2.634924 cost=19.847433
+ROUND 324/800 accuracy=0.364513 test_loss=2.502285 cost=19.753695
+ROUND 325/800 accuracy=0.350419 test_loss=2.560953 cost=21.643967
+ROUND 326/800 accuracy=0.365377 test_loss=2.489895 cost=21.406919
+ROUND 327/800 accuracy=0.363316 test_loss=2.437422 cost=20.640328
+ROUND 328/800 accuracy=0.356336 test_loss=2.543744 cost=20.185333
+ROUND 329/800 accuracy=0.372557 test_loss=2.497070 cost=21.510054
+ROUND 330/800 accuracy=0.365842 test_loss=2.486317 cost=20.527599
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 331/800 accuracy=0.342042 test_loss=2.383689 cost=22.952266
+ROUND 332/800 accuracy=0.349422 test_loss=2.635663 cost=20.604339
+ROUND 333/800 accuracy=0.367837 test_loss=2.274221 cost=22.694322
+ROUND 334/800 accuracy=0.370230 test_loss=2.412859 cost=19.171722
+ROUND 335/800 accuracy=0.364247 test_loss=2.481682 cost=19.843821
+ROUND 336/800 accuracy=0.366640 test_loss=2.603880 cost=19.819888
+ROUND 337/800 accuracy=0.352347 test_loss=2.343693 cost=24.860955
+ROUND 338/800 accuracy=0.374219 test_loss=2.274359 cost=20.093967
+ROUND 339/800 accuracy=0.371626 test_loss=2.449841 cost=20.732161
+ROUND 340/800 accuracy=0.370961 test_loss=2.301285 cost=20.039076
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 341/800 accuracy=0.365443 test_loss=2.387934 cost=19.656921
+ROUND 342/800 accuracy=0.376147 test_loss=2.514790 cost=19.812288
+ROUND 343/800 accuracy=0.360258 test_loss=2.562950 cost=19.271443
+ROUND 344/800 accuracy=0.347826 test_loss=2.576667 cost=20.095495
+ROUND 345/800 accuracy=0.368900 test_loss=2.363366 cost=21.634085
+ROUND 346/800 accuracy=0.374817 test_loss=2.399437 cost=22.449584
+ROUND 347/800 accuracy=0.370695 test_loss=2.459275 cost=18.554802
+ROUND 348/800 accuracy=0.350419 test_loss=2.493156 cost=21.031701
+ROUND 349/800 accuracy=0.374152 test_loss=2.579000 cost=21.406632
+ROUND 350/800 accuracy=0.356269 test_loss=2.448519 cost=21.148131
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 351/800 accuracy=0.364180 test_loss=2.538887 cost=20.106886
+ROUND 352/800 accuracy=0.369898 test_loss=2.583118 cost=19.524913
+ROUND 353/800 accuracy=0.370363 test_loss=2.356401 cost=22.494126
+ROUND 354/800 accuracy=0.379537 test_loss=2.501428 cost=18.641316
+ROUND 355/800 accuracy=0.383859 test_loss=2.318863 cost=21.484504
+ROUND 356/800 accuracy=0.371959 test_loss=2.470878 cost=19.241904
+ROUND 357/800 accuracy=0.373687 test_loss=2.576870 cost=20.361685
+ROUND 358/800 accuracy=0.375814 test_loss=2.500466 cost=19.553212
+ROUND 359/800 accuracy=0.374019 test_loss=2.372665 cost=20.008495
+ROUND 360/800 accuracy=0.381066 test_loss=2.307605 cost=18.188692
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 361/800 accuracy=0.378341 test_loss=2.244359 cost=20.052749
+ROUND 362/800 accuracy=0.377343 test_loss=2.467696 cost=19.712854
+ROUND 363/800 accuracy=0.374019 test_loss=2.507641 cost=21.582895
+ROUND 364/800 accuracy=0.385587 test_loss=2.422342 cost=20.592552
+ROUND 365/800 accuracy=0.365310 test_loss=2.535841 cost=20.532918
+ROUND 366/800 accuracy=0.378673 test_loss=2.450531 cost=20.224358
+ROUND 367/800 accuracy=0.354408 test_loss=2.600245 cost=21.079279
+ROUND 368/800 accuracy=0.371227 test_loss=2.455813 cost=21.086017
+ROUND 369/800 accuracy=0.365510 test_loss=2.268399 cost=20.530923
+ROUND 370/800 accuracy=0.357532 test_loss=2.470758 cost=21.747766
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 371/800 accuracy=0.339649 test_loss=2.384062 cost=22.014066
+ROUND 372/800 accuracy=0.388712 test_loss=2.278980 cost=23.272773
+ROUND 373/800 accuracy=0.384257 test_loss=2.390812 cost=20.518381
+ROUND 374/800 accuracy=0.368634 test_loss=2.579668 cost=20.324744
+ROUND 375/800 accuracy=0.379404 test_loss=2.376754 cost=19.954646
+ROUND 376/800 accuracy=0.367105 test_loss=2.534802 cost=19.990168
+ROUND 377/800 accuracy=0.381864 test_loss=2.451306 cost=20.979648
+ROUND 378/800 accuracy=0.352879 test_loss=2.517477 cost=20.832169
+ROUND 379/800 accuracy=0.372623 test_loss=2.631441 cost=21.246989
+ROUND 380/800 accuracy=0.371626 test_loss=2.426035 cost=19.682561
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 381/800 accuracy=0.375150 test_loss=2.525476 cost=20.084660
+ROUND 382/800 accuracy=0.378740 test_loss=2.327076 cost=21.273294
+ROUND 383/800 accuracy=0.386385 test_loss=2.399250 cost=18.135508
+ROUND 384/800 accuracy=0.384989 test_loss=2.372927 cost=21.123335
+ROUND 385/800 accuracy=0.380468 test_loss=2.571432 cost=20.031475
+ROUND 386/800 accuracy=0.379936 test_loss=2.375374 cost=19.949327
+ROUND 387/800 accuracy=0.375416 test_loss=2.297778 cost=20.169467
+ROUND 388/800 accuracy=0.360457 test_loss=2.553892 cost=20.056648
+ROUND 389/800 accuracy=0.377476 test_loss=2.387799 cost=19.099258
+ROUND 390/800 accuracy=0.382595 test_loss=2.312479 cost=20.010202
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 391/800 accuracy=0.374684 test_loss=2.512050 cost=20.001847
+ROUND 392/800 accuracy=0.372623 test_loss=2.515513 cost=20.022456
+ROUND 393/800 accuracy=0.352347 test_loss=2.445713 cost=22.324421
+ROUND 394/800 accuracy=0.385454 test_loss=2.333810 cost=19.981615
+ROUND 395/800 accuracy=0.386717 test_loss=2.295652 cost=20.056450
+ROUND 396/800 accuracy=0.372956 test_loss=2.484432 cost=20.806332
+ROUND 397/800 accuracy=0.382861 test_loss=2.478958 cost=20.357409
+ROUND 398/800 accuracy=0.366972 test_loss=2.524623 cost=22.090697
+ROUND 399/800 accuracy=0.349821 test_loss=2.776107 cost=20.425417
+ROUND 400/800 accuracy=0.378939 test_loss=2.394251 cost=22.233432
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 401/800 accuracy=0.384989 test_loss=2.445083 cost=19.024135
+ROUND 402/800 accuracy=0.384922 test_loss=2.447262 cost=20.249333
+ROUND 403/800 accuracy=0.367039 test_loss=2.490181 cost=20.865499
+ROUND 404/800 accuracy=0.383991 test_loss=2.436177 cost=18.946641
+ROUND 405/800 accuracy=0.367903 test_loss=2.420419 cost=20.681923
+ROUND 406/800 accuracy=0.381598 test_loss=2.357768 cost=20.807374
+ROUND 407/800 accuracy=0.376679 test_loss=2.334833 cost=19.632036
+ROUND 408/800 accuracy=0.374352 test_loss=2.692226 cost=21.841971
+ROUND 409/800 accuracy=0.354873 test_loss=2.704159 cost=20.025025
+ROUND 410/800 accuracy=0.358795 test_loss=2.400904 cost=20.598068
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 411/800 accuracy=0.375615 test_loss=2.398460 cost=19.905073
+ROUND 412/800 accuracy=0.311062 test_loss=2.752794 cost=22.387399
+ROUND 413/800 accuracy=0.380335 test_loss=2.471182 cost=19.333072
+ROUND 414/800 accuracy=0.377609 test_loss=2.355513 cost=20.409929
+ROUND 415/800 accuracy=0.393964 test_loss=2.302151 cost=20.071453
+ROUND 416/800 accuracy=0.383991 test_loss=2.360501 cost=21.483174
+ROUND 417/800 accuracy=0.395293 test_loss=2.385891 cost=21.282690
+ROUND 418/800 accuracy=0.393698 test_loss=2.385705 cost=20.686379
+ROUND 419/800 accuracy=0.387648 test_loss=2.471502 cost=22.058876
+ROUND 420/800 accuracy=0.387183 test_loss=2.559939 cost=20.401663
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 421/800 accuracy=0.379404 test_loss=2.611875 cost=20.129579
+ROUND 422/800 accuracy=0.363848 test_loss=2.494101 cost=20.372610
+ROUND 423/800 accuracy=0.382861 test_loss=2.519455 cost=19.832609
+ROUND 424/800 accuracy=0.379005 test_loss=2.520438 cost=20.308501
+ROUND 425/800 accuracy=0.389177 test_loss=2.319317 cost=23.530519
+ROUND 426/800 accuracy=0.380003 test_loss=2.446521 cost=20.123596
+ROUND 427/800 accuracy=0.387648 test_loss=2.371438 cost=20.571943
+ROUND 428/800 accuracy=0.380667 test_loss=2.543854 cost=21.603881
+ROUND 429/800 accuracy=0.399216 test_loss=2.351922 cost=20.281334
+ROUND 430/800 accuracy=0.394362 test_loss=2.251961 cost=19.630131
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 431/800 accuracy=0.377875 test_loss=2.631439 cost=19.270203
+ROUND 432/800 accuracy=0.388446 test_loss=2.526945 cost=19.601832
+ROUND 433/800 accuracy=0.393698 test_loss=2.351478 cost=19.374379
+ROUND 434/800 accuracy=0.400479 test_loss=2.401404 cost=19.743902
+ROUND 435/800 accuracy=0.371626 test_loss=2.430754 cost=22.568961
+ROUND 436/800 accuracy=0.385587 test_loss=2.635360 cost=21.729619
+ROUND 437/800 accuracy=0.367504 test_loss=2.507859 cost=21.210712
+ROUND 438/800 accuracy=0.390374 test_loss=2.359388 cost=21.769219
+ROUND 439/800 accuracy=0.382595 test_loss=2.287301 cost=20.972335
+ROUND 440/800 accuracy=0.397288 test_loss=2.432953 cost=20.300613
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 441/800 accuracy=0.394362 test_loss=2.451595 cost=19.805064
+ROUND 442/800 accuracy=0.395958 test_loss=2.395842 cost=23.200309
+ROUND 443/800 accuracy=0.391969 test_loss=2.416662 cost=20.791131
+ROUND 444/800 accuracy=0.401742 test_loss=2.339126 cost=17.457138
+ROUND 445/800 accuracy=0.398218 test_loss=2.393684 cost=17.579839
+ROUND 446/800 accuracy=0.382994 test_loss=2.457922 cost=20.443546
+ROUND 447/800 accuracy=0.395958 test_loss=2.436863 cost=20.751242
+ROUND 448/800 accuracy=0.387116 test_loss=2.520627 cost=20.314861
+ROUND 449/800 accuracy=0.384324 test_loss=2.476558 cost=21.392383
+ROUND 450/800 accuracy=0.397088 test_loss=2.450941 cost=19.690341
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 451/800 accuracy=0.394628 test_loss=2.277539 cost=22.513872
+ROUND 452/800 accuracy=0.400146 test_loss=2.369651 cost=19.134960
+ROUND 453/800 accuracy=0.387980 test_loss=2.498073 cost=19.606486
+ROUND 454/800 accuracy=0.400213 test_loss=2.517849 cost=20.271361
+ROUND 455/800 accuracy=0.400479 test_loss=2.615033 cost=20.006302
+ROUND 456/800 accuracy=0.389709 test_loss=2.608945 cost=19.151867
+ROUND 457/800 accuracy=0.393033 test_loss=2.624432 cost=20.343160
+ROUND 458/800 accuracy=0.373155 test_loss=2.390835 cost=21.504071
+ROUND 459/800 accuracy=0.385122 test_loss=2.611578 cost=20.247339
+ROUND 460/800 accuracy=0.395759 test_loss=2.518797 cost=20.228437
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 461/800 accuracy=0.382064 test_loss=2.269343 cost=22.114720
+ROUND 462/800 accuracy=0.390041 test_loss=2.427357 cost=20.810410
+ROUND 463/800 accuracy=0.379936 test_loss=2.418406 cost=20.299194
+ROUND 464/800 accuracy=0.404467 test_loss=2.475780 cost=20.141347
+ROUND 465/800 accuracy=0.395559 test_loss=2.297112 cost=20.492831
+ROUND 466/800 accuracy=0.387581 test_loss=2.542530 cost=20.397674
+ROUND 467/800 accuracy=0.390839 test_loss=2.396713 cost=19.315499
+ROUND 468/800 accuracy=0.398551 test_loss=2.387168 cost=20.637848
+ROUND 469/800 accuracy=0.396357 test_loss=2.564976 cost=19.872587
+ROUND 470/800 accuracy=0.379604 test_loss=2.509101 cost=20.302518
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 471/800 accuracy=0.403537 test_loss=2.562582 cost=19.363455
+ROUND 472/800 accuracy=0.384590 test_loss=2.593515 cost=19.465457
+ROUND 473/800 accuracy=0.393232 test_loss=2.623756 cost=20.078766
+ROUND 474/800 accuracy=0.366906 test_loss=2.758923 cost=19.642296
+ROUND 475/800 accuracy=0.381731 test_loss=2.612730 cost=20.631111
+ROUND 476/800 accuracy=0.406927 test_loss=2.372757 cost=20.554083
+ROUND 477/800 accuracy=0.385919 test_loss=2.538380 cost=19.802028
+ROUND 478/800 accuracy=0.388113 test_loss=2.509799 cost=21.004623
+ROUND 479/800 accuracy=0.405997 test_loss=2.445640 cost=18.814057
+ROUND 480/800 accuracy=0.403803 test_loss=2.590398 cost=19.973062
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 481/800 accuracy=0.408523 test_loss=2.266656 cost=22.287461
+ROUND 482/800 accuracy=0.407193 test_loss=2.375940 cost=20.114090
+ROUND 483/800 accuracy=0.400878 test_loss=2.288603 cost=19.914847
+ROUND 484/800 accuracy=0.412711 test_loss=2.385600 cost=20.321311
+ROUND 485/800 accuracy=0.396091 test_loss=2.385556 cost=21.187246
+ROUND 486/800 accuracy=0.411514 test_loss=2.256287 cost=19.458611
+ROUND 487/800 accuracy=0.403603 test_loss=2.352960 cost=20.324923
+ROUND 488/800 accuracy=0.400412 test_loss=2.533887 cost=20.006967
+ROUND 489/800 accuracy=0.404933 test_loss=2.429431 cost=20.049227
+ROUND 490/800 accuracy=0.407127 test_loss=2.356242 cost=23.088622
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 491/800 accuracy=0.412578 test_loss=2.371678 cost=19.273041
+ROUND 492/800 accuracy=0.414639 test_loss=2.497271 cost=21.439099
+ROUND 493/800 accuracy=0.394296 test_loss=2.621973 cost=21.292662
+ROUND 494/800 accuracy=0.398085 test_loss=2.456550 cost=20.292635
+ROUND 495/800 accuracy=0.389044 test_loss=2.395385 cost=19.858249
+ROUND 496/800 accuracy=0.404667 test_loss=2.319031 cost=19.002286
+ROUND 497/800 accuracy=0.387249 test_loss=2.534905 cost=19.701265
+ROUND 498/800 accuracy=0.415304 test_loss=2.370677 cost=19.158317
+ROUND 499/800 accuracy=0.406395 test_loss=2.603026 cost=21.609001
+ROUND 500/800 accuracy=0.412844 test_loss=2.368009 cost=20.932248
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 501/800 accuracy=0.404268 test_loss=2.464544 cost=19.093742
+ROUND 502/800 accuracy=0.400745 test_loss=2.365446 cost=20.528443
+ROUND 503/800 accuracy=0.417431 test_loss=2.400070 cost=18.962110
+ROUND 504/800 accuracy=0.409055 test_loss=2.505140 cost=19.045876
+ROUND 505/800 accuracy=0.408656 test_loss=2.441576 cost=20.011998
+ROUND 506/800 accuracy=0.410318 test_loss=2.405607 cost=19.558044
+ROUND 507/800 accuracy=0.417365 test_loss=2.482701 cost=19.312642
+ROUND 508/800 accuracy=0.413442 test_loss=2.432404 cost=20.576399
+ROUND 509/800 accuracy=0.410384 test_loss=2.563459 cost=18.857646
+ROUND 510/800 accuracy=0.401409 test_loss=2.597679 cost=20.521795
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 511/800 accuracy=0.395027 test_loss=2.359640 cost=19.885883
+ROUND 512/800 accuracy=0.406861 test_loss=2.616611 cost=22.041681
+ROUND 513/800 accuracy=0.413509 test_loss=2.489229 cost=18.826400
+ROUND 514/800 accuracy=0.408523 test_loss=2.324130 cost=20.013327
+ROUND 515/800 accuracy=0.403470 test_loss=2.437598 cost=21.375853
+ROUND 516/800 accuracy=0.391437 test_loss=2.516672 cost=20.096716
+ROUND 517/800 accuracy=0.396822 test_loss=2.356875 cost=20.567667
+ROUND 518/800 accuracy=0.412977 test_loss=2.244489 cost=21.455719
+ROUND 519/800 accuracy=0.408390 test_loss=2.358458 cost=20.277057
+ROUND 520/800 accuracy=0.420556 test_loss=2.285320 cost=19.018331
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 521/800 accuracy=0.414905 test_loss=2.258681 cost=20.824173
+ROUND 522/800 accuracy=0.410384 test_loss=2.345959 cost=20.257113
+ROUND 523/800 accuracy=0.419426 test_loss=2.184452 cost=20.866433
+ROUND 524/800 accuracy=0.415969 test_loss=2.262792 cost=19.501536
+ROUND 525/800 accuracy=0.408390 test_loss=2.265052 cost=21.151724
+ROUND 526/800 accuracy=0.412113 test_loss=2.489265 cost=20.239828
+ROUND 527/800 accuracy=0.411116 test_loss=2.424466 cost=21.211933
+ROUND 528/800 accuracy=0.411780 test_loss=2.412503 cost=19.805819
+ROUND 529/800 accuracy=0.406063 test_loss=2.430705 cost=21.087525
+ROUND 530/800 accuracy=0.400811 test_loss=2.513675 cost=19.740578
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 531/800 accuracy=0.404401 test_loss=2.527417 cost=19.792145
+ROUND 532/800 accuracy=0.419692 test_loss=2.359209 cost=20.164040
+ROUND 533/800 accuracy=0.409055 test_loss=2.603780 cost=20.008009
+ROUND 534/800 accuracy=0.405731 test_loss=2.487569 cost=21.440716
+ROUND 535/800 accuracy=0.389775 test_loss=2.548742 cost=19.676003
+ROUND 536/800 accuracy=0.409520 test_loss=2.205870 cost=22.102555
+ROUND 537/800 accuracy=0.421021 test_loss=2.327143 cost=20.763011
+ROUND 538/800 accuracy=0.418030 test_loss=2.429070 cost=20.180660
+ROUND 539/800 accuracy=0.391637 test_loss=2.782142 cost=19.919788
+ROUND 540/800 accuracy=0.403470 test_loss=2.543679 cost=19.976386
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 541/800 accuracy=0.418096 test_loss=2.372359 cost=20.529862
+ROUND 542/800 accuracy=0.401476 test_loss=2.610702 cost=20.258730
+ROUND 543/800 accuracy=0.397819 test_loss=2.524052 cost=21.082494
+ROUND 544/800 accuracy=0.425409 test_loss=2.434986 cost=19.757000
+ROUND 545/800 accuracy=0.424611 test_loss=2.321186 cost=19.502578
+ROUND 546/800 accuracy=0.429996 test_loss=2.354213 cost=18.748995
+ROUND 547/800 accuracy=0.423016 test_loss=2.438532 cost=20.130800
+ROUND 548/800 accuracy=0.416368 test_loss=2.543843 cost=18.972747
+ROUND 549/800 accuracy=0.391504 test_loss=2.559714 cost=21.320584
+ROUND 550/800 accuracy=0.362984 test_loss=2.522228 cost=20.206319
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 551/800 accuracy=0.385521 test_loss=2.634057 cost=20.505750
+ROUND 552/800 accuracy=0.424744 test_loss=2.284741 cost=20.463382
+ROUND 553/800 accuracy=0.417963 test_loss=2.474031 cost=21.143458
+ROUND 554/800 accuracy=0.377942 test_loss=2.544840 cost=20.931405
+ROUND 555/800 accuracy=0.392368 test_loss=2.690893 cost=20.787142
+ROUND 556/800 accuracy=0.397554 test_loss=2.507830 cost=19.860620
+ROUND 557/800 accuracy=0.423481 test_loss=2.261975 cost=22.750146
+ROUND 558/800 accuracy=0.420689 test_loss=2.384307 cost=19.104468
+ROUND 559/800 accuracy=0.401343 test_loss=2.756738 cost=20.959793
+ROUND 560/800 accuracy=0.403670 test_loss=2.571371 cost=18.662392
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 561/800 accuracy=0.416235 test_loss=2.332131 cost=19.498877
+ROUND 562/800 accuracy=0.422683 test_loss=2.382133 cost=20.746391
+ROUND 563/800 accuracy=0.417963 test_loss=2.535106 cost=19.044258
+ROUND 564/800 accuracy=0.405465 test_loss=2.581041 cost=20.043909
+ROUND 565/800 accuracy=0.429198 test_loss=2.360948 cost=20.943640
+ROUND 566/800 accuracy=0.418628 test_loss=2.363127 cost=19.824810
+ROUND 567/800 accuracy=0.419492 test_loss=2.442324 cost=19.641235
+ROUND 568/800 accuracy=0.421885 test_loss=2.444274 cost=18.130368
+ROUND 569/800 accuracy=0.415902 test_loss=2.428757 cost=20.639267
+ROUND 570/800 accuracy=0.431990 test_loss=2.483407 cost=20.041051
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 571/800 accuracy=0.416434 test_loss=2.603459 cost=19.059549
+ROUND 572/800 accuracy=0.421221 test_loss=2.467655 cost=20.411150
+ROUND 573/800 accuracy=0.425143 test_loss=2.418076 cost=20.371926
+ROUND 574/800 accuracy=0.387316 test_loss=2.425161 cost=21.449934
+ROUND 575/800 accuracy=0.431924 test_loss=2.340595 cost=19.341983
+ROUND 576/800 accuracy=0.388313 test_loss=2.953444 cost=20.302895
+ROUND 577/800 accuracy=0.390108 test_loss=2.552500 cost=21.946812
+ROUND 578/800 accuracy=0.392501 test_loss=2.337322 cost=23.409812
+ROUND 579/800 accuracy=0.408523 test_loss=2.261904 cost=21.062927
+ROUND 580/800 accuracy=0.409852 test_loss=2.272348 cost=19.562698
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 581/800 accuracy=0.422683 test_loss=2.281671 cost=19.084524
+ROUND 582/800 accuracy=0.421752 test_loss=2.449234 cost=19.181298
+ROUND 583/800 accuracy=0.408988 test_loss=2.445774 cost=20.358541
+ROUND 584/800 accuracy=0.427935 test_loss=2.426014 cost=20.169071
+ROUND 585/800 accuracy=0.407060 test_loss=2.694905 cost=20.290353
+ROUND 586/800 accuracy=0.423414 test_loss=2.477370 cost=19.951878
+ROUND 587/800 accuracy=0.409387 test_loss=2.386508 cost=18.955085
+ROUND 588/800 accuracy=0.411448 test_loss=2.507803 cost=19.459276
+ROUND 589/800 accuracy=0.412844 test_loss=2.420313 cost=20.844782
+ROUND 590/800 accuracy=0.409454 test_loss=2.303680 cost=20.878687
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 591/800 accuracy=0.414307 test_loss=2.495086 cost=19.168289
+ROUND 592/800 accuracy=0.427337 test_loss=2.332673 cost=19.212921
+ROUND 593/800 accuracy=0.422151 test_loss=2.623547 cost=20.926642
+ROUND 594/800 accuracy=0.426340 test_loss=2.469072 cost=18.435693
+ROUND 595/800 accuracy=0.428400 test_loss=2.451639 cost=19.202284
+ROUND 596/800 accuracy=0.432522 test_loss=2.353721 cost=19.335999
+ROUND 597/800 accuracy=0.431990 test_loss=2.287226 cost=21.615451
+ROUND 598/800 accuracy=0.431924 test_loss=2.312004 cost=19.341983
+ROUND 599/800 accuracy=0.427204 test_loss=2.310185 cost=19.389184
+ROUND 600/800 accuracy=0.433320 test_loss=2.177304 cost=19.765355
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 601/800 accuracy=0.430328 test_loss=2.226415 cost=18.045938
+ROUND 602/800 accuracy=0.423414 test_loss=2.309930 cost=20.389211
+ROUND 603/800 accuracy=0.426738 test_loss=2.399506 cost=18.781571
+ROUND 604/800 accuracy=0.429331 test_loss=2.254282 cost=20.854843
+ROUND 605/800 accuracy=0.404999 test_loss=2.731795 cost=18.911495
+ROUND 606/800 accuracy=0.436844 test_loss=2.291913 cost=20.429854
+ROUND 607/800 accuracy=0.436644 test_loss=2.271032 cost=20.606782
+ROUND 608/800 accuracy=0.422351 test_loss=2.503510 cost=19.087848
+ROUND 609/800 accuracy=0.418628 test_loss=2.603780 cost=19.999744
+ROUND 610/800 accuracy=0.428932 test_loss=2.299874 cost=21.296166
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 611/800 accuracy=0.426406 test_loss=2.276143 cost=23.683028
+ROUND 612/800 accuracy=0.427470 test_loss=2.432016 cost=21.923058
+ROUND 613/800 accuracy=0.423215 test_loss=2.341228 cost=18.554406
+ROUND 614/800 accuracy=0.433785 test_loss=2.303040 cost=20.547902
+ROUND 615/800 accuracy=0.440699 test_loss=2.359554 cost=20.653695
+ROUND 616/800 accuracy=0.420090 test_loss=2.360429 cost=18.498185
+ROUND 617/800 accuracy=0.429996 test_loss=2.326759 cost=19.011395
+ROUND 618/800 accuracy=0.430461 test_loss=2.484551 cost=19.181675
+ROUND 619/800 accuracy=0.434118 test_loss=2.504134 cost=18.357911
+ROUND 620/800 accuracy=0.411847 test_loss=2.439268 cost=19.192887
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 621/800 accuracy=0.410384 test_loss=2.558030 cost=19.557380
+ROUND 622/800 accuracy=0.430528 test_loss=2.538090 cost=21.017810
+ROUND 623/800 accuracy=0.427004 test_loss=2.420448 cost=20.965578
+ROUND 624/800 accuracy=0.437176 test_loss=2.357119 cost=21.825996
+ROUND 625/800 accuracy=0.415503 test_loss=2.428697 cost=20.030990
+ROUND 626/800 accuracy=0.428533 test_loss=2.530278 cost=21.999888
+ROUND 627/800 accuracy=0.424478 test_loss=2.502062 cost=20.466041
+ROUND 628/800 accuracy=0.410650 test_loss=2.408353 cost=19.379787
+ROUND 629/800 accuracy=0.416766 test_loss=2.335379 cost=19.930892
+ROUND 630/800 accuracy=0.432788 test_loss=2.180715 cost=22.219740
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 631/800 accuracy=0.434317 test_loss=2.299061 cost=19.930316
+ROUND 632/800 accuracy=0.440766 test_loss=2.321838 cost=17.241830
+ROUND 633/800 accuracy=0.435248 test_loss=2.513437 cost=19.483676
+ROUND 634/800 accuracy=0.431525 test_loss=2.343371 cost=18.121438
+ROUND 635/800 accuracy=0.421752 test_loss=2.574874 cost=21.105565
+ROUND 636/800 accuracy=0.388246 test_loss=2.623536 cost=20.128626
+ROUND 637/800 accuracy=0.425276 test_loss=2.666245 cost=20.458063
+ROUND 638/800 accuracy=0.376812 test_loss=2.836929 cost=20.767773
+ROUND 639/800 accuracy=0.405531 test_loss=2.610888 cost=19.780844
+ROUND 640/800 accuracy=0.427004 test_loss=2.326132 cost=19.653578
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 641/800 accuracy=0.435314 test_loss=2.313123 cost=20.969944
+ROUND 642/800 accuracy=0.422949 test_loss=2.413556 cost=20.743731
+ROUND 643/800 accuracy=0.435381 test_loss=2.375819 cost=20.706880
+ROUND 644/800 accuracy=0.428932 test_loss=2.447037 cost=20.334032
+ROUND 645/800 accuracy=0.439237 test_loss=2.266371 cost=20.230987
+ROUND 646/800 accuracy=0.444023 test_loss=2.318771 cost=17.821522
+ROUND 647/800 accuracy=0.422417 test_loss=2.631672 cost=19.786917
+ROUND 648/800 accuracy=0.417764 test_loss=2.310551 cost=20.270786
+ROUND 649/800 accuracy=0.432323 test_loss=2.297722 cost=19.512927
+ROUND 650/800 accuracy=0.431592 test_loss=2.361392 cost=20.307440
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 651/800 accuracy=0.402872 test_loss=2.478419 cost=22.868769
+ROUND 652/800 accuracy=0.428733 test_loss=2.375129 cost=20.248560
+ROUND 653/800 accuracy=0.429863 test_loss=2.400599 cost=19.275125
+ROUND 654/800 accuracy=0.436578 test_loss=2.338386 cost=20.432513
+ROUND 655/800 accuracy=0.423215 test_loss=2.291875 cost=21.703206
+ROUND 656/800 accuracy=0.442694 test_loss=2.311448 cost=19.409218
+ROUND 657/800 accuracy=0.425143 test_loss=2.472590 cost=19.234860
+ROUND 658/800 accuracy=0.433586 test_loss=2.491649 cost=19.500296
+ROUND 659/800 accuracy=0.445552 test_loss=2.455608 cost=19.030764
+ROUND 660/800 accuracy=0.424013 test_loss=2.601538 cost=20.208295
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 661/800 accuracy=0.408523 test_loss=2.352942 cost=21.850127
+ROUND 662/800 accuracy=0.423082 test_loss=2.434189 cost=19.780268
+ROUND 663/800 accuracy=0.400545 test_loss=2.461509 cost=20.880304
+ROUND 664/800 accuracy=0.438971 test_loss=2.291289 cost=20.408580
+ROUND 665/800 accuracy=0.437109 test_loss=2.412534 cost=18.940261
+ROUND 666/800 accuracy=0.401276 test_loss=2.502536 cost=20.173258
+ROUND 667/800 accuracy=0.431725 test_loss=2.463108 cost=19.956244
+ROUND 668/800 accuracy=0.437841 test_loss=2.478755 cost=18.845482
+ROUND 669/800 accuracy=0.428068 test_loss=2.406751 cost=20.255208
+ROUND 670/800 accuracy=0.445021 test_loss=2.362110 cost=20.960349
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 671/800 accuracy=0.432722 test_loss=2.495671 cost=19.508938
+ROUND 672/800 accuracy=0.447480 test_loss=2.243764 cost=21.198152
+ROUND 673/800 accuracy=0.421154 test_loss=2.363065 cost=18.837414
+ROUND 674/800 accuracy=0.442960 test_loss=2.458650 cost=19.931358
+ROUND 675/800 accuracy=0.443425 test_loss=2.540303 cost=18.702171
+ROUND 676/800 accuracy=0.433121 test_loss=2.321334 cost=20.729483
+ROUND 677/800 accuracy=0.438771 test_loss=2.391915 cost=20.235641
+ROUND 678/800 accuracy=0.435248 test_loss=2.428326 cost=19.746076
+ROUND 679/800 accuracy=0.437907 test_loss=2.336176 cost=19.369617
+ROUND 680/800 accuracy=0.441896 test_loss=2.424024 cost=19.767062
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 681/800 accuracy=0.447214 test_loss=2.438548 cost=18.839211
+ROUND 682/800 accuracy=0.447148 test_loss=2.384938 cost=19.539609
+ROUND 683/800 accuracy=0.447480 test_loss=2.385033 cost=19.536285
+ROUND 684/800 accuracy=0.437774 test_loss=2.412771 cost=20.420547
+ROUND 685/800 accuracy=0.440500 test_loss=2.326006 cost=19.781023
+ROUND 686/800 accuracy=0.456721 test_loss=2.365773 cost=17.169744
+ROUND 687/800 accuracy=0.456721 test_loss=2.362686 cost=20.056144
+ROUND 688/800 accuracy=0.447015 test_loss=2.372461 cost=20.678005
+ROUND 689/800 accuracy=0.447414 test_loss=2.460414 cost=20.236683
+ROUND 690/800 accuracy=0.424943 test_loss=2.405474 cost=20.111521
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 691/800 accuracy=0.444821 test_loss=2.474862 cost=18.250877
+ROUND 692/800 accuracy=0.443558 test_loss=2.303343 cost=20.362708
+ROUND 693/800 accuracy=0.452201 test_loss=2.349301 cost=19.751484
+ROUND 694/800 accuracy=0.450871 test_loss=2.409432 cost=20.726913
+ROUND 695/800 accuracy=0.453995 test_loss=2.360684 cost=18.071667
+ROUND 696/800 accuracy=0.435248 test_loss=2.447746 cost=20.270876
+ROUND 697/800 accuracy=0.433652 test_loss=2.562300 cost=20.111898
+ROUND 698/800 accuracy=0.449275 test_loss=2.440773 cost=19.430869
+ROUND 699/800 accuracy=0.413974 test_loss=2.838280 cost=19.696413
+ROUND 700/800 accuracy=0.418030 test_loss=2.627243 cost=19.305994
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 701/800 accuracy=0.434583 test_loss=2.720312 cost=19.577791
+ROUND 702/800 accuracy=0.440633 test_loss=2.410531 cost=19.254893
+ROUND 703/800 accuracy=0.438705 test_loss=2.359112 cost=23.734973
+ROUND 704/800 accuracy=0.428932 test_loss=2.493481 cost=19.459366
+ROUND 705/800 accuracy=0.446018 test_loss=2.453209 cost=21.300244
+ROUND 706/800 accuracy=0.418561 test_loss=2.372073 cost=20.437742
+ROUND 707/800 accuracy=0.442893 test_loss=2.458435 cost=20.019490
+ROUND 708/800 accuracy=0.459713 test_loss=2.304494 cost=19.588894
+ROUND 709/800 accuracy=0.433852 test_loss=2.459065 cost=20.722170
+ROUND 710/800 accuracy=0.426273 test_loss=2.747214 cost=19.660891
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 711/800 accuracy=0.461042 test_loss=2.284096 cost=20.887598
+ROUND 712/800 accuracy=0.460843 test_loss=2.235368 cost=20.277326
+ROUND 713/800 accuracy=0.450671 test_loss=2.253467 cost=19.154508
+ROUND 714/800 accuracy=0.455990 test_loss=2.282310 cost=20.500790
+ROUND 715/800 accuracy=0.451137 test_loss=2.281783 cost=18.974921
+ROUND 716/800 accuracy=0.457519 test_loss=2.277644 cost=21.447633
+ROUND 717/800 accuracy=0.447281 test_loss=2.398777 cost=19.450813
+ROUND 718/800 accuracy=0.455857 test_loss=2.427480 cost=19.102653
+ROUND 719/800 accuracy=0.430062 test_loss=2.576405 cost=18.923264
+ROUND 720/800 accuracy=0.458583 test_loss=2.204445 cost=20.212462
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 721/800 accuracy=0.447281 test_loss=2.287397 cost=18.751079
+ROUND 722/800 accuracy=0.448611 test_loss=2.177358 cost=21.186850
+ROUND 723/800 accuracy=0.453730 test_loss=2.217643 cost=18.249260
+ROUND 724/800 accuracy=0.449674 test_loss=2.220104 cost=21.438613
+ROUND 725/800 accuracy=0.458184 test_loss=2.269768 cost=19.779118
+ROUND 726/800 accuracy=0.461574 test_loss=2.305949 cost=19.307880
+ROUND 727/800 accuracy=0.441564 test_loss=2.627029 cost=21.169853
+ROUND 728/800 accuracy=0.443691 test_loss=2.406186 cost=19.661646
+ROUND 729/800 accuracy=0.451735 test_loss=2.376555 cost=21.155604
+ROUND 730/800 accuracy=0.437641 test_loss=2.433319 cost=18.934943
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 731/800 accuracy=0.461441 test_loss=2.244399 cost=20.358809
+ROUND 732/800 accuracy=0.441431 test_loss=2.319704 cost=20.121582
+ROUND 733/800 accuracy=0.454926 test_loss=2.375448 cost=19.374360
+ROUND 734/800 accuracy=0.450339 test_loss=2.373511 cost=19.420232
+ROUND 735/800 accuracy=0.456721 test_loss=2.463060 cost=20.231077
+ROUND 736/800 accuracy=0.459114 test_loss=2.358937 cost=18.545277
+ROUND 737/800 accuracy=0.447480 test_loss=2.452318 cost=20.323485
+ROUND 738/800 accuracy=0.449807 test_loss=2.446386 cost=18.988217
+ROUND 739/800 accuracy=0.457054 test_loss=2.324639 cost=21.364820
+ROUND 740/800 accuracy=0.426871 test_loss=2.489224 cost=19.829841
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 741/800 accuracy=0.458450 test_loss=2.359373 cost=18.551925
+ROUND 742/800 accuracy=0.456921 test_loss=2.388512 cost=19.441883
+ROUND 743/800 accuracy=0.444289 test_loss=2.482817 cost=19.743129
+ROUND 744/800 accuracy=0.454926 test_loss=2.292594 cost=18.499693
+ROUND 745/800 accuracy=0.447746 test_loss=2.399846 cost=20.233359
+ROUND 746/800 accuracy=0.461707 test_loss=2.369326 cost=20.181217
+ROUND 747/800 accuracy=0.452865 test_loss=2.566090 cost=20.269636
+ROUND 748/800 accuracy=0.455724 test_loss=2.345792 cost=18.841582
+ROUND 749/800 accuracy=0.464101 test_loss=2.302936 cost=18.670350
+ROUND 750/800 accuracy=0.462372 test_loss=2.312271 cost=18.600169
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 751/800 accuracy=0.440965 test_loss=2.648593 cost=20.213703
+ROUND 752/800 accuracy=0.460311 test_loss=2.291877 cost=19.233044
+ROUND 753/800 accuracy=0.466893 test_loss=2.328256 cost=19.604562
+ROUND 754/800 accuracy=0.460776 test_loss=2.364154 cost=20.627857
+ROUND 755/800 accuracy=0.451004 test_loss=2.383417 cost=18.888784
+ROUND 756/800 accuracy=0.459580 test_loss=2.379900 cost=19.590224
+ROUND 757/800 accuracy=0.443093 test_loss=2.605346 cost=19.930029
+ROUND 758/800 accuracy=0.444888 test_loss=2.636757 cost=19.387279
+ROUND 759/800 accuracy=0.456389 test_loss=2.474881 cost=19.534668
+ROUND 760/800 accuracy=0.443691 test_loss=2.478728 cost=20.098979
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 761/800 accuracy=0.440832 test_loss=2.586175 cost=19.515299
+ROUND 762/800 accuracy=0.433785 test_loss=2.447249 cost=21.247635
+ROUND 763/800 accuracy=0.429863 test_loss=2.765583 cost=19.537525
+ROUND 764/800 accuracy=0.439769 test_loss=2.405057 cost=19.963269
+ROUND 765/800 accuracy=0.452533 test_loss=2.335557 cost=21.497493
+ROUND 766/800 accuracy=0.446550 test_loss=2.404176 cost=19.895459
+ROUND 767/800 accuracy=0.455458 test_loss=2.441541 cost=18.319442
+ROUND 768/800 accuracy=0.466427 test_loss=2.249384 cost=19.696682
+ROUND 769/800 accuracy=0.465297 test_loss=2.208946 cost=19.008251
+ROUND 770/800 accuracy=0.459314 test_loss=2.310256 cost=18.805683
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 771/800 accuracy=0.422284 test_loss=2.411456 cost=20.575446
+ROUND 772/800 accuracy=0.453397 test_loss=2.314792 cost=20.001917
+ROUND 773/800 accuracy=0.460976 test_loss=2.335718 cost=19.663730
+ROUND 774/800 accuracy=0.440899 test_loss=2.502667 cost=20.214367
+ROUND 775/800 accuracy=0.436976 test_loss=2.700058 cost=19.029058
+ROUND 776/800 accuracy=0.432589 test_loss=2.562242 cost=19.247868
+ROUND 777/800 accuracy=0.433719 test_loss=2.461318 cost=19.761366
+ROUND 778/800 accuracy=0.445752 test_loss=2.316322 cost=22.877303
+ROUND 779/800 accuracy=0.461175 test_loss=2.349093 cost=20.798802
+ROUND 780/800 accuracy=0.459114 test_loss=2.307178 cost=19.245011
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 781/800 accuracy=0.455657 test_loss=2.362156 cost=19.367047
+ROUND 782/800 accuracy=0.430195 test_loss=2.465644 cost=18.222201
+ROUND 783/800 accuracy=0.428135 test_loss=2.535369 cost=20.691877
+ROUND 784/800 accuracy=0.455990 test_loss=2.481512 cost=18.838923
+ROUND 785/800 accuracy=0.459513 test_loss=2.492905 cost=19.940755
+ROUND 786/800 accuracy=0.455990 test_loss=2.340811 cost=21.200523
+ROUND 787/800 accuracy=0.450937 test_loss=2.340751 cost=19.239315
+ROUND 788/800 accuracy=0.452998 test_loss=2.522431 cost=18.431506
+ROUND 789/800 accuracy=0.453397 test_loss=2.446716 cost=19.214717
+ROUND 790/800 accuracy=0.456788 test_loss=2.438670 cost=17.693879
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+ROUND 791/800 accuracy=0.443824 test_loss=2.492644 cost=19.660316
+ROUND 792/800 accuracy=0.456322 test_loss=2.389107 cost=18.748133
+ROUND 793/800 accuracy=0.445021 test_loss=2.506682 cost=19.823283
+ROUND 794/800 accuracy=0.439569 test_loss=2.626747 cost=19.877797
+ROUND 795/800 accuracy=0.449940 test_loss=2.631089 cost=18.899421
+ROUND 796/800 accuracy=0.456721 test_loss=2.382223 cost=19.881210
+ROUND 797/800 accuracy=0.452267 test_loss=2.345399 cost=18.176419
+ROUND 798/800 accuracy=0.456189 test_loss=2.438164 cost=18.137195
+ROUND 799/800 accuracy=0.458516 test_loss=2.368012 cost=19.688327
+ROUND 800/800 accuracy=0.459779 test_loss=2.459698 cost=18.975963
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+
+Best accuracy.
+0.46689270043877146
+
+Average time cost per round.
+7.995330387421037
+File path: results/training/runs/Cifar10_resnet_Adap-CTA_paper_ablation_fixed13_0.h5
+
+Average time cost: 6419.96s.
+All done!

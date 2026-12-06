@@ -58,18 +58,9 @@ def main():
     assert reconstruction.shape == images.shape
     assert privacy_cost(0.0) == 1.0
     assert privacy_cost(1.0) < privacy_cost(0.0)
-    server = SimpleNamespace(
-        total_layer=2, min_decision=1, global_model=TinyClassifier(),
-        args=SimpleNamespace(num_clients=100, batch_size=64), rs_test_acc=[0.2],
-    )
-    client = SimpleNamespace(num_batches=1, target_acc=0.6)
-    total, privacy, energy, model_cost = exp.calculate_cost(server, 1, client, [2], 0)
-    # TinyClassifier has 8 weight and 2 bias parameters; one selected tensor gives ratio 2/10.
-    expected_ratio = 2 / 10
-    assert abs(privacy - privacy_cost(expected_ratio)) < 1e-12
-    assert abs(energy - (0.82 / 9.375 + 0.09 + expected_ratio * 0.09)) < 1e-12
-    assert abs(model_cost - 0.4) < 1e-12
-    assert abs(total - privacy - energy - model_cost) < 1e-12
+    server = SimpleNamespace(communication_coefficient=0.42)
+    cost = exp.stage_cost(server, 0.2, 0.8, 2)
+    assert abs(cost - (privacy_cost(0.2) + 0.42 * 1.2 + (1 / 2) ** 0.5)) < 1e-12
     print("adaptive protocol check passed")
 
 
