@@ -95,17 +95,17 @@
     {
       "algorithm": "Adap-CTA",
       "file": "Adap-CTA.pt",
-      "sha256": "238d747953201121a60c45cb9b54d8dd2b72b7e158fb4ffbe0a31471a58dfeb6",
-      "bytes": 134288384,
+      "sha256": "8a34ad1cd7204a41a227a388b6a6fc416c3448bde622adb3535085f69122a6b7",
+      "bytes": 134288847,
       "ready": true,
       "missing": [],
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
+      "source_sha256": "da7f1cf8b339ddd6b8b68ea0d83fa810f70caf7f64fca48833749b3bc7a89353",
       "controls": {
         "client_id": 2,
         "server_control_tensors": 62,
         "client_control_tensors": 62
       },
-      "lineage": "verified historical round-800 model"
+      "lineage": "December 2026 rerun; complete round-800 checkpoint and actual saved server/client controls"
     }
   ],
   "created": 1793991579.3171737,

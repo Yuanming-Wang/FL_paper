@@ -18,12 +18,17 @@ from flcore.attacks.gi_nas.bundle import build_victim_model, evaluate_reconstruc
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--allow-incomplete', action='store_true')
+    parser.add_argument('--results-root', type=Path, default=ROOT / 'results/attacks')
+    parser.add_argument('--methods', nargs='+', choices=['FedAvg', 'DPFedAvg', 'HEFedAvg',
+        'LDP-FL', 'AdapLDP-FL', 'SCAFFOLD', 'FedPVR', 'Adap-CTA'])
     args = parser.parse_args()
     torch.set_num_threads(2)
-    base = ROOT / 'results/attacks'
+    base = args.results_root.resolve()
     common = torch.load(base / 'common/reference.pt',
                         map_location='cpu', weights_only=False)
     methods = ['FedAvg', 'DPFedAvg', 'HEFedAvg', 'LDP-FL', 'AdapLDP-FL', 'SCAFFOLD', 'FedPVR', 'Adap-CTA']
+    if args.methods:
+        methods = args.methods
     attacks = ['geiping', 'gi_nas', 'hf_gradinv']
     checked, pending = [], []
     for method in methods:
@@ -111,7 +116,7 @@ def main():
                 artifact_sha256={name:hashlib.sha256((folder / name).read_bytes()).hexdigest()
                     for name in ('reconstructed.pt', 'original_grid.png', 'reconstructed_grid.png')}))
             print('PASS: raw tensors, pixels, protocol and scoring:', method, attack, flush=True)
-    complete = len(checked) == 24 and not pending
+    complete = len(checked) == 3 * len(methods) and not pending
     if not args.allow_incomplete:
         assert complete, pending
         for name in ('geiping', 'gi_nas', 'hf_gradinv'):

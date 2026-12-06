@@ -1,7 +1,8 @@
 {
   "source_root": "results/attacks",
-  "verification_sha256": "61307957cbc3b82a90e35f921c2b90601af94ec78043244ddc5313f62b74b94f",
-  "note": "All 24 runs use a common upload-probe protocol. Every panel displays the same three references, with reconstructions following each saved greedy batch-MSE assignment.",
+  "verification_sha256": "5c196c6abf32b1b5cf6c602a17a90b37892366d66af45c72d7beadd57e1fe4b5",
+  "adapcta_verification_sha256": null,
+  "note": "All 24 runs use a common upload-probe protocol and the same three reference images.",
   "display": "Unmodified PNG pixels, nearest-neighbor display; pairs follow saved MSE assignment.",
   "checked_image_pairs": 1536,
   "max_png_mse_difference": 6.935835404076052e-05,
@@ -203,29 +204,29 @@
     {
       "method": "Adap-CTA",
       "attack": "geiping",
-      "mse_mean": 0.13704518973827362,
-      "psnr_db_mean": 8.724443868761341,
-      "ssim_mean": 0.15165692183654755,
-      "recognition_rate": 0.46875,
-      "classifier_confidence_mean": 0.9487036466598511
+      "mse_mean": 0.13791412115097046,
+      "psnr_db_mean": 8.69251379738157,
+      "ssim_mean": 0.15185204474255443,
+      "recognition_rate": 0.421875,
+      "classifier_confidence_mean": 0.9013358354568481
     },
     {
       "method": "Adap-CTA",
       "attack": "gi_nas",
-      "mse_mean": 0.06616611778736115,
-      "psnr_db_mean": 12.10763700911651,
-      "ssim_mean": 0.2436287085292861,
-      "recognition_rate": 0.328125,
-      "classifier_confidence_mean": 0.9804387092590332
+      "mse_mean": 0.06108803674578667,
+      "psnr_db_mean": 12.512436785609632,
+      "ssim_mean": 0.29151969379745424,
+      "recognition_rate": 0.546875,
+      "classifier_confidence_mean": 0.8388251066207886
     },
     {
       "method": "Adap-CTA",
       "attack": "hf_gradinv",
-      "mse_mean": 0.14018936455249786,
-      "psnr_db_mean": 8.621083651397129,
-      "ssim_mean": 0.1498890575603582,
-      "recognition_rate": 0.125,
-      "classifier_confidence_mean": 0.8130569458007812
+      "mse_mean": 0.1481677144765854,
+      "psnr_db_mean": 8.38466605538239,
+      "ssim_mean": 0.14134443673538044,
+      "recognition_rate": 0.109375,
+      "classifier_confidence_mean": 0.8532976508140564
     }
   ],
   "sources": [
@@ -591,16 +592,16 @@
       "attack": "geiping",
       "directory": "results/attacks/reconstructions/Adap-CTA/geiping",
       "original_sha256": "87d61bd6b2fa892f20fa0661a5ee5972cf76c1609e3d7408d0da9dc505aff115",
-      "reconstruction_sha256": "606b6001db5a60530042673d5d3add1d7691f0cd2e3c4d70afc370a78e3e6bfb",
+      "reconstruction_sha256": "d54db64cf6e239e6976fdd6dcf0a532d5812249edfd6d096c192e32e0de4edbb",
       "reference_indices_zero_based": [
         29,
         24,
         41
       ],
       "reconstruction_indices_zero_based": [
-        18,
-        41,
-        31
+        54,
+        30,
+        32
       ]
     },
     {
@@ -608,16 +609,16 @@
       "attack": "gi_nas",
       "directory": "results/attacks/reconstructions/Adap-CTA/gi_nas",
       "original_sha256": "87d61bd6b2fa892f20fa0661a5ee5972cf76c1609e3d7408d0da9dc505aff115",
-      "reconstruction_sha256": "a99085cfaf82b55509b02500a810d3650abc4976114e6d2336e3a7a2f53c9a57",
+      "reconstruction_sha256": "498ade7b26ea68a8ce9f8aac81b0482bca5a96befc63ba4337484d81d5908131",
       "reference_indices_zero_based": [
         29,
         24,
         41
       ],
       "reconstruction_indices_zero_based": [
-        1,
+        43,
         62,
-        28
+        17
       ]
     },
     {
@@ -625,16 +626,16 @@
       "attack": "hf_gradinv",
       "directory": "results/attacks/reconstructions/Adap-CTA/hf_gradinv",
       "original_sha256": "87d61bd6b2fa892f20fa0661a5ee5972cf76c1609e3d7408d0da9dc505aff115",
-      "reconstruction_sha256": "c120f461f7b2aa8c91a98e199ebd101c9854641288658ad6613e99115dbc0e1b",
+      "reconstruction_sha256": "480a52c73ca9f8f9ae334dd0588f7db0e565e243a1fe32db1486ebfeb1792b59",
       "reference_indices_zero_based": [
         29,
         24,
         41
       ],
       "reconstruction_indices_zero_based": [
+        37,
         5,
-        31,
-        32
+        56
       ]
     }
   ]

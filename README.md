@@ -26,7 +26,7 @@
 
 - **Image accuracy.** At round 800, Adap-CTA ranks first in the 12 non-IID image settings and in two of the four IID settings against the eight archived baselines. The margin on CIFAR-100 / ResNet-18 at `d = 0.8` is 0.013 percentage points in this seed.
 - **Modeled cost.** On CIFAR-10 / ResNet-18 with `d = 0.2`, the 800-round cost is **9,915.75**, compared with **15,546.08** for FedAvg. Adap-CTA first reaches 60% accuracy at **round 515**, compared with **round 791** for SCAFFOLD. Across the four image settings at `d = 0.2`, Adap-CTA has the lowest cost in three. On CIFAR-10 / VGG, SCAFFOLD records 9,653.90 and Adap-CTA records 9,671.55.
-- **Archived privacy evaluation.** For the original observed-upload benchmark, Adap-CTA yields higher reconstruction MSE and lower PSNR and SSIM than FedAvg under **Geiping, GI-NAS, and HF-GradInv**. The published reconstructions use the original round-800 checkpoints.
+- **Gradient inversion evaluation.** The Adap-CTA reconstructions use the December 2026 round-800 checkpoint; the seven baseline panels retain their verified round-800 checkpoints. All panels use the same reference images and client-upload protocol.
 - **Theory accompanied by executable proofs.** The repository includes **54 Lean-checked theorems**, a pinned dependency lockfile, an axiom auditor, and the verification transcript.
 
 The December 2026 rerun covers 18 main-table settings and three correction-coverage ablations. All 21 runs use seed 0 and 800 rounds. Cost sums the accuracy-shortfall, privacy and energy terms. The percentage reductions above refer to the CIFAR-10 / ResNet-18 example. [21-run results](results/training/adapcta_20261206/training_results.tsv) · [Run settings, artifact directories and model checksums](results/training/adapcta_20261206/experiments.tsv) · [Round-800 global models](https://github.com/Yuanming-Wang/FL_paper/releases/tag/adapcta-20261206)
@@ -86,15 +86,17 @@ The three CIFAR-10 / ResNet-18 runs use `d = 0.2`, `A = 0.42` and the same parti
 
 ### Gradient inversion evaluation
 
-These **24 archived cases** use the original checkpoints for eight methods, three attacks and 64 matched reference images per case. They predate the December training rerun. The original training curves, code and provenance remain available in the [previous snapshot](https://github.com/Yuanming-Wang/FL_paper/tree/3777c86fc8f0b979aa433dff9bcc56e7b5fe67e3).
+These **24 cases** cover eight methods, three attacks and 64 matched reference images per case. The three Adap-CTA cases use the December 2026 retrained round-800 checkpoint and its actual selected-client upload. The 21 baseline cases retain their verified round-800 checkpoints.
 
 The following comparison uses **higher MSE** and **lower PSNR / SSIM** to indicate lower pixel reconstruction fidelity:
 
 | Attack | FedAvg MSE ↑ | Adap-CTA MSE ↑ | FedAvg PSNR ↓ | Adap-CTA PSNR ↓ | FedAvg SSIM ↓ | Adap-CTA SSIM ↓ |
 |---|---:|---:|---:|---:|---:|---:|
-| Geiping | 0.1243 | **0.1370** | 9.18 | **8.72** | 0.1549 | **0.1517** |
-| GI-NAS | 0.0632 | **0.0662** | 12.36 | **12.11** | 0.2605 | **0.2436** |
-| HF-GradInv | 0.1227 | **0.1402** | 9.22 | **8.62** | 0.1594 | **0.1499** |
+| Geiping | 0.1243 | **0.1379** | 9.18 | **8.69** | 0.1549 | **0.1519** |
+| GI-NAS | 0.0632 | 0.0611 | 12.36 | 12.51 | 0.2605 | 0.2915 |
+| HF-GradInv | 0.1227 | **0.1482** | 9.22 | **8.38** | 0.1594 | **0.1413** |
+
+Geiping and HF-GradInv reconstruct the new Adap-CTA upload less faithfully than the FedAvg upload by MSE, PSNR and SSIM. GI-NAS gives the opposite comparison: its Adap-CTA reconstruction has lower MSE and higher PSNR and SSIM. The table describes reconstruction fidelity under this protocol; it does not establish a universal privacy guarantee.
 
 <div align="center">
 <img src="results/attacks/figures/Attack_reconstructions.png" alt="Reconstruction results for eight federated methods under Geiping, GI-NAS, and HF-GradInv, with matched reference images." width="100%">
@@ -159,10 +161,10 @@ Training figures are written to `results/training/figures/paper/`. The attack fi
 The saved upload bundles include the victim model state and reference batch. Use a new output directory for fresh optimization:
 
 ```bash
-python safe_FL/scripts/run_privacy_benchmark.py --method Adap-CTA --captures results/attacks/captures --output-root results/attacks/reruns --geiping-control results/attacks/controls/geiping.json --ginas-control results/attacks/controls/gi_nas.json --hf-control results/attacks/controls/hf_gradinv.json --device 0
+python safe_FL/scripts/run_privacy_benchmark.py --method Adap-CTA --captures results/attacks/captures --output-root results/attacks/reruns --geiping-control results/attacks/controls/geiping.json --ginas-control results/attacks/controls/gi_nas.json --hf-control results/attacks/controls/hf_gradinv.json --hf-iterations 30000 --device 0
 ```
 
-This runs **Geiping: 4,800 iterations**, **GI-NAS: 5,000 search candidates and 30,000 optimization iterations**, and **HF-GradInv: the validated 3,000-iteration, four-stage schedule**. To evaluate another method, replace `Adap-CTA` with `FedAvg`, `DPFedAvg`, `HEFedAvg`, `LDP-FL`, `AdapLDP-FL`, `SCAFFOLD`, or `FedPVR`. Select a single attack with `--attacks geiping`, `--attacks gi_nas`, or `--attacks hf_gradinv`.
+This runs **Geiping: 4,800 iterations**, **GI-NAS: 5,000 search candidates and 30,000 optimization iterations**, and **HF-GradInv: the validated 30,000-iteration, four-stage schedule**. To evaluate another method, replace `Adap-CTA` with `FedAvg`, `DPFedAvg`, `HEFedAvg`, `LDP-FL`, `AdapLDP-FL`, `SCAFFOLD`, or `FedPVR`. Select a single attack with `--attacks geiping`, `--attacks gi_nas`, or `--attacks hf_gradinv`.
 
 ### Prepare the exact CIFAR-10 benchmark partition
 

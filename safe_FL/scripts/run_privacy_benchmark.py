@@ -20,7 +20,7 @@ def main():
     parser.add_argument('--geiping-control', type=Path, required=True)
     parser.add_argument('--ginas-control', type=Path, required=True)
     parser.add_argument('--hf-control', type=Path)
-    parser.add_argument('--hf-iterations', type=int, default=3000)
+    parser.add_argument('--hf-iterations', type=int, default=30000)
     parser.add_argument('--attacks', nargs='+', choices=('geiping', 'gi_nas', 'hf_gradinv'),
                         default=['geiping', 'gi_nas', 'hf_gradinv'])
     parser.add_argument('--device', default='0')

@@ -385,55 +385,55 @@
     {
       "method": "Adap-CTA",
       "attack": "geiping",
-      "bundle_sha256": "cb48d34a591aaa9484e681f243e708103743c36549b531d6b6b97ca0eac3e33e",
-      "report_sha256": "7ee41a2c022df5b67f207fae539a2523dcb1f84474c259c1781be3a3d50fb73e",
+      "bundle_sha256": "9c6a48a4f8f35f3975ad4f7f4177ceb1e6852151b7f00c973a4eb3019fb2b26b",
+      "report_sha256": "98afdba684f178616e7d2c7fa0c316b85e4aba8cad453bf08c2ac63a44e20aa2",
       "replay_errors": {
         "mse_mean": 0.0,
         "psnr_db_mean": 0.0,
-        "ssim_mean": 4.237517714500427e-07,
+        "ssim_mean": 2.3283064365386963e-09,
         "recognition_rate": 0.0,
-        "classifier_confidence_mean": 0.00035560131072998047
+        "classifier_confidence_mean": 3.8564205169677734e-05
       },
       "artifact_sha256": {
-        "reconstructed.pt": "18adbe341bee8fb95600508c9cc783bd0eadfe451fd25d2e0b743863b61b845a",
+        "reconstructed.pt": "c8c71cfd000a5079f5fa6eea7d8aaa3945ea9530f97d2007c463b8087d0cc1e3",
         "original_grid.png": "87d61bd6b2fa892f20fa0661a5ee5972cf76c1609e3d7408d0da9dc505aff115",
-        "reconstructed_grid.png": "606b6001db5a60530042673d5d3add1d7691f0cd2e3c4d70afc370a78e3e6bfb"
+        "reconstructed_grid.png": "d54db64cf6e239e6976fdd6dcf0a532d5812249edfd6d096c192e32e0de4edbb"
       }
     },
     {
       "method": "Adap-CTA",
       "attack": "gi_nas",
-      "bundle_sha256": "cb48d34a591aaa9484e681f243e708103743c36549b531d6b6b97ca0eac3e33e",
-      "report_sha256": "9e43b6072491179066518824da01ec8989a51f346ab1fd1fb26682bf018096df",
+      "bundle_sha256": "9c6a48a4f8f35f3975ad4f7f4177ceb1e6852151b7f00c973a4eb3019fb2b26b",
+      "report_sha256": "17aeaf9b453c240cc6d41d6b13523ee173c28e7afe1df66ed4c854759d7b6b84",
       "replay_errors": {
         "mse_mean": 0.0,
         "psnr_db_mean": 0.0,
-        "ssim_mean": 1.4120014384388924e-06,
+        "ssim_mean": 1.5133991837501526e-09,
         "recognition_rate": 0.0,
-        "classifier_confidence_mean": 0.00015401840209960938
+        "classifier_confidence_mean": 1.4781951904296875e-05
       },
       "artifact_sha256": {
-        "reconstructed.pt": "7a89588c32bcd77b1be32af0e69d465eb99f4946bf3a0ccfedc946712e06d1bf",
+        "reconstructed.pt": "4a09d91e6ea8b3ddb0a7ae72a01dd88d2f637280c887851a2ec8348e15faea7f",
         "original_grid.png": "87d61bd6b2fa892f20fa0661a5ee5972cf76c1609e3d7408d0da9dc505aff115",
-        "reconstructed_grid.png": "a99085cfaf82b55509b02500a810d3650abc4976114e6d2336e3a7a2f53c9a57"
+        "reconstructed_grid.png": "498ade7b26ea68a8ce9f8aac81b0482bca5a96befc63ba4337484d81d5908131"
       }
     },
     {
       "method": "Adap-CTA",
       "attack": "hf_gradinv",
-      "bundle_sha256": "cb48d34a591aaa9484e681f243e708103743c36549b531d6b6b97ca0eac3e33e",
-      "report_sha256": "ec54f8eccf5d93bb6b13e9c08208a7644696b1ba252f006145d6382b4173b71d",
+      "bundle_sha256": "9c6a48a4f8f35f3975ad4f7f4177ceb1e6852151b7f00c973a4eb3019fb2b26b",
+      "report_sha256": "d79de7caf89943a786bbf66c27a9881a6db82e354aad52a781efbe78bf03c254",
       "replay_errors": {
-        "mse_mean": 0.0,
+        "mse_mean": 1.4901161193847656e-08,
         "psnr_db_mean": 0.0,
-        "ssim_mean": 4.229368641972542e-07,
+        "ssim_mean": 8.149072527885437e-10,
         "recognition_rate": 0.0,
-        "classifier_confidence_mean": 0.0001946091651916504
+        "classifier_confidence_mean": 0.00017815828323364258
       },
       "artifact_sha256": {
-        "reconstructed.pt": "8daaa229fafd8b1779ec45f3641affcb60405be733bb300b0cbde0e3a9174b5b",
+        "reconstructed.pt": "c4b01efb8be10f8cf8e6e7f4a1b5750098e5134849eee1fee9bd3cb0b44dbb19",
         "original_grid.png": "87d61bd6b2fa892f20fa0661a5ee5972cf76c1609e3d7408d0da9dc505aff115",
-        "reconstructed_grid.png": "c120f461f7b2aa8c91a98e199ebd101c9854641288658ad6613e99115dbc0e1b"
+        "reconstructed_grid.png": "480a52c73ca9f8f9ae334dd0588f7db0e565e243a1fe32db1486ebfeb1792b59"
       }
     }
   ]

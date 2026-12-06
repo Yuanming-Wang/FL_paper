@@ -1,5 +1,6 @@
-"""Redraw the saved attack runs; run this file to regenerate and check the figure."""
+"""Redraw verified attack runs, optionally substituting new Adap-CTA results."""
 
+import argparse
 import csv
 import hashlib
 import json
@@ -36,6 +37,18 @@ def read_grid(path):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--adapcta-results', type=Path,
+                        help='Verified attack results root for a newly trained Adap-CTA model')
+    parser.add_argument('--output-dir', type=Path, default=OUTPUT)
+    args = parser.parse_args()
+    if args.adapcta_results:
+        args.adapcta_results = args.adapcta_results.resolve()
+        check = json.loads((args.adapcta_results / 'verification.json').read_text())
+        assert check['complete'] and check['checked_cases'] == 3
+        assert {(case['method'], case['attack']) for case in check['cases']} == {
+            ('Adap-CTA', attack) for attack in ATTACKS}
+        VERIFIED.update({(case['method'], case['attack']): case for case in check['cases']})
     baseline_original, _ = read_grid(SOURCE / "reconstructions/FedAvg/geiping/original_grid.png")
     common_originals = baseline_original[SAMPLES]
     plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"], "pdf.fonttype": 42})
@@ -56,7 +69,8 @@ def main():
         strips = []
         reference_hash = None
         for attack in ATTACKS:
-            folder = SOURCE / "reconstructions" / method / attack
+            root = args.adapcta_results if method == 'Adap-CTA' and args.adapcta_results else SOURCE
+            folder = root / "reconstructions" / method / attack
             samples = SAMPLES
             original, original_hash = read_grid(folder / "original_grid.png")
             reconstructed, reconstructed_hash = read_grid(folder / "reconstructed_grid.png")
@@ -83,7 +97,8 @@ def main():
                                 **{key: metrics[key] for key in ("mse_mean", "psnr_db_mean", "ssim_mean",
                                     "recognition_rate", "classifier_confidence_mean")}})
             sources.append({"method": method, "attack": attack,
-                            "directory": folder.relative_to(ROOT).as_posix(),
+                            "directory": (folder.relative_to(ROOT).as_posix()
+                                          if folder.is_relative_to(ROOT) else folder.as_posix()),
                             "original_sha256": original_hash, "reconstruction_sha256": reconstructed_hash,
                             "reference_indices_zero_based": samples,
                             "reconstruction_indices_zero_based": [assignment[i] for i in samples]})
@@ -101,21 +116,28 @@ def main():
             ax.set_axis_off()
     provenance = {"source_root": SOURCE.relative_to(ROOT).as_posix(),
                   "verification_sha256": hashlib.sha256((SOURCE / 'verification.json').read_bytes()).hexdigest(),
-                  "note": "All 24 runs use a common upload-probe protocol. Every panel displays the same three references, with reconstructions following each saved greedy batch-MSE assignment.",
+                  "adapcta_verification_sha256": (hashlib.sha256(
+                      (args.adapcta_results / 'verification.json').read_bytes()).hexdigest()
+                      if args.adapcta_results else None),
+                  "note": ("Seven baselines use archived checkpoints; Adap-CTA uses the newly trained complete checkpoint. "
+                           if args.adapcta_results else "") +
+                          "All 24 runs use a common upload-probe protocol and the same three reference images.",
                   "display": "Unmodified PNG pixels, nearest-neighbor display; pairs follow saved MSE assignment.",
                   "checked_image_pairs": 64 * len(sources), "max_png_mse_difference": max_mse_difference,
                   "reference_indices_zero_based": SAMPLES,
                   "metric_rows": metric_rows, "sources": sources}
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+    output = args.output_dir.resolve()
+    output.mkdir(parents=True, exist_ok=True)
     for suffix in ["pdf", "png"]:
-        fig.savefig(OUTPUT / f"Attack_reconstructions.{suffix}", dpi=300)
+        fig.savefig(output / f"Attack_reconstructions.{suffix}", dpi=300)
     plt.close(fig)
-    (SOURCE / 'figure_provenance.json').write_text(json.dumps(provenance, indent=2))
-    with (SOURCE / 'summary.csv').open('w', newline='', encoding='utf-8') as handle:
+    metadata = output if args.adapcta_results or output != OUTPUT.resolve() else SOURCE
+    (metadata / 'figure_provenance.json').write_text(json.dumps(provenance, indent=2))
+    with (metadata / 'summary.csv').open('w', newline='', encoding='utf-8') as handle:
         writer = csv.DictWriter(handle, fieldnames=list(metric_rows[0]))
         writer.writeheader()
         writer.writerows(metric_rows)
-    print(f"PASS: checked {64 * len(sources)} pairs across {len(sources)} runs; wrote {OUTPUT / 'Attack_reconstructions.pdf'}")
+    print(f"PASS: checked {64 * len(sources)} pairs across {len(sources)} runs; wrote {output / 'Attack_reconstructions.pdf'}")
     print("PASS: all eight method panels and all three attacks use identical original pixels and column order:", SAMPLES)
 
 

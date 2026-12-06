@@ -1,0 +1,23 @@
+{
+  "training_goal": "paper_Cifar10_resnet_d02",
+  "dataset": "CIFAR-10",
+  "model": "ResNet-18",
+  "partition": "Dirichlet d=0.2",
+  "seed": 0,
+  "round_completed": 800,
+  "client_id": 2,
+  "full_checkpoint_path_on_180out": "/home/mengchao/wym/adapcta_paper_20261205/results/training/checkpoints/paper_Cifar10_resnet_d02_latest.pt",
+  "full_checkpoint_bytes": 4564075097,
+  "full_checkpoint_sha256": "da7f1cf8b339ddd6b8b68ea0d83fa810f70caf7f64fca48833749b3bc7a89353",
+  "round_800_global_model_sha256": "a4b058263742c33c60edd4a9b515001587f79bf9254eabafe95183484494c191",
+  "global_state_dict_matches_full_checkpoint": true,
+  "packaged_attack_input_sha256": "8a34ad1cd7204a41a227a388b6a6fc416c3448bde622adb3535085f69122a6b7",
+  "selected_client_observation_sha256": "48c9e16c73f3725b2cdc60ecda67339ffa2e4771db3e816d821af3da0c790c92",
+  "gradient_bundle_sha256": "9c6a48a4f8f35f3975ad4f7f4177ceb1e6852151b7f00c973a4eb3019fb2b26b",
+  "local_epochs": 5,
+  "batch_size": 64,
+  "local_learning_rate": 0.01,
+  "local_steps": 20,
+  "server_control_tensors": 62,
+  "client_control_tensors": 62
+}
