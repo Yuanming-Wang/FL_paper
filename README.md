@@ -137,6 +137,7 @@ Run these commands from the repository root:
 
 ```bash
 python safe_FL/scripts/summarize_training.py --check
+python safe_FL/scripts/summarize_training.py --table-ii --check
 python results/training/adapcta_20261206/verify_results.py
 python safe_FL/scripts/plot_training_results.py --all --check
 python safe_FL/scripts/plot_paper_figures.py --check
@@ -146,6 +147,16 @@ python scripts/verify_attack_results.py
 These checks validate **180 training records** and replay **all 24 attack cases**, including source tensors, reference pixels, upload protocol, sample assignment, and numerical scores. They use the published artifacts directly, so downloading CIFAR is unnecessary for this step.
 
 ## Reproduce the experiments
+
+### Regenerate Table II costs
+
+The [Table II cost CSV](results/training/table_ii_costs.csv) contains all 54 entries for `d = 0.2` over 800 rounds. Each method in a dataset/model pair uses the same manuscript accuracy target. The script multiplies each round's positive accuracy shortfall after aggregation by the participating-client count and adds the archived privacy and energy costs. `table_ii_value` is the total divided by 1,000 and rounded to two decimals.
+
+`summary.csv` reports costs at each run's archived target. Six HEFedAvg and AdapLDP-FL entries use a 60% target in the archive, while the manuscript uses 35% for CIFAR-100 / ResNet-18, 70% for CIFAR-10 / VGG, and 40% for CIFAR-100 / VGG. The Table II CSV includes both targets for traceability.
+
+```bash
+python safe_FL/scripts/summarize_training.py --table-ii
+```
 
 ### Regenerate the figures
 
