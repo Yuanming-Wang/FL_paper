@@ -29,7 +29,7 @@
 - **Gradient inversion evaluation.** The Adap-CTA reconstructions use the December 2026 round-800 checkpoint; the seven baseline panels retain their verified round-800 checkpoints. All panels use the same reference images and client-upload protocol.
 - **Theory accompanied by executable proofs.** The repository includes **54 Lean-checked theorems**, a pinned dependency lockfile, an axiom auditor, and the verification transcript.
 
-The December 2026 rerun covers 18 main-table settings and three correction-coverage ablations. All 21 runs use seed 0 and 800 rounds. Cost sums the accuracy-shortfall, privacy and energy terms. The percentage reductions above refer to the CIFAR-10 / ResNet-18 example. [21-run results](results/training/adapcta_20261206/training_results.tsv) · [Run settings, artifact directories and model checksums](results/training/adapcta_20261206/experiments.tsv) · [Round-800 global models](https://github.com/Yuanming-Wang/FL_paper/releases/tag/adapcta-20261206)
+The December 2026 rerun covers 18 main-table settings and three correction-coverage ablations. All 21 runs use seed 0 and 800 rounds. The historical comparison tables in `results/training/provenance/` cover the baseline methods. Cost sums the accuracy-shortfall, privacy and energy terms. The percentage reductions above refer to the CIFAR-10 / ResNet-18 example. [21-run results](results/training/adapcta_20261206/training_results.tsv) · [Run settings, artifact directories and model checksums](results/training/adapcta_20261206/experiments.tsv) · [Round-800 global models](https://github.com/Yuanming-Wang/FL_paper/releases/tag/adapcta-20261206)
 
 ## Method overview
 
@@ -102,7 +102,7 @@ Geiping and HF-GradInv reconstruct the new Adap-CTA upload less faithfully than 
 <img src="results/attacks/figures/Attack_reconstructions.png" alt="Reconstruction results for eight federated methods under Geiping, GI-NAS, and HF-GradInv, with matched reference images." width="100%">
 </div>
 
-The figure uses identical reference samples and column order for all methods. Full-batch metrics, including recognition rate and classifier confidence, are available in [the attack summary](results/attacks/summary.csv); the replay report checks **1,536 reference/reconstruction pairs**.
+The figure uses identical reference samples and column order for all methods. The attack summary includes full-batch recognition rate and classifier confidence. The replay report checks **1,536 reference/reconstruction pairs**. The shared calibration records under `results/attacks/controls/` document the uncorrected-gradient tests used to validate the attack settings.
 
 **Explore:** [Attack summary](results/attacks/summary.csv) · [Per-method reconstructions](results/attacks/reconstructions) · [Verification report](results/attacks/verification.json) · [Figure PDF](results/attacks/figures/Attack_reconstructions.pdf)
 
@@ -149,12 +149,14 @@ These checks validate **180 training records** and replay **all 24 attack cases*
 
 ### Regenerate the figures
 
+The submission PDFs use the December Adap-CTA runs alongside the archived comparison methods. [Fig. 3, image accuracy](results/training/figures/paper/Fig03_image_accuracy.pdf) · [Fig. 4, 800-round cost](results/training/figures/paper/Fig04_cost_800_rounds.pdf) · [Fig. 5, Shakespeare accuracy](results/training/figures/paper/Fig05_shakespeare_transformer.pdf) · [Fig. 6, cost versus accuracy](results/training/figures/paper/Fig06_cost_vs_accuracy.pdf) · [Fig. 7, reconstructions](results/attacks/figures/Attack_reconstructions.pdf).
+
 ```bash
-python safe_FL/scripts/plot_paper_figures.py
+python safe_FL/scripts/plot_submission_figures.py
 python scripts/plot_attack_reconstructions.py
 ```
 
-Training figures are written to `results/training/figures/paper/`. The attack figure and its provenance are written to `results/attacks/figures/` and `results/attacks/figure_provenance.json`.
+Training figures are written to `results/training/figures/paper/`. The attack figure and its provenance are written to `results/attacks/figures/` and `results/attacks/figure_provenance.json`. The [additional training plots](safe_FL/scripts/plot_paper_figures.py) include smoothed curves and costs to target accuracy.
 
 ### Rerun all three attacks on Adap-CTA
 

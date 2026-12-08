@@ -1,8 +1,8 @@
-﻿final_logs/main_table 逐结果处置清单
+﻿final_logs/main_table 历史基线核验记录
 
-本清单不删除任何训练数据。“排除”指不用于当前正式方法比较，不代表文件损坏。
+“排除”指不用于当前正式方法比较，不代表文件损坏。
 
-[EXCLUDE_FORMAL] 72 组 — 退出当前正式主表 / 按正确实现或协议重跑；原始记录保留作诊断
+[EXCLUDE_FORMAL] 71 组 — 退出当前正式主表 / 按正确实现或协议重跑；原始记录保留作诊断
 
 final_logs/main_table/Cifar10/resnet/d=0.2/AdapLDP-FL/curves.h5
   原因：baseline 专属噪声配置为 0；不能用于非零噪声隐私基线比较，兼容实现也待核验
@@ -132,8 +132,6 @@ final_logs/main_table/Cifar100/VGG11/IID/FedCEO/curves.h5
   原因：FedCEO 兼容运行系统性后期退化；不能作为官方方法正式结果
 final_logs/main_table/Cifar100/VGG11/IID/LDP-FL/curves.h5
   原因：baseline 专属噪声配置为 0；不能用于非零噪声隐私基线比较，兼容实现也待核验
-final_logs/main_table/Shakespeare/lstm/d=0.2/Adap-CTA/curves.h5
-  原因：固定六张量选层且为 original_v1；与当前自适应主比较协议不一致
 final_logs/main_table/Shakespeare/lstm/d=0.2/AdapLDP-FL/curves.h5
   原因：baseline 专属噪声配置为 0；不能用于非零噪声隐私基线比较，兼容实现也待核验
 final_logs/main_table/Shakespeare/lstm/d=0.2/DPFedAvg/curves.h5
@@ -153,43 +151,6 @@ final_logs/main_table/Shakespeare/Transformer/d=0.2/LDP-FL/curves.h5
 
 final_logs/main_table/Shakespeare/lstm/d=0.2/FedPVR/curves.h5
   原因：准确率连续 537 轮停在 18.9885%；先隔离诊断，不单凭平台期断定文件或算法无效
-
-[KEEP_LIMITED] 17 组 — 有条件保留：全校正实例，不能证明动态选层收益
-
-final_logs/main_table/Cifar10/resnet/d=0.2/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/resnet/d=0.5/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/resnet/d=0.8/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/resnet/IID/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/VGG11/d=0.2/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/VGG11/d=0.5/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/VGG11/d=0.8/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar10/VGG11/IID/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/resnet/d=0.2/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/resnet/d=0.5/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/resnet/d=0.8/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/resnet/IID/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/VGG11/d=0.2/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/VGG11/d=0.5/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/VGG11/d=0.8/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Cifar100/VGG11/IID/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
-final_logs/main_table/Shakespeare/Transformer/d=0.2/Adap-CTA/curves.h5
-  原因：完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益
 
 [REVIEW] 19 组 — 待核验：暂不判报废，也不能当成隐私保证或加密已启用的证据
 

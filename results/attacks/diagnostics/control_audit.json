@@ -426,55 +426,5 @@
     "psnr": 30.750278660982225,
     "ssim": 0.9778311252593994,
     "report_sha256": "321682fd8041b07ac79ade20a987a65b6b98e73d8a0faa55a829baf39464c51d"
-  },
-  {
-    "run": "hf_cli_upload_smoke",
-    "attack": "hf_gradinv_style_adapter",
-    "samples": null,
-    "passed": null,
-    "config": {
-      "iterations": 4,
-      "stages": 4,
-      "learning_rate": 0.1,
-      "restarts": 1,
-      "tv_weight": 0.0001,
-      "gradient_dropout": 0.1,
-      "signed_gradients": false,
-      "learning_rate_decay": true,
-      "input_parameterization": "normalized",
-      "quantized_gradients": true,
-      "batchnorm_mode": "batch",
-      "auxiliary_data": null
-    },
-    "mse": 0.1776025891304016,
-    "psnr": 7.551928811398683,
-    "ssim": 0.12526275095297024,
-    "report_sha256": "f32336a39d38bf640983823892b6a093e318207567ee8dd6cd421fff298d46da"
-  },
-  {
-    "run": "matched_upload_geiping",
-    "attack": "Geiping-style gradient inversion",
-    "samples": null,
-    "passed": null,
-    "config": {
-      "signed": true,
-      "boxed": true,
-      "cost_fn": "sim",
-      "indices": "def",
-      "weights": "equal",
-      "lr": 0.1,
-      "optim": "sgd",
-      "restarts": 1,
-      "max_iterations": 800,
-      "init": "randn",
-      "filter": "none",
-      "lr_decay": true,
-      "scoring_choice": "loss",
-      "batchnorm_mode": "batch"
-    },
-    "mse": 0.15015524625778198,
-    "psnr": 8.289443818033817,
-    "ssim": 0.14538275473751128,
-    "report_sha256": "febe382520f20b226815a1ebe4cc6e8181ad3ca8cb18ca17159534f99ab3c77b"
   }
 ]

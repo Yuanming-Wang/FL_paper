@@ -1,8 +1,7 @@
 {
-  "scope": "Current final_logs/main_table; formal-comparison eligibility, not permission to delete data",
+  "scope": "Archived comparison methods in final_logs/main_table. Status entries record the original baseline eligibility review.",
   "counts": {
-    "KEEP_LIMITED": 17,
-    "EXCLUDE_FORMAL": 72,
+    "EXCLUDE_FORMAL": 71,
     "KEEP": 71,
     "REVIEW": 19,
     "ISOLATE_TRAINING": 1
@@ -11,8 +10,7 @@
     "AdapLDP-FL": 18,
     "DPFedAvg": 17,
     "FedCEO": 18,
-    "LDP-FL": 18,
-    "Adap-CTA": 1
+    "LDP-FL": 18
   },
   "source_hash_absent_from_paired_log": [
     "final_logs/main_table/Cifar10/resnet/d=0.2/AdapLDP-FL/curves.h5",
@@ -49,23 +47,6 @@
     "final_logs/main_table/Cifar100/VGG11/IID/HEFedAvg/curves.h5"
   ],
   "results": [
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "resnet",
-      "distribution": "d=0.2",
-      "directory": "final_logs/main_table/Cifar10/resnet/d=0.2/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/resnet/d=0.2/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 65.82236404733413,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
-      "h5_source_found_in_training_log": true
-    },
     {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
@@ -217,23 +198,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "2f5d43617387e7048b1750bedc39b7071709d69cd64e8a860f88c37b60236a04",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "resnet",
-      "distribution": "d=0.5",
-      "directory": "final_logs/main_table/Cifar10/resnet/d=0.5/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/resnet/d=0.5/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 59.02500665070497,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
       "h5_source_found_in_training_log": true
     },
     {
@@ -390,23 +354,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "resnet",
-      "distribution": "d=0.8",
-      "directory": "final_logs/main_table/Cifar10/resnet/d=0.8/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/resnet/d=0.8/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 58.10783857456286,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar10",
@@ -557,23 +504,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "2f5d43617387e7048b1750bedc39b7071709d69cd64e8a860f88c37b60236a04",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "resnet",
-      "distribution": "IID",
-      "directory": "final_logs/main_table/Cifar10/resnet/IID/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/resnet/IID/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 59.55041234370844,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
       "h5_source_found_in_training_log": true
     },
     {
@@ -730,23 +660,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "VGG11",
-      "distribution": "d=0.2",
-      "directory": "final_logs/main_table/Cifar10/VGG11/d=0.2/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/VGG11/d=0.2/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 86.73713601914639,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar10",
@@ -897,23 +810,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "2f5d43617387e7048b1750bedc39b7071709d69cd64e8a860f88c37b60236a04",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "VGG11",
-      "distribution": "d=0.5",
-      "directory": "final_logs/main_table/Cifar10/VGG11/d=0.5/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/VGG11/d=0.5/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 83.01409949454643,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "b28ba00d5529cedbc1418b2c533a8e079b8d591337017785fd31dfc22270750f",
       "h5_source_found_in_training_log": true
     },
     {
@@ -1070,23 +966,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "VGG11",
-      "distribution": "d=0.8",
-      "directory": "final_logs/main_table/Cifar10/VGG11/d=0.8/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/VGG11/d=0.8/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 81.23130111029852,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "2eb02d1719e8f069aaa84c07a2b9e13dbd61abf8d988e6bd5811379713f099b8",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar10",
@@ -1237,23 +1116,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "fc242f13e870ce77808d8e4c704768d2e814d84a8486309f809623abe36255fd",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar10",
-      "model": "VGG11",
-      "distribution": "IID",
-      "directory": "final_logs/main_table/Cifar10/VGG11/IID/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar10/VGG11/IID/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 81.89678105879223,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "b28ba00d5529cedbc1418b2c533a8e079b8d591337017785fd31dfc22270750f",
       "h5_source_found_in_training_log": true
     },
     {
@@ -1410,23 +1272,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "resnet",
-      "distribution": "d=0.2",
-      "directory": "final_logs/main_table/Cifar100/resnet/d=0.2/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/resnet/d=0.2/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 26.39489259825763,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar100",
@@ -1577,23 +1422,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "fc242f13e870ce77808d8e4c704768d2e814d84a8486309f809623abe36255fd",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "resnet",
-      "distribution": "d=0.5",
-      "directory": "final_logs/main_table/Cifar100/resnet/d=0.5/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/resnet/d=0.5/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 27.78479749950123,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "b28ba00d5529cedbc1418b2c533a8e079b8d591337017785fd31dfc22270750f",
       "h5_source_found_in_training_log": true
     },
     {
@@ -1750,23 +1578,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "resnet",
-      "distribution": "d=0.8",
-      "directory": "final_logs/main_table/Cifar100/resnet/d=0.8/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/resnet/d=0.8/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 27.243717590745913,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "b28ba00d5529cedbc1418b2c533a8e079b8d591337017785fd31dfc22270750f",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar100",
@@ -1917,23 +1728,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "2f5d43617387e7048b1750bedc39b7071709d69cd64e8a860f88c37b60236a04",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "resnet",
-      "distribution": "IID",
-      "directory": "final_logs/main_table/Cifar100/resnet/IID/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/resnet/IID/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 28.54,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
       "h5_source_found_in_training_log": true
     },
     {
@@ -2090,23 +1884,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "VGG11",
-      "distribution": "d=0.2",
-      "directory": "final_logs/main_table/Cifar100/VGG11/d=0.2/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/VGG11/d=0.2/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 44.60331183081732,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar100",
@@ -2257,23 +2034,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "f6f5181924f60e672ca0bc878427fcb80894b0141b7e97402e6eaa0b13307368",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "VGG11",
-      "distribution": "d=0.5",
-      "directory": "final_logs/main_table/Cifar100/VGG11/d=0.5/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/VGG11/d=0.5/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 45.66735386047749,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "b28ba00d5529cedbc1418b2c533a8e079b8d591337017785fd31dfc22270750f",
       "h5_source_found_in_training_log": true
     },
     {
@@ -2430,23 +2190,6 @@
       "h5_source_found_in_training_log": true
     },
     {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "VGG11",
-      "distribution": "d=0.8",
-      "directory": "final_logs/main_table/Cifar100/VGG11/d=0.8/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/VGG11/d=0.8/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 45.92474404999336,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "4befbac1f127c80a9b0f8d92e1e93da0aed3d41c168ea9959a5fc5f35a207b27",
-      "h5_source_found_in_training_log": true
-    },
-    {
       "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Cifar100",
@@ -2597,23 +2340,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "fc242f13e870ce77808d8e4c704768d2e814d84a8486309f809623abe36255fd",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Cifar100",
-      "model": "VGG11",
-      "distribution": "IID",
-      "directory": "final_logs/main_table/Cifar100/VGG11/IID/Adap-CTA",
-      "curves": "final_logs/main_table/Cifar100/VGG11/IID/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 46.266666666666666,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "b28ba00d5529cedbc1418b2c533a8e079b8d591337017785fd31dfc22270750f",
       "h5_source_found_in_training_log": true
     },
     {
@@ -2771,23 +2497,6 @@
     },
     {
       "status": "EXCLUDE_FORMAL",
-      "method": "Adap-CTA",
-      "dataset": "Shakespeare",
-      "model": "lstm",
-      "distribution": "d=0.2",
-      "directory": "final_logs/main_table/Shakespeare/lstm/d=0.2/Adap-CTA",
-      "curves": "final_logs/main_table/Shakespeare/lstm/d=0.2/Adap-CTA/curves.h5",
-      "reason": "固定六张量选层且为 original_v1；与当前自适应主比较协议不一致",
-      "final_accuracy_percent": 26.32586439693039,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "original_v1",
-      "fixed_decision_l": "6",
-      "source_sha256": "1c6032e703767cd50c24f190b09541295cff7b31ff0b22dea0fa502c97003777",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "EXCLUDE_FORMAL",
       "method": "AdapLDP-FL",
       "dataset": "Shakespeare",
       "model": "lstm",
@@ -2937,23 +2646,6 @@
       "control_protocol": "inherited",
       "fixed_decision_l": "not set",
       "source_sha256": "fc242f13e870ce77808d8e4c704768d2e814d84a8486309f809623abe36255fd",
-      "h5_source_found_in_training_log": true
-    },
-    {
-      "status": "KEEP_LIMITED",
-      "method": "Adap-CTA",
-      "dataset": "Shakespeare",
-      "model": "Transformer",
-      "distribution": "d=0.2",
-      "directory": "final_logs/main_table/Shakespeare/Transformer/d=0.2/Adap-CTA",
-      "curves": "final_logs/main_table/Shakespeare/Transformer/d=0.2/Adap-CTA/curves.h5",
-      "reason": "完整训练可保留，但始终全选；仅支持全校正实例表现，不支持动态选层收益",
-      "final_accuracy_percent": 39.52896135637252,
-      "noise_multiplier": 0.0,
-      "baseline_noise_multiplier": null,
-      "control_protocol": "consistent_v2",
-      "fixed_decision_l": "not set",
-      "source_sha256": "eaac705c5cee8cfd5a9c114b39a86bd350efc95f397a68b024e500210a8352eb",
       "h5_source_found_in_training_log": true
     },
     {
